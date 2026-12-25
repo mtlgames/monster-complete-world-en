@@ -32,7 +32,8 @@ def find_tool(name):
 
 
 def _run(cmd, cwd):
-    res = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True)
+    # DEVNULL: the harness's stdin handle is invalid and Windows fails to duplicate it
+    res = subprocess.run(cmd, cwd=cwd, stdin=subprocess.DEVNULL, capture_output=True, text=True)
     if res.returncode != 0:
         if res.stdout:
             sys.stderr.write(res.stdout)

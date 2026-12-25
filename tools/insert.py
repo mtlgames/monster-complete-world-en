@@ -84,7 +84,7 @@ def assemble(exe_path):
          "-equ", "FREE", hex(FREE),
          "-strequ", "EXE_IN", str(exe_path), "-strequ", "EXE_OUT", str(exe_path) + ".new",
          "-strequ", "FONT_BIN", str(WORK / "font.bin"), "-strequ", "SMALL_BIN", str(WORK / "small.bin")],
-        capture_output=True, text=True, cwd=WORK)
+        stdin=subprocess.DEVNULL, capture_output=True, text=True, cwd=WORK)
     if res.returncode:
         raise SystemExit(f"armips failed:\n{res.stdout}{res.stderr}")
     Path(str(exe_path) + ".new").replace(exe_path)
