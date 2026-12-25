@@ -7,7 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`        -> `build/monster-complete-world_en.cue` + `.bin` (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/sk.py emu.py build/monster-complete-world_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (cold boot to the title menu)
-- Warp:     not built yet (phase 2: `tools/debug/`); never ask the user to play to a scene
+- Warp:     `python -X utf8 tools/sk.py emu.py <cue> --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='dojo'" --frames 14000` (names: `tools/debug/scenes.tsv`; `ev_<block>` = any event; `docs/re/debug.md`). All states: `scene_states.py regen` as in `docs/status.json` phase 2. Never ask the user to play to a scene
 - Release:  `python -X utf8 tools/release.py` (written in phase 9: patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
