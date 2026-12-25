@@ -14,9 +14,9 @@
   "idx": 1,
   "group": "monster_desc",
   "jp": "ケムシの姿をしたモンスター{nl}攻撃を加える者には勇敢に立ち向かう",
-  "en": "",
+  "en": "A monster that looks like a caterpillar.{nl}It stands up bravely to anyone who attacks it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*001,ムイムイ*/"
  },
  {
@@ -24,9 +24,9 @@
   "idx": 2,
   "group": "monster_desc",
   "jp": "体中に猛毒のトゲをもつムイムイ{nl}自分には秘められた才能があると信じている",
-  "en": "",
+  "en": "A Muimui covered in deadly poison spines.{nl}It believes it has a hidden talent.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*002,ドクムイ*/"
  },
  {
@@ -34,9 +34,9 @@
   "idx": 3,
   "group": "monster_desc",
   "jp": "動くことが苦手なサナギモンスター{nl}他のモンスターの食料となる事が多い",
-  "en": "",
+  "en": "A chrysalis monster that is bad at moving.{nl}It often ends up as food for other monsters.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*003,シルキュー*/"
  },
  {
@@ -44,9 +44,9 @@
   "idx": 4,
   "group": "monster_desc",
   "jp": "美しく空を飛ぶ昆虫モンスター{nl}強力なモンコン技は進化を繰り返した証だ",
-  "en": "",
+  "en": "An insect monster that flies beautifully.{nl}Its mighty MonCom Skill is proof it kept evolving.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*004,チョリッパー*/"
  },
  {
@@ -54,9 +54,9 @@
   "idx": 5,
   "group": "monster_desc",
   "jp": "負けずぎらいの生意気モンスター{nl}とがったシッポは当たると痛い",
-  "en": "",
+  "en": "A cheeky monster that hates to lose.{nl}Getting hit by its pointy tail hurts.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*005,チュピピ*/"
  },
  {
@@ -64,9 +64,9 @@
   "idx": 6,
   "group": "monster_desc",
   "jp": "負けずぎらいなお茶目モンスター{nl}大きなシッポには魔力がためられている",
-  "en": "",
+  "en": "A playful monster that hates to lose.{nl}It stores magic power in its big tail.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*006,チャピピ*/"
  },
  {
@@ -74,9 +74,9 @@
   "idx": 7,
   "group": "monster_desc",
   "jp": "心を闇に閉ざした殺し屋モンスター{nl}人間になつく事は大変にめずらしい",
-  "en": "",
+  "en": "A killer monster with a heart shut in darkness.{nl}It is very rare for one to take to humans.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*007,アサシン*/"
  },
  {
@@ -84,9 +84,9 @@
   "idx": 8,
   "group": "monster_desc",
   "jp": "ノーテンキな性格の植物モンスター{nl}植物なだけに寒いのが大の苦手",
-  "en": "",
+  "en": "A plant monster without a care in the world.{nl}Being a plant, it simply can't stand the cold.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*008,オハナボウ*/"
  },
  {
@@ -94,9 +94,9 @@
   "idx": 9,
   "group": "monster_desc",
   "jp": "魔界の大地から生れた植物モンスター{nl}呪われた絶叫で聞く者を死に誘う",
-  "en": "",
+  "en": "A plant monster born from Demon Realm soil.{nl}Its cursed scream lures all who hear it to death.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*009,マンドラゴア*/"
  },
  {
@@ -104,9 +104,9 @@
   "idx": 10,
   "group": "monster_desc",
   "jp": "サトリに目覚めた植物モンスター{nl}豊富な知識と強大な魔力を持つ森のご隠居様",
-  "en": "",
+  "en": "A plant monster that has found enlightenment.{nl}The forest's wise old retiree, mighty in magic.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*010,コダマ*/"
  },
  {
@@ -114,9 +114,9 @@
   "idx": 11,
   "group": "monster_desc",
   "jp": "絶滅寸前の希少モンスター{nl}９本あった尾は今では３本に減ってしまった",
-  "en": "",
+  "en": "A rare monster on the verge of extinction.{nl}It once had nine tails, but is now down to three.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*011,テンコ*/"
  },
  {
@@ -124,9 +124,9 @@
   "idx": 12,
   "group": "monster_desc",
   "jp": "常に心が熱く燃えてる熱血モンスター{nl}たまに操る炎でヤケドするほど熱血だ",
-  "en": "",
+  "en": "A hot-blooded monster whose heart always burns.{nl}So hot, its own flames sometimes burn it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*012,チャッカー*/"
  },
  {
@@ -134,9 +134,9 @@
   "idx": 13,
   "group": "monster_desc",
   "jp": "存在を知る者が少ない幻モンスター{nl}計算高く抜け目がないクールなモンスターだ",
-  "en": "",
+  "en": "A phantom monster that few know exists.{nl}It is cool, calculating and never misses a trick.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*013,テン*/"
  },
  {
@@ -144,9 +144,9 @@
   "idx": 14,
   "group": "monster_desc",
   "jp": "呪われたカブトをかぶったヒヨコムシが祖先{nl}今はヤドカリのように自分からカブトに入る",
-  "en": "",
+  "en": "Its ancestor was a Hiyokomushi in a cursed helmet.{nl}Now it climbs into one itself, like a hermit crab.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*014,カブリン*/"
  },
  {
@@ -154,9 +154,9 @@
   "idx": 15,
   "group": "monster_desc",
   "jp": "大きなドクバリをもつカブリンの仲間{nl}やさしい性格で自分から攻撃する事は少ない",
-  "en": "",
+  "en": "A relative of Kaburin with a big poison stinger.{nl}It is gentle and seldom attacks first.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*015,チクリン*/"
  },
  {
@@ -164,9 +164,9 @@
   "idx": 16,
   "group": "monster_desc",
   "jp": "カブリンのメス{nl}派手なカブトを好んでかぶるのが特徴だ",
-  "en": "",
+  "en": "A female Kaburin.{nl}She is known for her love of flashy helmets.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t\t/*016,ラブリン*/"
  },
  {
@@ -174,9 +174,9 @@
   "idx": 17,
   "group": "monster_desc",
   "jp": "古くから飼育されてきたペットモンスター{nl}人間の男の子が大好きだ",
-  "en": "",
+  "en": "A pet monster that people have kept for ages.{nl}It just loves human boys.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*017,ベビパンダ*/"
  },
  {
@@ -184,9 +184,9 @@
   "idx": 18,
   "group": "monster_desc",
   "jp": "心に一点の汚れもない純粋なモンスター{nl}ペットとして多くの家庭で飼われている",
-  "en": "",
+  "en": "A pure monster without a single stain on its heart.{nl}Many families keep one as a pet.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*018,イヌパンダ*/"
  },
  {
@@ -194,9 +194,9 @@
   "idx": 19,
   "group": "monster_desc",
   "jp": "女の子に大人気のペットモンスター{nl}ベビピンクも女の子が大好きでよくなつく",
-  "en": "",
+  "en": "A pet monster that is a huge hit with girls.{nl}Baby Pink loves girls too, and takes to them well.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*019,ベビピンク*/"
  },
  {
@@ -204,9 +204,9 @@
   "idx": 20,
   "group": "monster_desc",
   "jp": "子供の遊び相手にもなるペットモンスター{nl}頭が良く飼い主の命令をよくきく",
-  "en": "",
+  "en": "A pet monster that even plays with children.{nl}It is smart and listens well to its owner.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*020,ピンクレモネード*/"
  },
  {
@@ -214,9 +214,9 @@
   "idx": 21,
   "group": "monster_desc",
   "jp": "魔族に心を支配された魔界モンスター{nl}音も無く敵の背後に近づく",
-  "en": "",
+  "en": "A Demon Realm monster, its heart ruled by demons.{nl}It creeps up behind its enemies without a sound.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*021,キラーブラック*/"
  },
  {
@@ -224,9 +224,9 @@
   "idx": 22,
   "group": "monster_desc",
   "jp": "自分の意志で動く植物モンスター{nl}危険になると破裂して種をまきちらす",
-  "en": "",
+  "en": "A plant monster that moves of its own free will.{nl}In danger, it bursts and scatters its seeds.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*022,ボムナッポー*/"
  },
  {
@@ -234,9 +234,9 @@
   "idx": 23,
   "group": "monster_desc",
   "jp": "命の大切さを訴える植物モンスター{nl}自分の命は無駄にしがちである",
-  "en": "",
+  "en": "A plant monster that preaches how precious life is.{nl}It tends to waste its own.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*023,メガボムナッポー*/"
  },
  {
@@ -244,9 +244,9 @@
   "idx": 24,
   "group": "monster_desc",
   "jp": "固いカラにおおわれた植物モンスター{nl}爆発の威力は村を一つ破壊できるほど強力だ",
-  "en": "",
+  "en": "A plant monster covered by a hard shell.{nl}Its blast is strong enough to destroy a village.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*024,ギガボムナッポー*/"
  },
  {
@@ -254,9 +254,9 @@
   "idx": 25,
   "group": "monster_desc",
   "jp": "独自の言葉をもつ野生モンスター{nl}背中の針を大きく立てて敵をイカクする",
-  "en": "",
+  "en": "A wild monster with a language all its own.{nl}It raises the needles on its back to scare enemies.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*025,キュピーン*/"
  },
  {
@@ -264,9 +264,9 @@
   "idx": 26,
   "group": "monster_desc",
   "jp": "暗い所が好きな暗い性格のモンスター{nl}背中のカラは壊れても再生する",
-  "en": "",
+  "en": "A gloomy monster that loves gloomy places.{nl}The shell on its back grows again if it breaks.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*026,バスタード*/"
  },
  {
@@ -274,9 +274,9 @@
   "idx": 27,
   "group": "monster_desc",
   "jp": "自信満々で敵と戦う野生モンスター{nl}針の長さは自分の意志で調節できる",
-  "en": "",
+  "en": "A wild monster that fights brimming with confidence.{nl}It can change the length of its needles at will.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*027,ネオ・バスタード*/"
  },
  {
@@ -284,9 +284,9 @@
   "idx": 28,
   "group": "monster_desc",
   "jp": "全滅したと考えられていた幻モンスター{nl}絶対に負けを認めない勝ち気な性格だ",
-  "en": "",
+  "en": "A phantom monster once thought to be wiped out.{nl}It is so headstrong, it never admits defeat.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*028,ケルロン*/"
  },
  {
@@ -294,9 +294,9 @@
   "idx": 29,
   "group": "monster_desc",
   "jp": "全滅したと考えられていた幻モンスター{nl}誰とでも戦う気の短さが数を減らしたのかも",
-  "en": "",
+  "en": "A phantom monster once thought to be wiped out.{nl}Picking fights with everyone may be why it is rare.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*029,ケルベロス*/"
  },
  {
@@ -304,9 +304,9 @@
   "idx": 30,
   "group": "monster_desc",
   "jp": "全滅したと考えられていた幻モンスター{nl}第３の眼から不思議な力を発する",
-  "en": "",
+  "en": "A phantom monster once thought to be wiped out.{nl}Its third eye gives off a mysterious power.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*030,ケルベロス・Ｆ*/"
  },
  {
@@ -314,9 +314,9 @@
   "idx": 31,
   "group": "monster_desc",
   "jp": "岩のように固いサナギモンスター{nl}生まれ変わるために準備を整えているのだ",
-  "en": "",
+  "en": "A chrysalis monster as hard as rock.{nl}It is getting itself ready to be reborn.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*031,ゴーグ*/"
  },
  {
@@ -324,9 +324,9 @@
   "idx": 32,
   "group": "monster_desc",
   "jp": "生き血を見るのが好きな魔界モンスター{nl}狩りにあう前は世界中に生息していた",
-  "en": "",
+  "en": "A Demon Realm monster that loves to see blood.{nl}It lived all over the world until it was hunted.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*032,ブラッドクイーン*/"
  },
  {
@@ -334,9 +334,9 @@
   "idx": 33,
   "group": "monster_desc",
   "jp": "鉄をも切り裂くハサミを持つモンスター{nl}ヴィライノースとはライバル関係にある",
-  "en": "",
+  "en": "A monster with pincers that can slice through iron.{nl}It and Villainous are rivals.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*033,ミーンファウル*/"
  },
  {
@@ -344,9 +344,9 @@
   "idx": 34,
   "group": "monster_desc",
   "jp": "鉄をも貫くツノを持っているモンスター{nl}ミーンファウルとはライバル関係にある",
-  "en": "",
+  "en": "A monster with a horn that can pierce iron.{nl}It and Meanfoul are rivals.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*034,ヴィライノース*/"
  },
  {
@@ -354,9 +354,9 @@
   "idx": 35,
   "group": "monster_desc",
   "jp": "無限の力を宿す究極モンスター{nl}他のモンスターを従え森の王と呼ばれている",
-  "en": "",
+  "en": "The ultimate monster, holding infinite power.{nl}It leads other monsters as the King of the Forest.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*035,アトゥラスィティ*/"
  },
  {
@@ -364,9 +364,9 @@
   "idx": 36,
   "group": "monster_desc",
   "jp": "偽りの命を与えられたモンスター{nl}拾った金貨を巣穴に持ち帰る",
-  "en": "",
+  "en": "A monster that was given a false life.{nl}It carries the gold coins it finds back to its nest.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*036,コインマン*/"
  },
  {
@@ -374,9 +374,9 @@
   "idx": 37,
   "group": "monster_desc",
   "jp": "コインマンの頂点にたつ王様{nl}ひとつの巣に王様は一匹しかいない",
-  "en": "",
+  "en": "The king who stands above all Coinman.{nl}There is only ever one king to a nest.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*037,オウサマコイン*/"
  },
  {
@@ -384,9 +384,9 @@
   "idx": 38,
   "group": "monster_desc",
   "jp": "たいへんめずらしいコインマンの変種{nl}収集家の間では高値で取り引きされている",
-  "en": "",
+  "en": "A very rare variety of Coinman.{nl}It trades for high prices among collectors.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*038,プレミアコイン*/"
  },
  {
@@ -394,9 +394,9 @@
   "idx": 39,
   "group": "monster_desc",
   "jp": "大陸全土に生息するモンスター{nl}口から糸をはきタマゴのようなカラをつくる",
-  "en": "",
+  "en": "A monster that lives all over the continent.{nl}It spits thread to make a shell like an egg.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*039,タマゴムシ*/"
  },
  {
@@ -404,9 +404,9 @@
   "idx": 40,
   "group": "monster_desc",
   "jp": "古くから大陸に生息する珍獣モンスター{nl}つぶらな瞳がチャームポイントである",
-  "en": "",
+  "en": "A curious monster, long native to the continent.{nl}Its cute round eyes are its charm point.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*040,ヒヨコムシ*/"
  },
  {
@@ -414,9 +414,9 @@
   "idx": 41,
   "group": "monster_desc",
   "jp": "古くから大陸に生息する珍獣モンスター{nl}生態のほとんどは未だ謎に包まれている",
-  "en": "",
+  "en": "A curious monster, long native to the continent.{nl}Most of its way of life is still a mystery.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*041,ピヨコムシ*/"
  },
  {
@@ -424,9 +424,9 @@
   "idx": 42,
   "group": "monster_desc",
   "jp": "大型のヒヨコムシ{nl}雑食で口に入るものならなんでも食べる",
-  "en": "",
+  "en": "A large kind of Hiyokomushi.{nl}It will eat anything that fits in its mouth.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t\t/*042,ジゴクノトサカ*/"
  },
  {
@@ -434,9 +434,9 @@
   "idx": 43,
   "group": "monster_desc",
   "jp": "魔界に帰れなくなった魔獣の子供{nl}首の鈴は迷子にならないための目印である",
-  "en": "",
+  "en": "A demon beast cub that can't get back home.{nl}The bell on its neck is there so it won't get lost.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*043,ミー*/"
  },
  {
@@ -444,9 +444,9 @@
   "idx": 44,
   "group": "monster_desc",
   "jp": "いたずら好きな悪魔モンスター{nl}多くの冒険者を悩ませている",
-  "en": "",
+  "en": "A devil monster that loves to play pranks.{nl}It is a headache for many an adventurer.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*044,インプ*/"
  },
  {
@@ -454,9 +454,9 @@
   "idx": 45,
   "group": "monster_desc",
   "jp": "魔界の影響を受けたインプの進化形{nl}操る魔法も強力になっている",
-  "en": "",
+  "en": "An Imp evolved under the Demon Realm's influence.{nl}The magic it wields has grown stronger, too.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*045,デビルインプ*/"
  },
  {
@@ -464,9 +464,9 @@
   "idx": 46,
   "group": "monster_desc",
   "jp": "死者の魂を宿す冥界モンスター{nl}自分達の仲間を増やすために冒険者を襲う",
-  "en": "",
+  "en": "A Netherworld monster holding a dead soul.{nl}It attacks adventurers to add to its own kind.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*046,プチプチ*/"
  },
  {
@@ -474,9 +474,9 @@
   "idx": 47,
   "group": "monster_desc",
   "jp": "この世をさまよう冥界モンスター{nl}震える声で冒険者に語りかける",
-  "en": "",
+  "en": "A Netherworld monster that wanders this world.{nl}It speaks to adventurers in a trembling voice.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*047,ゴースト*/"
  },
  {
@@ -484,9 +484,9 @@
   "idx": 48,
   "group": "monster_desc",
   "jp": "全身を布でおおった冥界モンスター{nl}べつに大怪我をしているわけではない",
-  "en": "",
+  "en": "A Netherworld monster wrapped in cloth all over.{nl}It isn't badly hurt or anything.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*048,マミー*/"
  },
  {
@@ -494,9 +494,9 @@
   "idx": 49,
   "group": "monster_desc",
   "jp": "塔の中に生息する飛竜モンスター{nl}塔での長い生活のため翼は小さく退化した",
-  "en": "",
+  "en": "A flying dragon monster that lives inside towers.{nl}Long life indoors has shrunk its wings.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*049,ワイバーン*/"
  },
  {
@@ -504,9 +504,9 @@
   "idx": 50,
   "group": "monster_desc",
   "jp": "世の悪と罪を憎む聖獣モンスター{nl}争いは好まないが迫る火の粉は振り払う",
-  "en": "",
+  "en": "A holy beast monster that hates evil and sin.{nl}It dislikes fights, but will end any that find it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*050,カシュシリアス*/"
  },
  {
@@ -514,9 +514,9 @@
   "idx": 51,
   "group": "monster_desc",
   "jp": "大きいこん棒を振り回す荒くれモンスター{nl}ただし荒くれるのは相手が弱い時だけだ",
-  "en": "",
+  "en": "A rowdy monster that swings a big club around.{nl}It only gets rowdy when its foe is weak, though.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*051,コボルト*/"
  },
  {
@@ -524,9 +524,9 @@
   "idx": 52,
   "group": "monster_desc",
   "jp": "こん棒を振り回す狂暴なモンスター{nl}コボルト達を従えて狩りをする",
-  "en": "",
+  "en": "A savage monster that swings a club around.{nl}It goes hunting with Kobolds at its command.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*052,ガリアンコボルト*/"
  },
  {
@@ -534,9 +534,9 @@
   "idx": 53,
   "group": "monster_desc",
   "jp": "人間が大嫌いな狂暴モンスター{nl}生活様式は人間にかなり近い",
-  "en": "",
+  "en": "A savage monster that can't stand humans.{nl}The way it lives is actually very human.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*053,ゴブリン*/"
  },
  {
@@ -544,9 +544,9 @@
   "idx": 54,
   "group": "monster_desc",
   "jp": "限られた塔にしか生息しないモンスター{nl}その容姿と希少さから人気が高い",
-  "en": "",
+  "en": "A monster that lives in only a few towers.{nl}It is popular for its looks and its rarity.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*054,ピーピー*/"
  },
  {
@@ -554,9 +554,9 @@
   "idx": 55,
   "group": "monster_desc",
   "jp": "魔界が生んだ半人半鳥のモンスター{nl}不気味な姿は見る者全てを震え上がらせる",
-  "en": "",
+  "en": "A half-human, half-bird child of the Demon Realm.{nl}Its eerie form makes all who see it tremble.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*055,ハーピー*/"
  },
  {
@@ -564,9 +564,9 @@
   "idx": 56,
   "group": "monster_desc",
   "jp": "凶悪な魔界のモンスター{nl}冒険の初心者は手を出すと危険だ",
-  "en": "",
+  "en": "A vicious monster of the Demon Realm.{nl}It is dangerous for beginners to mess with.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t\t/*056,ガルーダ*/"
  },
  {
@@ -574,9 +574,9 @@
   "idx": 57,
   "group": "monster_desc",
   "jp": "短い期間に進化を繰り返したモンスター{nl}常に素早く動き回っており止まる事はない",
-  "en": "",
+  "en": "A monster that kept evolving in a short time.{nl}It is always dashing about and never stops.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*057,スパーク*/"
  },
  {
@@ -584,9 +584,9 @@
   "idx": 58,
   "group": "monster_desc",
   "jp": "魔界が生み出した邪悪なモンスター{nl}そのカマで不用意な冒険者の魂を刈り取る",
-  "en": "",
+  "en": "A wicked monster spawned by the Demon Realm.{nl}Its scythe reaps the souls of careless adventurers.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*058,デーモン*/"
  },
  {
@@ -594,9 +594,9 @@
   "idx": 59,
   "group": "monster_desc",
   "jp": "魔界の漆黒が生み出した恐怖の力{nl}大地が混沌に包まれし時に降臨する",
-  "en": "",
+  "en": "A power of terror born of Demon Realm darkness.{nl}It descends when chaos shrouds the land.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*059,Ｇ・デーモン*/"
  },
  {
@@ -604,9 +604,9 @@
   "idx": 60,
   "group": "monster_desc",
   "jp": "憎悪の念が実体化した魔界の魂{nl}左手で肉体を右手で精神を打ち砕く",
-  "en": "",
+  "en": "A soul of the Demon Realm, hatred made flesh.{nl}Its left hand breaks bodies, its right hand minds.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*060,サターンＸ*/"
  },
  {
@@ -614,9 +614,9 @@
   "idx": 61,
   "group": "monster_desc",
   "jp": "ドラゴンの赤ちゃん{nl}ドラゴンは人間の心を読むことができる",
-  "en": "",
+  "en": "A baby dragon.{nl}Dragons can read the human heart.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*061,ドラパピー*/"
  },
  {
@@ -624,9 +624,9 @@
   "idx": 62,
   "group": "monster_desc",
   "jp": "大陸最強種族とうたわれるモンスター{nl}ドラゴンの叫び声は聞く者の魂に響く",
-  "en": "",
+  "en": "Hailed as the continent's strongest race.{nl}A dragon's cry echoes in the soul of all who hear it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*062,ドラゴン*/"
  },
  {
@@ -634,9 +634,9 @@
   "idx": 63,
   "group": "monster_desc",
   "jp": "神に追随する存在である６竜の内の１匹{nl}気性が激しく、プライドが高い",
-  "en": "",
+  "en": "One of the six dragons who follow the gods.{nl}It has a fierce temper and great pride.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*063,フレアルディアス*/"
  },
  {
@@ -644,9 +644,9 @@
   "idx": 64,
   "group": "monster_desc",
   "jp": "神に追随する存在である６竜の内の１匹{nl}残忍で嫉妬心が強い",
-  "en": "",
+  "en": "One of the six dragons who follow the gods.{nl}It is cruel and deeply jealous.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*064,バラハム*/"
  },
  {
@@ -654,9 +654,9 @@
   "idx": 65,
   "group": "monster_desc",
   "jp": "神に追随する存在である６竜の内の１匹{nl}６竜内で最年長のためか、生への執着が強い",
-  "en": "",
+  "en": "One of the six dragons who follow the gods.{nl}It clings to life, perhaps as the eldest of the six.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*065,アビスフィアー*/"
  },
  {
@@ -664,9 +664,9 @@
   "idx": 66,
   "group": "monster_desc",
   "jp": "神に追随する存在である６竜の内の１匹{nl}６竜の中で唯一の女性竜",
-  "en": "",
+  "en": "One of the six dragons who follow the gods.{nl}She is the only female among them.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*066,シルフィード*/"
  },
  {
@@ -674,9 +674,9 @@
   "idx": 67,
   "group": "monster_desc",
   "jp": "神に追随する存在である６竜の内の１匹{nl}皇竜と呼ばれる竜の、後継を狙う野望を持つ",
-  "en": "",
+  "en": "One of the six dragons who follow the gods.{nl}Its ambition is to succeed the Emperor Dragon.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*067,クレリューフ*/"
  },
  {
@@ -684,9 +684,9 @@
   "idx": 68,
   "group": "monster_desc",
   "jp": "神に追随する存在である６竜の内の１匹{nl}最強の６竜を束ねる実力者",
-  "en": "",
+  "en": "One of the six dragons who follow the gods.{nl}Its might holds the six strongest dragons together.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*068,エンパイア*/"
  },
  {
@@ -694,9 +694,9 @@
   "idx": 69,
   "group": "monster_desc",
   "jp": "精霊界と呼ばれる世界を守護する白銀竜{nl}皇竜と呼ばれる竜の次に強いと言われている",
-  "en": "",
+  "en": "A silver dragon who guards the Spirit Realm.{nl}Said to be second only to the Emperor Dragon.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*069,ダブルエックス*/"
  },
  {
@@ -704,9 +704,9 @@
   "idx": 70,
   "group": "monster_desc",
   "jp": "冥界と呼ばれる世界の王、ムゲンの腹心{nl}希望を食らい、人の心に悪夢をうつし出す",
-  "en": "",
+  "en": "Right hand of Mugen, king of the Netherworld.{nl}It eats hope and casts nightmares into human hearts.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*070,ナイトメア*/"
  },
  {
@@ -714,9 +714,9 @@
   "idx": 71,
   "group": "monster_desc",
   "jp": "物覚えが悪いオトボケモンスター{nl}戦闘体勢に入ると頭の玉を振り始める",
-  "en": "",
+  "en": "A scatterbrained monster that is slow to learn.{nl}Ready to fight, it starts swinging its head ball.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*071,ペン*/"
  },
  {
@@ -724,9 +724,9 @@
   "idx": 72,
   "group": "monster_desc",
   "jp": "きれいな水の中で暮らすモンスター{nl}汚いものには絶対に触れようとしない",
-  "en": "",
+  "en": "A monster that lives in clean water.{nl}It absolutely refuses to touch anything dirty.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*072,マリリン*/"
  },
  {
@@ -734,9 +734,9 @@
   "idx": 73,
   "group": "monster_desc",
   "jp": "のんびりと暮らしている野生モンスター{nl}こうふんすると頭の玉が大きくなる",
-  "en": "",
+  "en": "A wild monster that lives at its own easy pace.{nl}The ball on its head swells when it gets excited.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*073,チロル*/"
  },
  {
@@ -744,9 +744,9 @@
   "idx": 74,
   "group": "monster_desc",
   "jp": "おひるね大好きなノーテンキモンスター{nl}頭についてる玉はカタコリに効く薬になる",
-  "en": "",
+  "en": "A happy-go-lucky monster that loves its naps.{nl}The ball on its head is a cure for stiff shoulders.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*074,チロリン*/"
  },
  {
@@ -754,9 +754,9 @@
   "idx": 75,
   "group": "monster_desc",
   "jp": "果実に似た姿で敵をあざむく野生モンスター{nl}発達した筋肉で飛び跳ねて移動する",
-  "en": "",
+  "en": "A wild monster that fools enemies by posing as fruit.{nl}It bounds about on well-developed muscles.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*075,アップルラビー*/"
  },
  {
@@ -764,9 +764,9 @@
   "idx": 76,
   "group": "monster_desc",
   "jp": "アップルラビーの突然変異{nl}素早い動きと鋭い耳で身を守る",
-  "en": "",
+  "en": "A mutation of Apple Rabby.{nl}It guards itself with quick moves and sharp ears.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t\t/*076,カッター*/"
  },
  {
@@ -774,9 +774,9 @@
   "idx": 77,
   "group": "monster_desc",
   "jp": "氷で寝そべるのが好きな野生モンスター{nl}泳ぐ事も好きだが、犬かきでしか泳げない",
-  "en": "",
+  "en": "A wild monster that likes to sprawl on the ice.{nl}It likes to swim too, but can only dog-paddle.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*077,バフー*/"
  },
  {
@@ -784,9 +784,9 @@
   "idx": 78,
   "group": "monster_desc",
   "jp": "群れをつくって生活する野生モンスター{nl}牙は高く売れるが取る事は禁止されている",
-  "en": "",
+  "en": "A wild monster that lives in herds.{nl}Its tusks sell high, but taking them is banned.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*078,バフフーン*/"
  },
  {
@@ -794,9 +794,9 @@
   "idx": 79,
   "group": "monster_desc",
   "jp": "冬になると現れる赤毛のサルモンスター{nl}人間の言葉を真似て子供をダマす",
-  "en": "",
+  "en": "A red-haired monkey monster that appears in winter.{nl}It mimics human speech to trick children.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*079,サンタクローシ*/"
  },
  {
@@ -804,9 +804,9 @@
   "idx": 80,
   "group": "monster_desc",
   "jp": "収集家の間で人気の高いモンスター{nl}角で必死に攻撃している姿がまたキュート",
-  "en": "",
+  "en": "A monster that is popular with collectors.{nl}The way it jabs so hard with its horn is cute, too.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*080,ツノマリン*/"
  },
  {
@@ -814,9 +814,9 @@
   "idx": 81,
   "group": "monster_desc",
   "jp": "軟派で軽い性格のオチャメモンスター{nl}ドリル状のツノで貝を割って中身を食べる",
-  "en": "",
+  "en": "A playful monster, flirty and frivolous.{nl}Its drill horn cracks shells to get at the meat.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*081,ドリリュー*/"
  },
  {
@@ -824,9 +824,9 @@
   "idx": 82,
   "group": "monster_desc",
   "jp": "氷ダンジョンに暮らす力持ちのモンスター{nl}おなかが減ると見境なくなる食べる",
-  "en": "",
+  "en": "A mighty monster that lives in ice dungeons.{nl}When hungry, it eats anything and everything.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*082,ワイドス*/"
  },
  {
@@ -834,9 +834,9 @@
   "idx": 83,
   "group": "monster_desc",
   "jp": "吹雪の中で生活する野生モンスター{nl}見かけによらず結構グルメ",
-  "en": "",
+  "en": "A wild monster that lives in the blizzards.{nl}Despite its looks, it is quite the gourmet.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*083,イエティ*/"
  },
  {
@@ -844,9 +844,9 @@
   "idx": 84,
   "group": "monster_desc",
   "jp": "氷の魔法を操るドラゴン{nl}強力な魔力の影響で全身が凍りついている",
-  "en": "",
+  "en": "A dragon that wields ice magic.{nl}Its own strong magic has frozen it all over.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*084,フロストドラゴン*/"
  },
  {
@@ -854,9 +854,9 @@
   "idx": 85,
   "group": "monster_desc",
   "jp": "永く凍り続けた氷の中から生まれる妖精{nl}氷の神様と呼ばれている",
-  "en": "",
+  "en": "A fairy born from ice that has long stayed frozen.{nl}People call it the god of ice.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*085,クリオネ*/"
  },
  {
@@ -864,9 +864,9 @@
   "idx": 86,
   "group": "monster_desc",
   "jp": "海の周辺をふよふよ漂うモンスター{nl}地元ではタイマツ代わりに飼われている",
-  "en": "",
+  "en": "A monster that bobs and drifts around the sea.{nl}Locals keep them in place of torches.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*086,ピカピカ*/"
  },
  {
@@ -874,9 +874,9 @@
   "idx": 87,
   "group": "monster_desc",
   "jp": "低いうなり声でイカクする野生モンスター{nl}頭が絶えず光るのでライト代わりになる",
-  "en": "",
+  "en": "A wild monster that threatens with a low growl.{nl}Its head always glows, so it doubles as a lamp.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*087,ミラージュ*/"
  },
  {
@@ -884,9 +884,9 @@
   "idx": 88,
   "group": "monster_desc",
   "jp": "トゲで自分の身を守る野生モンスター{nl}トゲは成長とともに大きくなっていく",
-  "en": "",
+  "en": "A wild monster that guards itself with spines.{nl}The spines get bigger as it grows.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*088,ウニボー*/"
  },
  {
@@ -894,9 +894,9 @@
   "idx": 89,
   "group": "monster_desc",
   "jp": "特殊な粘膜とトゲで身を守る野生モンスター{nl}トゲはダイヤモンドより固く壊れる事がない",
-  "en": "",
+  "en": "A wild monster guarded by special slime and spines.{nl}Harder than diamond, its spines never break.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*089,トゲトゲス*/"
  },
  {
@@ -904,9 +904,9 @@
   "idx": 90,
   "group": "monster_desc",
   "jp": "神の羽をもつ野生モンスター{nl}空を散歩することが趣味らしい",
-  "en": "",
+  "en": "A wild monster with the wings of a god.{nl}Its hobby, it seems, is taking walks in the sky.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*090,マリン*/"
  },
  {
@@ -914,9 +914,9 @@
   "idx": 91,
   "group": "monster_desc",
   "jp": "素早く海を泳ぎ回る野生モンスター{nl}「海の流星」と呼ばれている",
-  "en": "",
+  "en": "A wild monster that swims swiftly through the sea.{nl}It is known as the \"Shooting Star of the Sea\".",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*091,アクアスター*/"
  },
  {
@@ -924,9 +924,9 @@
   "idx": 92,
   "group": "monster_desc",
   "jp": "高い攻撃力を誇る野生モンスター{nl}海の平和を乱す者を許さない",
-  "en": "",
+  "en": "A wild monster that boasts high attack power.{nl}It won't forgive those who disturb the sea's peace.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*092,ファラウェイ*/"
  },
  {
@@ -934,9 +934,9 @@
   "idx": 93,
   "group": "monster_desc",
   "jp": "世界中の海に生息する野生モンスター{nl}その皮膚は硬く料理する事は難しい",
-  "en": "",
+  "en": "A wild monster found in seas all over the world.{nl}Its skin is so tough that it is hard to cook.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*093,ギョジ*/"
  },
  {
@@ -944,9 +944,9 @@
   "idx": 94,
   "group": "monster_desc",
   "jp": "タコを住居にするヤドカリモンスター{nl}お互いに助け合って生活しているらしい",
-  "en": "",
+  "en": "A hermit crab monster with an octopus for a home.{nl}The two seem to live by helping each other.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*094,タコカリン*/"
  },
  {
@@ -954,9 +954,9 @@
   "idx": 95,
   "group": "monster_desc",
   "jp": "砂の下に隠れ生活する野生モンスター{nl}砂ダンゴのようなタマゴを産む",
-  "en": "",
+  "en": "A wild monster that lives hidden under the sand.{nl}It lays eggs that look like balls of sand.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*095,イコ*/"
  },
  {
@@ -964,9 +964,9 @@
   "idx": 96,
   "group": "monster_desc",
   "jp": "古代の書物にも登場する伝説モンスター{nl}全てを見抜く眼力を持つといわれる",
-  "en": "",
+  "en": "A legendary monster found even in ancient books.{nl}It is said to have eyes that see through all.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*096,サイコスコープ*/"
  },
  {
@@ -974,9 +974,9 @@
   "idx": 97,
   "group": "monster_desc",
   "jp": "渦巻き貝を背負う野生モンスター{nl}生れるとすぐにコウラを求めて旅立つ",
-  "en": "",
+  "en": "A wild monster with a spiral shell on its back.{nl}As soon as it is born, it sets out to find a shell.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*097,ヤリヤリ*/"
  },
  {
@@ -984,9 +984,9 @@
   "idx": 98,
   "group": "monster_desc",
   "jp": "己の身体を武器にする野生モンスター{nl}魔力を操り空中に浮遊する",
-  "en": "",
+  "en": "A wild monster that uses its own body as a weapon.{nl}It floats in midair by means of magic.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*098,グランドクロス*/"
  },
  {
@@ -994,9 +994,9 @@
   "idx": 99,
   "group": "monster_desc",
   "jp": "砂浜に暮らす野生モンスター{nl}普段は横歩きだが危険が迫ると真っすぐ走る",
-  "en": "",
+  "en": "A wild monster that lives on sandy beaches.{nl}It walks sideways, but runs straight when in danger.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*099,チョキ*/"
  },
  {
@@ -1004,9 +1004,9 @@
   "idx": 100,
   "group": "monster_desc",
   "jp": "巨大なハサミで攻撃してくる野生モンスター{nl}高級な食材として養殖もされている",
-  "en": "",
+  "en": "A wild monster that attacks with giant pincers.{nl}It is also farmed as a luxury food.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*100,デスクラブ*/"
  },
  {
@@ -1014,9 +1014,9 @@
   "idx": 101,
   "group": "monster_desc",
   "jp": "弱った獲物を捕食する狂暴な野生モンスター{nl}ミッドナイトによる海難事故は後をたたない",
-  "en": "",
+  "en": "A savage wild monster that preys on the weak.{nl}Sea accidents caused by Midnight never end.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*101,ミッドナイト*/"
  },
  {
@@ -1024,9 +1024,9 @@
   "idx": 102,
   "group": "monster_desc",
   "jp": "海賊達も恐れる狂暴な野生モンスター{nl}獲物は骨まで粉砕してから食べる",
-  "en": "",
+  "en": "A savage wild monster that even pirates fear.{nl}It crushes its prey, bones and all, before eating.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*102,サタンシャーク*/"
  },
  {
@@ -1034,9 +1034,9 @@
   "idx": 103,
   "group": "monster_desc",
   "jp": "やんちゃで勝ち気な性格のモンスター{nl}生意気だけど、かわいいので憎めない",
-  "en": "",
+  "en": "A naughty, headstrong monster.{nl}It's cheeky, but too cute to hate.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*103,ポポス*/"
  },
  {
@@ -1044,9 +1044,9 @@
   "idx": 104,
   "group": "monster_desc",
   "jp": "絶滅寸前の野生モンスター{nl}臆病なので、なかなか人間にはなつかない",
-  "en": "",
+  "en": "A wild monster on the verge of extinction.{nl}It is timid and doesn't easily take to humans.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*104,ポペス*/"
  },
  {
@@ -1054,9 +1054,9 @@
   "idx": 105,
   "group": "monster_desc",
   "jp": "海の底に暮らす伝説のモンスター{nl}海を荒らす者には容赦ない攻撃を与える",
-  "en": "",
+  "en": "A legendary monster that lives on the sea floor.{nl}It shows no mercy to those who ravage the sea.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*105,ポセイドン*/"
  },
  {
@@ -1064,9 +1064,9 @@
   "idx": 106,
   "group": "monster_desc",
   "jp": "沼に生息する野生モンスター{nl}鳴き声は美しい歌のように聞こえる",
-  "en": "",
+  "en": "A wild monster that lives in swamps.{nl}Its cry sounds like a beautiful song.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*106,タマリン*/"
  },
  {
@@ -1074,9 +1074,9 @@
   "idx": 107,
   "group": "monster_desc",
   "jp": "ひときわ美しい声で鳴く黄金色のタマリン{nl}夜の華麗なる演奏者である",
-  "en": "",
+  "en": "A golden Tamarin with an especially lovely voice.{nl}It is the splendid musician of the night.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*107,ゴルディオ*/"
  },
  {
@@ -1084,9 +1084,9 @@
   "idx": 108,
   "group": "monster_desc",
   "jp": "沼の上を飛び跳ねる野生モンスター{nl}雨が降るとよろこんで鳴きはじめる",
-  "en": "",
+  "en": "A wild monster that hops across the swamps.{nl}When it rains, it croaks for joy.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*108,ケロンパ*/"
  },
  {
@@ -1094,9 +1094,9 @@
   "idx": 109,
   "group": "monster_desc",
   "jp": "沼の女王と呼ばれる美しいモンスター{nl}魔法の力で人間に似た姿に変わる",
-  "en": "",
+  "en": "A beautiful monster called the Queen of the Swamp.{nl}By magic, it takes on a human-like form.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*109,セイレーン*/"
  },
  {
@@ -1104,9 +1104,9 @@
   "idx": 110,
   "group": "monster_desc",
   "jp": "ドロのような粘膜を全身にまとうモンスター{nl}近づいてきた小さな虫を食べて生活している",
-  "en": "",
+  "en": "A monster coated all over in mud-like slime.{nl}It lives on small bugs that come too close.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*110,ドーロ*/"
  },
  {
@@ -1114,9 +1114,9 @@
   "idx": 111,
   "group": "monster_desc",
   "jp": "人間によくなつく野生モンスター{nl}高い攻撃力からしばしば戦争にも利用される",
-  "en": "",
+  "en": "A wild monster that takes well to humans.{nl}Its attack power often sees it used in wars.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*111,ドレクン*/"
  },
  {
@@ -1124,9 +1124,9 @@
   "idx": 112,
   "group": "monster_desc",
   "jp": "暗がりを好む野生の巨大モンスター{nl}人間を襲って食べてしまう事も多い",
-  "en": "",
+  "en": "A huge wild monster that likes dark places.{nl}It often attacks humans and eats them.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*112,ドレイク*/"
  },
  {
@@ -1134,9 +1134,9 @@
   "idx": 113,
   "group": "monster_desc",
   "jp": "千年生きると伝えられる神秘モンスター{nl}土に穴をほって食糧を保存する",
-  "en": "",
+  "en": "A mystic monster said to live a thousand years.{nl}It digs holes in the ground to store its food.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*113,タトト*/"
  },
  {
@@ -1144,9 +1144,9 @@
   "idx": 114,
   "group": "monster_desc",
   "jp": "高い魔力を有する神秘モンスター{nl}他の生き物の生気を吸い取るといわれる",
-  "en": "",
+  "en": "A mystic monster with great magic power.{nl}It is said to suck the life from other creatures.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*114,タトールス*/"
  },
  {
@@ -1154,9 +1154,9 @@
   "idx": 115,
   "group": "monster_desc",
   "jp": "金色の光を身にまとう伝説のモンスター{nl}光の中から生まれたと伝えられている",
-  "en": "",
+  "en": "A legendary monster cloaked in golden light.{nl}Legend says it was born from within the light.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*115,ライトニング*/"
  },
  {
@@ -1164,9 +1164,9 @@
   "idx": 116,
   "group": "monster_desc",
   "jp": "闇夜に生きる野生モンスター{nl}死を予言する力があるとされている",
-  "en": "",
+  "en": "A wild monster that lives in the dark of night.{nl}It is believed to have the power to foretell death.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*116,カラス*/"
  },
  {
@@ -1174,9 +1174,9 @@
   "idx": 117,
   "group": "monster_desc",
   "jp": "水辺にくらす野生モンスター{nl}頭の皿が割れると精神の崩壊が起こる",
-  "en": "",
+  "en": "A wild monster that lives by the water.{nl}If the dish on its head breaks, so does its mind.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*117,カピ*/"
  },
  {
@@ -1184,9 +1184,9 @@
   "idx": 118,
   "group": "monster_desc",
   "jp": "水辺にくらす野生モンスター{nl}頭の皿が割れると死んでしまう",
-  "en": "",
+  "en": "A wild monster that lives by the water.{nl}If the dish on its head breaks, it dies.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*118,キピ*/"
  },
  {
@@ -1194,9 +1194,9 @@
   "idx": 119,
   "group": "monster_desc",
   "jp": "土の中で暮らす野生モンスター{nl}体全体がヌルヌルしている",
-  "en": "",
+  "en": "A wild monster that lives in the ground.{nl}Its whole body is slick and slimy.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t\t/*119,ムーワ*/"
  },
  {
@@ -1204,9 +1204,9 @@
   "idx": 120,
   "group": "monster_desc",
   "jp": "狂暴な巨大野生モンスター{nl}眠るときはとぐろを巻く",
-  "en": "",
+  "en": "A huge and savage wild monster.{nl}It coils itself up when it sleeps.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t\t\t/*120,デスムーワ*/"
  },
  {
@@ -1214,9 +1214,9 @@
   "idx": 121,
   "group": "monster_desc",
   "jp": "眼光鋭い狂暴な野生モンスター{nl}祖先は砂漠に生息していたらしい",
-  "en": "",
+  "en": "A savage wild monster with a piercing glare.{nl}Its ancestors seem to have lived in the desert.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*121,バジリスク*/"
  },
  {
@@ -1224,9 +1224,9 @@
   "idx": 122,
   "group": "monster_desc",
   "jp": "小動物を襲いエサにする水性野生モンスター{nl}落ち着きなく、常に動きまわっている",
-  "en": "",
+  "en": "An aquatic wild monster that preys on small animals.{nl}It is restless and always moving about.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*122,リザガン*/"
  },
  {
@@ -1234,9 +1234,9 @@
   "idx": 123,
   "group": "monster_desc",
   "jp": "大きなハサミが武器の水性野生モンスター{nl}水中・陸上どちらでも実力を発揮する",
-  "en": "",
+  "en": "An aquatic wild monster armed with big pincers.{nl}It shows its true strength in water and on land.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*123,リザンガ*/"
  },
  {
@@ -1244,9 +1244,9 @@
   "idx": 124,
   "group": "monster_desc",
   "jp": "水の精霊の恩恵を受けた神秘のリザンガ{nl}強力なモンコン技で敵を抹殺する",
-  "en": "",
+  "en": "A mystic Lizanga blessed by the water spirits.{nl}It wipes out enemies with a mighty MonCom Skill.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*124,リザンガ・ＶＸ*/"
  },
  {
@@ -1254,9 +1254,9 @@
   "idx": 125,
   "group": "monster_desc",
   "jp": "魔界の祝福をうけた黒き邪悪モンスター{nl}残忍な攻撃で敵の息の根を止める",
-  "en": "",
+  "en": "A wicked black monster blessed by the Demon Realm.{nl}Its cruel attacks finish enemies off.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*125,ブラック・ＶＸ*/"
  },
  {
@@ -1264,9 +1264,9 @@
   "idx": 126,
   "group": "monster_desc",
   "jp": "汚い水に好んで生息する野生モンスター{nl}祖先は足が生えていたらしい",
-  "en": "",
+  "en": "A wild monster that likes to live in dirty water.{nl}Its ancestors are said to have had legs.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*126,パク*/"
  },
  {
@@ -1274,9 +1274,9 @@
   "idx": 127,
   "group": "monster_desc",
   "jp": "汚染された水に好んで生息するモンスター{nl}昔は手と足が生えていたと史実にはある",
-  "en": "",
+  "en": "A monster that likes to live in polluted water.{nl}History says it once had both arms and legs.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*127,パクーパ*/"
  },
  {
@@ -1284,9 +1284,9 @@
   "idx": 128,
   "group": "monster_desc",
   "jp": "汚れた水から生れた公害モンスター{nl}汚染した川をさらに汚してしまう",
-  "en": "",
+  "en": "A pollution monster born from filthy water.{nl}It makes polluted rivers even dirtier.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*128,フラスグ*/"
  },
  {
@@ -1294,9 +1294,9 @@
   "idx": 129,
   "group": "monster_desc",
   "jp": "古くより幻とされてきた伝説モンスター{nl}学者達の努力によって絶滅は免れた",
-  "en": "",
+  "en": "A legendary monster, long thought to be a myth.{nl}Scholars worked hard to save it from extinction.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*129,ネッシャー*/"
  },
  {
@@ -1304,9 +1304,9 @@
   "idx": 130,
   "group": "monster_desc",
   "jp": "ふたつの頭をもつ伝説モンスター{nl}ふたつの頭は別々の思考を有す",
-  "en": "",
+  "en": "A legendary monster with two heads.{nl}Each of the two heads has a mind of its own.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*130,クロスネッシャー*/"
  },
  {
@@ -1314,9 +1314,9 @@
   "idx": 131,
   "group": "monster_desc",
   "jp": "とても苦労してきたモンスター{nl}３年間を土の中ですごす",
-  "en": "",
+  "en": "A monster that has had a very hard life.{nl}It spends three years under the ground.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t\t/*131,コロ*/"
  },
  {
@@ -1324,9 +1324,9 @@
   "idx": 132,
   "group": "monster_desc",
   "jp": "８年間を土の中ですごす野生モンスター{nl}気性はものすごく荒い",
-  "en": "",
+  "en": "A wild monster that spends eight years underground.{nl}It has an extremely rough temper.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*132,ランディータ*/"
  },
  {
@@ -1334,9 +1334,9 @@
   "idx": 133,
   "group": "monster_desc",
   "jp": "夜の森を飛び交う吸血モンスター{nl}吸血された者は血行が良くなると評判である",
-  "en": "",
+  "en": "A vampire monster that flits through night forests.{nl}Its victims rave about their improved circulation.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*133,キリングバット*/"
  },
  {
@@ -1344,9 +1344,9 @@
   "idx": 134,
   "group": "monster_desc",
   "jp": "洞くつに暮らす妖精モンスター{nl}冒険者のパートナーとして人気が高い",
-  "en": "",
+  "en": "A fairy monster that lives in caves.{nl}It is popular as a partner for adventurers.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*134,ピク*/"
  },
  {
@@ -1354,9 +1354,9 @@
   "idx": 135,
   "group": "monster_desc",
   "jp": "冥界から迷い込んだ心霊モンスター{nl}怪しい光で冒険者を惑わす",
-  "en": "",
+  "en": "A ghostly monster strayed from the Netherworld.{nl}It leads adventurers astray with its eerie light.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*135,ウィスプ*/"
  },
  {
@@ -1364,9 +1364,9 @@
   "idx": 136,
   "group": "monster_desc",
   "jp": "この世をさまよう心霊モンスター{nl}肉体は泥のようにくさりきっている",
-  "en": "",
+  "en": "A ghostly monster that wanders this world.{nl}Its flesh has rotted away to something like mud.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*136,ゾンミー*/"
  },
  {
@@ -1374,9 +1374,9 @@
   "idx": 137,
   "group": "monster_desc",
   "jp": "闇夜をさまようゾンミーの一種{nl}生前は有名な文学者であった",
-  "en": "",
+  "en": "A kind of Zommy that wanders the dark of night.{nl}In life, it was a famous man of letters.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*137,アッキー*/"
  },
  {
@@ -1384,9 +1384,9 @@
   "idx": 138,
   "group": "monster_desc",
   "jp": "骨だけで生きる心霊モンスター{nl}動く音が心地よいリズムを刻む",
-  "en": "",
+  "en": "A ghostly monster that lives on as bare bones.{nl}It rattles out a pleasant rhythm as it moves.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*138,コッツー*/"
  },
  {
@@ -1394,9 +1394,9 @@
   "idx": 139,
   "group": "monster_desc",
   "jp": "高い知能を持ったコッツー達のリーダー{nl}別の地方ではスケルトンとも呼ばれる",
-  "en": "",
+  "en": "The highly intelligent leader of the Kottsu.{nl}In other regions, it is also called a skeleton.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*139,コッツーナイト*/"
  },
  {
@@ -1404,9 +1404,9 @@
   "idx": 140,
   "group": "monster_desc",
   "jp": "満月の夜、空から降りてきたモンスター{nl}月のあるなしで顔色は全然違う",
-  "en": "",
+  "en": "It came down from the sky on a full-moon night.{nl}Its color is quite different when the moon is out.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*140,モノ*/"
  },
  {
@@ -1414,9 +1414,9 @@
   "idx": 141,
   "group": "monster_desc",
   "jp": "月の光を食べて生きる不思議モンスター{nl}その昔、月からやってきたといわれている",
-  "en": "",
+  "en": "A strange monster that lives by eating moonlight.{nl}It is said to have come from the moon long ago.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*141,モノース*/"
  },
  {
@@ -1424,9 +1424,9 @@
   "idx": 142,
   "group": "monster_desc",
   "jp": "最も恐れられている心霊モンスター{nl}体も心も芯からくさり果てている",
-  "en": "",
+  "en": "The most feared ghostly monster of all.{nl}Body and soul, it is rotten to the core.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*142,ドラゴンゾンビ*/"
  },
  {
@@ -1434,9 +1434,9 @@
   "idx": 143,
   "group": "monster_desc",
   "jp": "空中に浮かぶ不思議モンスター{nl}周囲を闇に変える能力がある",
-  "en": "",
+  "en": "A strange monster that floats in midair.{nl}It has the power to turn its surroundings dark.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*143,ジャド*/"
  },
  {
@@ -1444,9 +1444,9 @@
   "idx": 144,
   "group": "monster_desc",
   "jp": "なんでも食べる雑食モンスター{nl}嫌になるくらいしょっぱい顔をしている",
-  "en": "",
+  "en": "An omnivorous monster that will eat anything.{nl}The face it makes is so sour, it's depressing.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*144,タベロン*/"
  },
  {
@@ -1454,9 +1454,9 @@
   "idx": 145,
   "group": "monster_desc",
   "jp": "フンを食べて生活する野生モンスター{nl}１匹見かけたら３０匹はいると思っていい",
-  "en": "",
+  "en": "A wild monster that lives on droppings.{nl}If you see one, you can bet there are thirty.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*145,フンドウ*/"
  },
  {
@@ -1464,9 +1464,9 @@
   "idx": 146,
   "group": "monster_desc",
   "jp": "理性を失った人間モンスター{nl}怪しげな術を使い仲間を増やす",
-  "en": "",
+  "en": "A human monster that has lost all reason.{nl}It uses shady arts to add to its numbers.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*146,カザステ*/"
  },
  {
@@ -1474,9 +1474,9 @@
   "idx": 147,
   "group": "monster_desc",
   "jp": "きのこの姿に似ている野生モンスター{nl}頭の先端から白い粉をまきちらす",
-  "en": "",
+  "en": "A wild monster that looks like a mushroom.{nl}It scatters white powder from the tip of its head.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*147,キノピー*/"
  },
  {
@@ -1484,9 +1484,9 @@
   "idx": 148,
   "group": "monster_desc",
   "jp": "陸地に適応したギョジの一種{nl}土の中に巣をつくり集団で暮らす",
-  "en": "",
+  "en": "A kind of Gyoji that has adapted to land.{nl}It nests in the ground and lives in groups.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*148,ギョジー*/"
  },
  {
@@ -1494,9 +1494,9 @@
   "idx": 149,
   "group": "monster_desc",
   "jp": "すさまじい怨念の固まりであるモンスター{nl}大会のチケットを持つ人をおそうことが多い",
-  "en": "",
+  "en": "A monster that is one solid lump of awful grudges.{nl}It often attacks people with tournament tickets.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*149プラチナチケット*/"
  },
  {
@@ -1504,9 +1504,9 @@
   "idx": 150,
   "group": "monster_desc",
   "jp": "ナニかの固まりであるモンスター{nl}逃げ足だけは速いようなのだが．．",
-  "en": "",
+  "en": "A monster that is a solid lump of... something.{nl}It does seem quick at running away, but...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*150アンマン*/"
  },
  {
@@ -1514,9 +1514,9 @@
   "idx": 151,
   "group": "monster_desc",
   "jp": "鋭い目つきで冒険者をおどすモンスター{nl}何かのモンスターの進化体系と噂されている",
-  "en": "",
+  "en": "A monster whose sharp glare scares adventurers.{nl}Rumor has it that it evolved from some monster.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*151カルキ*/"
  },
  {
@@ -1524,9 +1524,9 @@
   "idx": 152,
   "group": "monster_desc",
   "jp": "高い知能を持つモンスター{nl}一部の地域でしか見つける事ができない",
-  "en": "",
+  "en": "A monster of high intelligence.{nl}It can only be found in certain regions.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*152カラテン*/"
  },
  {
@@ -1534,9 +1534,9 @@
   "idx": 153,
   "group": "monster_desc",
   "jp": "出会ったら最悪といわれるモンスター{nl}その強大なる力は全てのものを破壊する",
-  "en": "",
+  "en": "They say meeting this monster is the worst of luck.{nl}Its immense power destroys everything.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*153ガオウ*/"
  },
  {
@@ -1544,9 +1544,9 @@
   "idx": 154,
   "group": "monster_desc",
   "jp": "一部の地域でしか生息していないモンスター{nl}名前からくるとおり狙った獲物は逃がさない",
-  "en": "",
+  "en": "A monster that lives only in certain regions.{nl}True to its name, it never lets its target escape.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*154スナイパー*/"
  },
  {
@@ -1554,9 +1554,9 @@
   "idx": 155,
   "group": "monster_desc",
   "jp": "つい最近、辺境で発見されたモンスター{nl}風の精霊の化身ではないかと言われている",
-  "en": "",
+  "en": "A monster found only recently in a remote land.{nl}Some say it is a wind spirit in the flesh.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*155イズナ*/"
  },
  {
@@ -1564,9 +1564,9 @@
   "idx": 156,
   "group": "monster_desc",
   "jp": "体のプヨプヨ感がたまらないモンスター{nl}はるか昔は食用だったという一説もある",
-  "en": "",
+  "en": "A monster with an irresistibly squishy body.{nl}One theory says it was food in the distant past.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*156ミタマン*/"
  },
  {
@@ -1574,9 +1574,9 @@
   "idx": 157,
   "group": "monster_desc",
   "jp": "かなりオシャレなモンスター{nl}天を貫く塔にいる魔道士に改造されたらしい",
-  "en": "",
+  "en": "A very stylish monster.{nl}It seems a sorcerer in a sky-piercing tower rebuilt it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*157パルック*/"
  },
  {
@@ -1584,9 +1584,9 @@
   "idx": 158,
   "group": "monster_desc",
   "jp": "ペットフード缶を住処にしているモンスター{nl}初めて見る冒険者はまず腰を抜かす",
-  "en": "",
+  "en": "A monster that makes its home in a pet food can.{nl}Adventurers fall over in shock at first sight of it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*158ニャンカン*/"
  },
  {
@@ -1594,9 +1594,9 @@
   "idx": 159,
   "group": "monster_desc",
   "jp": "頭の不思議な円盤がかわいいモンスター{nl}頭の円盤が何かは未だに解明されていない",
-  "en": "",
+  "en": "A cute monster with a mysterious disc on its head.{nl}What the disc is has yet to be explained.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*159ロムジェル*/"
  },
  {
@@ -1604,9 +1604,9 @@
   "idx": 160,
   "group": "monster_desc",
   "jp": "姿も性格もガラの悪いモンスター{nl}不用意に近づくと大怪我をしてしまう",
-  "en": "",
+  "en": "A monster that is a thug in both looks and nature.{nl}Approach it carelessly and you'll be badly hurt.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*160ヒマワリムシ*/"
  },
  {
@@ -1614,9 +1614,9 @@
   "idx": 161,
   "group": "monster_desc",
   "jp": "ヒヨコムシの新型と思われるモンスター{nl}そのドリルは何でも貫く事が出来る",
-  "en": "",
+  "en": "A monster thought to be a new type of Hiyokomushi.{nl}That drill of its can pierce anything.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*161ドリルムシ*/"
  },
  {
@@ -1624,9 +1624,9 @@
   "idx": 162,
   "group": "monster_desc",
   "jp": "魔王の魔力により生み出されたモンスター{nl}頭の角で雷雲や落雷をよぶことが出来る",
-  "en": "",
+  "en": "A monster created by the magic of the Demon King.{nl}Its head horn calls thunderclouds and lightning.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*162パープルサンダー*/"
  },
  {
@@ -1634,9 +1634,9 @@
   "idx": 163,
   "group": "monster_desc",
   "jp": "目立つ体をしたモンスター{nl}見つけやすいがある地域にしか生息してない",
-  "en": "",
+  "en": "A monster with a body that stands out.{nl}It's easy to spot, but lives in only one region.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*163ゲロック*/"
  },
  {
@@ -1644,9 +1644,9 @@
   "idx": 164,
   "group": "monster_desc",
   "jp": "とある研究所で誕生したモンスター{nl}暴走して研究所を逃げ出し細々と生きている",
-  "en": "",
+  "en": "A monster born in a certain laboratory.{nl}It ran amok, fled the lab, and now barely scrapes by.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*164ゲドリン*/"
  },
  {
@@ -1654,9 +1654,9 @@
   "idx": 165,
   "group": "monster_desc",
   "jp": "とある研究所で誕生したモンスター{nl}暴走して研究所を逃げ出し細々と生きている",
-  "en": "",
+  "en": "A monster born in a certain laboratory.{nl}It ran amok, fled the lab, and now barely scrapes by.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*165サーピー*/"
  },
  {
@@ -1664,9 +1664,9 @@
   "idx": 166,
   "group": "monster_desc",
   "jp": "ミュージシャンの魂が乗り移ったモンスター{nl}歌はうまいのだが夜まで歌うのは困りもの",
-  "en": "",
+  "en": "A monster possessed by the soul of a musician.{nl}It sings well, but singing into the night is a pain.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*166ギターヒーロー*/"
  },
  {
@@ -1674,9 +1674,9 @@
   "idx": 167,
   "group": "monster_desc",
   "jp": "明らかにおめでたい形をしたモンスター{nl}１月１日になると飾られている事が多い",
-  "en": "",
+  "en": "A monster with a plainly festive shape.{nl}It is often seen on display come January 1st.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*167モチニゲ*/"
  },
  {
@@ -1684,9 +1684,9 @@
   "idx": 168,
   "group": "monster_desc",
   "jp": "自分の体の果物を食べて生活するモンスター{nl}自給自足の生活のため生存能力は高い",
-  "en": "",
+  "en": "A monster that lives on the fruit of its own body.{nl}Being self-sufficient, it is good at surviving.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*168リザージュ*/"
  },
  {
@@ -1694,9 +1694,9 @@
   "idx": 169,
   "group": "monster_desc",
   "jp": "人間にもよくなつく頭のいいモンスター{nl}しぐさの一つ一つがカワイイ",
-  "en": "",
+  "en": "A smart monster that takes well to humans.{nl}Every little thing it does is cute.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*169ハックルドック*/"
  },
  {
@@ -1704,9 +1704,9 @@
   "idx": 170,
   "group": "monster_desc",
   "jp": "ある意味、始まりでもあるゾンビモンスター{nl}死ぬことがないので増え続けるばかりである",
-  "en": "",
+  "en": "A zombie monster that is, in a sense, number one.{nl}It never dies, so it just keeps multiplying.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*170ゾンビユウイチ*/"
  },
  {
@@ -1714,9 +1714,9 @@
   "idx": 171,
   "group": "monster_desc",
   "jp": "神秘の力を持つジゾウモンスター{nl}たまに後光が見える事がある",
-  "en": "",
+  "en": "A Jizo statue monster with mystic powers.{nl}Now and then, you can see a halo behind it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*171マホウジゾウ*/"
  },
  {
@@ -1724,9 +1724,9 @@
   "idx": 172,
   "group": "monster_desc",
   "jp": "何かと謎が多いモンスター{nl}かぶっている帽子は鉄よりも固い",
-  "en": "",
+  "en": "A monster with all sorts of mysteries about it.{nl}The hat it wears is harder than iron.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*172ピクマル*/"
  },
  {
@@ -1734,9 +1734,9 @@
   "idx": 173,
   "group": "monster_desc",
   "jp": "世界一、値段の高いダイヤが体のモンスター{nl}確かに硬いのだが、かなりもろい",
-  "en": "",
+  "en": "Its body is the most expensive diamond in the world.{nl}It is hard, to be sure, but it is also very brittle.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*173ダイヤヘッズ*/"
  },
  {
@@ -1744,9 +1744,9 @@
   "idx": 174,
   "group": "monster_desc",
   "jp": "空気が入った瞬間、命を有したモンスター{nl}中の空気が抜けるとその寿命は終わる",
-  "en": "",
+  "en": "A monster that came alive the moment air went in.{nl}When the air inside leaks out, its life is over.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*174バルーンボム*/"
  },
  {
@@ -1754,9 +1754,9 @@
   "idx": 175,
   "group": "monster_desc",
   "jp": "あらゆる属性の魔法を使いこなすモンスター{nl}自分より強いやつを見ると血が騒ぐらしい",
-  "en": "",
+  "en": "A monster versed in the magic of every element.{nl}It gets fired up when it sees someone stronger.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*175マジジャン*/"
  },
  {
@@ -1764,9 +1764,9 @@
   "idx": 176,
   "group": "monster_desc",
   "jp": "決して溶けない氷を身にまとうモンスター{nl}その氷は鋭利な刃にもなる",
-  "en": "",
+  "en": "A monster clad in ice that never melts.{nl}That ice also serves as a sharp blade.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*176コオリソルジャー*/"
  },
  {
@@ -1774,9 +1774,9 @@
   "idx": 177,
   "group": "monster_desc",
   "jp": "燃える闘志が無限大のモンスター{nl}闘志が空回りする事もしばしば",
-  "en": "",
+  "en": "A monster whose burning spirit knows no limit.{nl}That spirit often just spins its wheels.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t\t/*177ホノオソルジャー*/"
  },
  {
@@ -1784,9 +1784,9 @@
   "idx": 178,
   "group": "monster_desc",
   "jp": "風の精霊の力を借りているモンスター{nl}その体は常に風に守られている",
-  "en": "",
+  "en": "A monster that borrows the power of wind spirits.{nl}Its body is always protected by the wind.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*178カゼソルジャー*/"
  },
  {
@@ -1794,9 +1794,9 @@
   "idx": 179,
   "group": "monster_desc",
   "jp": "完全に機械化されたヒヨコムシ{nl}完全な戦闘仕様になり殺りくマシーンと化した",
-  "en": "",
+  "en": "A completely mechanized Hiyokomushi.{nl}Fully fitted for battle, it became a killing machine.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*179エビロボ*/"
  },
  {
@@ -1804,9 +1804,9 @@
   "idx": 180,
   "group": "monster_desc",
   "jp": "よく手作り弁当に入ってるアレなモンスター{nl}なぜ命が誕生したのかは永遠の謎である",
-  "en": "",
+  "en": "You know, that thing you see in homemade lunches.{nl}How it came to life is an eternal mystery.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*180タコウィンナー*/"
  }
 ]

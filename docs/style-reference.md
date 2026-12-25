@@ -8,9 +8,9 @@ A line any speaker could have said is a mistake. Left: the Japanese marker. Righ
 | Chiffon | plain ボク, cheerful boy | warm, upbeat, a little naive; "Hey, {hero}!" |
 | Alanis | stammers あ、あの / わ、私, です | a stammer on the first word of a line ("Um, w-well..."), apologises, over-polite. One stammer per box, not per word |
 | Johnny | オレ, ヘイ, オゥ, グッバイ, サンキュゥ, ベイベェ | cool stray cat: "Hey", "Yo", "baby", "Later!"; his English loanwords stay as swagger |
-| Page | 拙者, でごぢゃる (a childish でござる) | mock-ninja, lisped old speech: "This one...", "-eth" never; end many lines with ", dat it is!" / "I does!"; e.g. "I shall not lose, dat I shan't!" |
+| Page | 拙者, でごぢゃる (a childish でござる) | a child playing ninja: samurai-film speech with an echo tag for でごぢゃる: ", that I am!", ", that it is!", ", that I shall!"; "this humble ninja" for 拙者 now and then, else "I". Grammar stays correct; no "-eth" |
 | Pyokok | オラ, 貴様, ビッキ族の名にかけ | country warrior: stiff vows in a rustic mouth, "I reckon", "ya", "by the name of the Bikki!"; hates being called a monster |
-| Bonzo | 僕/オイドン, ダス | big gentle bear: "yessir", "I do declare"; slow, courteous Southern ("Pleased to meet y'all, yessir!") |
+| Bonzo | 僕/オイドン, ダス | big gentle bear: "yessir", "I do declare"; slow, courteous Southern ("Pleased to meet you, yessir!"); vary it, not a "yessir" on every line |
 | Jimmy | ボク, ビンボー人, これだから凡人は | spoiled rich kid: "peasant", "poor people", "Honestly, commoners...", "Papa" |
 | Josephina | ワタシ, {hero}クン, フフ, カナ, ネ | teasing mermaid: "Mm-hm", "darling" (not for the player's sex: fine), trailing "...hm?" |
 | Leila | きゃははは, だよぉ, drawn vowels | manic giggler: "Kyahahahaha!" kept, stretched words ("Sooo fun!") |
@@ -41,7 +41,7 @@ A line any speaker could have said is a mistake. Left: the Japanese marker. Righ
 
 | JP | EN | why |
 |---|---|---|
-| 拙者は免許皆伝になるためにも・・ / ここで負けるわけには{nl}いかないでごぢゃる | If I wants to be a master ninja... / I can't be losin' here,{nl}dat I can't! | childish ninja, not generic polite |
+| 拙者は免許皆伝になるためにも・・ / ここで負けるわけには{nl}いかないでごぢゃる | If this humble ninja is to be a true master... / I cannot lose here,{nl}that I cannot! | childish ninja, not generic polite |
 | 森の王者、ボンゾ！{nl}ただいま参上！ | Bonzo, King of the Forest,{nl}has arrived, yessir! | title order, the ダス |
 | あ、あの～・・ / ・・{hero}さんですよね？ | Um, w-well... / ...You're {hero}-san, right? | stammer once; -san after the variable |
 | あー、ヤダヤダ・・ / ビンボーがうつりそうだから{nl}ボクは帰るよ・・ | Ugh, gross... / Your poverty might be catching.{nl}I'm going home... | the insult is the joke |

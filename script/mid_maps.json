@@ -5,9 +5,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "炎の泉",
-  "en": "",
+  "en": "Fountain of Flame",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -16,9 +16,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "クルータの森",
-  "en": "",
+  "en": "Kuruta Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -27,9 +27,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "叫びの凍土",
-  "en": "",
+  "en": "Screaming Tundra",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -38,9 +38,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "改心の沼",
-  "en": "",
+  "en": "Repentance Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -49,9 +49,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "赤石の河",
-  "en": "",
+  "en": "Redstone River",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -60,9 +60,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "風の森",
-  "en": "",
+  "en": "Forest of Wind",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -71,9 +71,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "力の洞窟",
-  "en": "",
+  "en": "Cave of Power",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -82,9 +82,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ぽるるの森",
-  "en": "",
+  "en": "Pororu Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -93,9 +93,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "モレキュラ森",
-  "en": "",
+  "en": "Molecular Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -104,9 +104,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "我慢の塔",
-  "en": "",
+  "en": "Tower of Patience",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -115,9 +115,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "輝く海",
-  "en": "",
+  "en": "Shining Sea",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -126,9 +126,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "恐怖の世界",
-  "en": "",
+  "en": "World of Terror",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -137,9 +137,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "灼熱の氷",
-  "en": "",
+  "en": "Scorching Ice",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -148,9 +148,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "メタルの穴場",
-  "en": "",
+  "en": "Secret Metal Spot",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -159,9 +159,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "激怒の森",
-  "en": "",
+  "en": "Forest of Rage",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -170,9 +170,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "覇王の搭",
-  "en": "",
+  "en": "Overlord's Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -181,9 +181,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "深い赤の沼",
-  "en": "",
+  "en": "Deep Red Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -192,9 +192,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "魔道神殿",
-  "en": "",
+  "en": "Temple of Sorcery",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -203,9 +203,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "幻の砦",
-  "en": "",
+  "en": "Phantom Fortress",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -214,9 +214,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "白銀の森",
-  "en": "",
+  "en": "Silver Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -225,9 +225,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "古格の氷原",
-  "en": "",
+  "en": "Time-Honored Icefield",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -236,9 +236,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "灼熱地獄",
-  "en": "",
+  "en": "Scorching Hell",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -247,9 +247,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "邪欲の塔",
-  "en": "",
+  "en": "Tower of Wicked Lust",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -258,9 +258,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "横浜地下道",
-  "en": "",
+  "en": "Yokohama Underpass",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -269,9 +269,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "堕天使の沼",
-  "en": "",
+  "en": "Fallen Angel Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -280,9 +280,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "英知の氷樹",
-  "en": "",
+  "en": "Ice Tree of Wisdom",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -291,9 +291,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "静寂の海",
-  "en": "",
+  "en": "Sea of Silence",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -302,9 +302,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "戯れの森",
-  "en": "",
+  "en": "Frolicking Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -313,9 +313,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "紅水晶窟",
-  "en": "",
+  "en": "Rose Quartz Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -324,9 +324,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "叫びの洞窟",
-  "en": "",
+  "en": "Cave of Screams",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -335,9 +335,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "心のほこら",
-  "en": "",
+  "en": "Shrine of the Heart",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -346,9 +346,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "泉の痕",
-  "en": "",
+  "en": "Traces of a Spring",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -357,9 +357,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "氷の原野",
-  "en": "",
+  "en": "Icy Wilds",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -368,9 +368,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "母胎回帰の洞",
-  "en": "",
+  "en": "Return-to-Womb Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -379,9 +379,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "まごころの森",
-  "en": "",
+  "en": "Forest of Sincerity",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -390,9 +390,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "守護の沼",
-  "en": "",
+  "en": "Guardian Swamp",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -401,9 +401,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "富士の氷室",
-  "en": "",
+  "en": "Fuji Ice Cellar",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -412,9 +412,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "悪魔の城",
-  "en": "",
+  "en": "Devil's Castle",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -423,9 +423,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "まぼろしの搭",
-  "en": "",
+  "en": "Phantom Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -434,9 +434,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "精霊の杜",
-  "en": "",
+  "en": "Spirit Grove",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -445,9 +445,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ケイブ洞窟",
-  "en": "",
+  "en": "Cave Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -456,9 +456,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "落雷の沼",
-  "en": "",
+  "en": "Thunderbolt Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -467,9 +467,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "赤き裁きの場",
-  "en": "",
+  "en": "Red Judgment Hall",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -478,9 +478,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ソレイユの沼",
-  "en": "",
+  "en": "Soleil Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -489,9 +489,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "凍土の密林",
-  "en": "",
+  "en": "Tundra Jungle",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -500,9 +500,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "舞火の沼",
-  "en": "",
+  "en": "Dancing Fire Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -511,9 +511,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "神の宝物殿",
-  "en": "",
+  "en": "God's Treasure House",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -522,9 +522,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "漢の海",
-  "en": "",
+  "en": "Sea of Real Men",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -533,9 +533,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "小吉の海",
-  "en": "",
+  "en": "Sea of Small Luck",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -544,9 +544,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ぶきみな森",
-  "en": "",
+  "en": "Eerie Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -555,9 +555,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "恋慕の搭",
-  "en": "",
+  "en": "Tower of Yearning",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -566,9 +566,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "鉱山の跡地",
-  "en": "",
+  "en": "Abandoned Mine",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -577,9 +577,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "聖の海",
-  "en": "",
+  "en": "Holy Sea",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -588,9 +588,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "光る刃の氷窟",
-  "en": "",
+  "en": "Bright Blade Ice Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -599,9 +599,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "きずなの氷河",
-  "en": "",
+  "en": "Glacier of Bonds",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -610,9 +610,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "恵みの樹林",
-  "en": "",
+  "en": "Grove of Blessings",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -621,9 +621,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "空庭",
-  "en": "",
+  "en": "Sky Garden",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=4"
  },
  {
@@ -632,9 +632,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "俺の洞窟",
-  "en": "",
+  "en": "My Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -643,9 +643,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "シークの墓標",
-  "en": "",
+  "en": "Sheik's Tombstone",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -654,9 +654,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "吐息の氷城",
-  "en": "",
+  "en": "Ice Castle of Sighs",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -665,9 +665,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "天命永遠洞",
-  "en": "",
+  "en": "Eternal Fate Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -676,9 +676,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "入れ食いの沼",
-  "en": "",
+  "en": "Nonstop Bite Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -687,9 +687,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "青く広い海",
-  "en": "",
+  "en": "Wide Blue Sea",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -698,9 +698,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "清き心の大海",
-  "en": "",
+  "en": "Ocean of Pure Heart",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -709,9 +709,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "永遠の聖所",
-  "en": "",
+  "en": "Eternal Sanctuary",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -720,9 +720,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "終りの沼",
-  "en": "",
+  "en": "Swamp of the End",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -731,9 +731,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "彼女の流氷",
-  "en": "",
+  "en": "Her Drift Ice",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -742,9 +742,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "最後の塔",
-  "en": "",
+  "en": "The Last Tower",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -753,9 +753,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "人形の寝室",
-  "en": "",
+  "en": "Doll's Bedroom",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -764,9 +764,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "春の沼",
-  "en": "",
+  "en": "Springtime Swamp",
   "max": 6,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -775,9 +775,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "月光の海",
-  "en": "",
+  "en": "Moonlight Sea",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -786,9 +786,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "黒の氷原",
-  "en": "",
+  "en": "Black Icefield",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -797,9 +797,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "知聖の塔",
-  "en": "",
+  "en": "Tower of Holy Wisdom",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -808,9 +808,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "乙女の氷原",
-  "en": "",
+  "en": "Maiden's Icefield",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -819,9 +819,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "狂う森",
-  "en": "",
+  "en": "Forest Gone Mad",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -830,9 +830,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "美の森",
-  "en": "",
+  "en": "Forest of Beauty",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -841,9 +841,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "デファイン洞",
-  "en": "",
+  "en": "Define Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -852,9 +852,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "桜水晶の座",
-  "en": "",
+  "en": "Cherry Quartz Seat",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -863,9 +863,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "汚れた湖",
-  "en": "",
+  "en": "Polluted Lake",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -874,9 +874,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "厄の樹林",
-  "en": "",
+  "en": "Woods of Misfortune",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -885,9 +885,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ぎちぎち洞窟",
-  "en": "",
+  "en": "Jam-Packed Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -896,9 +896,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "神秘の数字",
-  "en": "",
+  "en": "Mystic Numbers",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -907,9 +907,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "雅の森",
-  "en": "",
+  "en": "Elegant Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -918,9 +918,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "帝王への道",
-  "en": "",
+  "en": "Road to Emperor",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -929,9 +929,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "水晶の森",
-  "en": "",
+  "en": "Crystal Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -940,9 +940,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "へヴンズヒル",
-  "en": "",
+  "en": "Heaven's Hill",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -951,9 +951,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "復活の海原",
-  "en": "",
+  "en": "Sea of Resurrection",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -962,9 +962,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "おぐら水晶宮",
-  "en": "",
+  "en": "Ogura Crystal Palace",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -973,9 +973,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "新世界の果て",
-  "en": "",
+  "en": "New World's End",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -984,9 +984,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "どこまでも海",
-  "en": "",
+  "en": "Nothing but Sea",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -995,9 +995,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "プラグマ氷穴",
-  "en": "",
+  "en": "Pragma Ice Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1006,9 +1006,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "美容のほこら",
-  "en": "",
+  "en": "Beauty Shrine",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1017,9 +1017,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "とんぷーの海",
-  "en": "",
+  "en": "Tonpoo Sea",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1028,9 +1028,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "輝きの宮廷",
-  "en": "",
+  "en": "Radiant Court",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1039,9 +1039,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "蜃気楼の塔",
-  "en": "",
+  "en": "Mirage Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1050,9 +1050,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "中丸町植物園",
-  "en": "",
+  "en": "Nakamaru Arboretum",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1061,9 +1061,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "アイデア工場",
-  "en": "",
+  "en": "Idea Factory",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1072,9 +1072,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "花の墓場",
-  "en": "",
+  "en": "Flower Graveyard",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1083,9 +1083,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ハニカムの森",
-  "en": "",
+  "en": "Honeycomb Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1094,9 +1094,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "野獣の森",
-  "en": "",
+  "en": "Forest of Beasts",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1105,9 +1105,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "邪気の森",
-  "en": "",
+  "en": "Forest of Malice",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1116,9 +1116,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "男の海",
-  "en": "",
+  "en": "Sea of Men",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -1127,9 +1127,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "影の森",
-  "en": "",
+  "en": "Shadow Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -1138,9 +1138,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "無限凍土",
-  "en": "",
+  "en": "Infinite Tundra",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1149,9 +1149,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "海廊",
-  "en": "",
+  "en": "Sea Corridor",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=4"
  },
  {
@@ -1160,9 +1160,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ナルト海",
-  "en": "",
+  "en": "Naruto Sea",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1171,9 +1171,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "蒼い海",
-  "en": "",
+  "en": "Azure Sea",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -1182,9 +1182,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "右か左か洞窟",
-  "en": "",
+  "en": "Right or Left Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1193,9 +1193,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "繁盛の塔",
-  "en": "",
+  "en": "Tower of Good Trade",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1204,9 +1204,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "三つ又の塔",
-  "en": "",
+  "en": "Three-Pronged Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1215,9 +1215,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "あやかしの沼",
-  "en": "",
+  "en": "Ayakashi Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1226,9 +1226,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "泥沼街道",
-  "en": "",
+  "en": "Quagmire Highway",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1237,9 +1237,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "無縁の氷",
-  "en": "",
+  "en": "Ice Without Ties",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1248,9 +1248,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "百年氷",
-  "en": "",
+  "en": "Hundred-Year Ice",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -1259,9 +1259,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "零度の湖",
-  "en": "",
+  "en": "Zero Degree Lake",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1270,9 +1270,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "常春の森",
-  "en": "",
+  "en": "Endless Spring Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1281,9 +1281,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "こどくの森",
-  "en": "",
+  "en": "Lonely Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1292,9 +1292,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "みのりの森",
-  "en": "",
+  "en": "Fruitful Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1303,9 +1303,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ジレッタント",
-  "en": "",
+  "en": "Dilettante",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1314,9 +1314,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "忍苦の沼",
-  "en": "",
+  "en": "Swamp of Endurance",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1325,9 +1325,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "太古の沼",
-  "en": "",
+  "en": "Primeval Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1336,9 +1336,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "むささびの森",
-  "en": "",
+  "en": "Flying Squirrel Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1347,9 +1347,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "りんご沼",
-  "en": "",
+  "en": "Apple Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1358,9 +1358,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "清涼の沼",
-  "en": "",
+  "en": "Cool Clear Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1369,9 +1369,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "幸せの畑",
-  "en": "",
+  "en": "Field of Happiness",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1380,9 +1380,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "プライヤー沼",
-  "en": "",
+  "en": "Plier Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1391,9 +1391,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "怪しげ公園",
-  "en": "",
+  "en": "Shady Park",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1402,9 +1402,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "タオ水晶園",
-  "en": "",
+  "en": "Tao Crystal Garden",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1413,9 +1413,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "たそがれ園",
-  "en": "",
+  "en": "Twilight Garden",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1424,9 +1424,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "王の森",
-  "en": "",
+  "en": "King's Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -1435,9 +1435,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "うらめし高原",
-  "en": "",
+  "en": "Grudge Highlands",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1446,9 +1446,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "サーフェス塔",
-  "en": "",
+  "en": "Surface Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1457,9 +1457,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "魂の都",
-  "en": "",
+  "en": "City of Souls",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -1468,9 +1468,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "金竜降臨湿原",
-  "en": "",
+  "en": "Gold Dragon Advent",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1479,9 +1479,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ケムリス赤氷",
-  "en": "",
+  "en": "Kemuris Red Ice",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1490,9 +1490,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "父の森",
-  "en": "",
+  "en": "Father's Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -1501,9 +1501,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "神秘の小沼",
-  "en": "",
+  "en": "Little Mystic Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1512,9 +1512,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ほがらかの塔",
-  "en": "",
+  "en": "Cheerful Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1523,9 +1523,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "極寒地獄",
-  "en": "",
+  "en": "Frigid Hell",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1534,9 +1534,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ミンクの森",
-  "en": "",
+  "en": "Mink Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1545,9 +1545,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "大好き泥沼",
-  "en": "",
+  "en": "I Love Mud Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1556,9 +1556,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "なんかよう海",
-  "en": "",
+  "en": "What Do You Sea?",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1567,9 +1567,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "竜の眠る氷城",
-  "en": "",
+  "en": "Dragon's Rest Icehold",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1578,9 +1578,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "水晶村",
-  "en": "",
+  "en": "Crystal Village",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -1589,9 +1589,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "幻想平原",
-  "en": "",
+  "en": "Fantasy Plains",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1600,9 +1600,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "すっごい樹",
-  "en": "",
+  "en": "One Heck of a Tree",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1611,9 +1611,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "漂う氷山",
-  "en": "",
+  "en": "Drifting Iceberg",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1622,9 +1622,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ファンガス",
-  "en": "",
+  "en": "Fungus",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1633,9 +1633,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "安らぎの森",
-  "en": "",
+  "en": "Restful Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1644,9 +1644,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "深いぬかるみ",
-  "en": "",
+  "en": "Deep Mire",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1655,9 +1655,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "南極紀行",
-  "en": "",
+  "en": "Antarctic Travelogue",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1666,9 +1666,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "レッド壁",
-  "en": "",
+  "en": "Red Wall",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1677,9 +1677,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "くれないの道",
-  "en": "",
+  "en": "Crimson Road",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1688,9 +1688,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "きのこ狩り",
-  "en": "",
+  "en": "Mushroom Picking",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1699,9 +1699,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "イチゴ氷",
-  "en": "",
+  "en": "Strawberry Ice",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1710,9 +1710,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "トマト氷穴",
-  "en": "",
+  "en": "Tomato Ice Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1721,9 +1721,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "アヤシイ氷穴",
-  "en": "",
+  "en": "Suspicious Ice Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1732,9 +1732,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "あかあか参道",
-  "en": "",
+  "en": "Red-Red Shrine Path",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1743,9 +1743,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "麗しい月の森",
-  "en": "",
+  "en": "Lovely Moon Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1754,9 +1754,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "モリモリ森",
-  "en": "",
+  "en": "Foresty Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1765,9 +1765,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "リゾ－ト海岸",
-  "en": "",
+  "en": "Resort Beach",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1776,9 +1776,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "おやじの海",
-  "en": "",
+  "en": "Old Man's Sea",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1787,9 +1787,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "あおい海",
-  "en": "",
+  "en": "Blue Sea",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1798,9 +1798,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ナガ浜",
-  "en": "",
+  "en": "Naga Beach",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -1809,9 +1809,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "モンコ海峡",
-  "en": "",
+  "en": "Monko Strait",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1820,9 +1820,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "虹の都",
-  "en": "",
+  "en": "Rainbow City",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -1831,9 +1831,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "なつかし洞窟",
-  "en": "",
+  "en": "Nostalgia Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1842,9 +1842,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "魔族の洞窟",
-  "en": "",
+  "en": "Demonkind Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1853,9 +1853,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "へなちょこ穴",
-  "en": "",
+  "en": "Wimpy Hole",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1864,9 +1864,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "カクザ塔",
-  "en": "",
+  "en": "Kakuza Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1875,9 +1875,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ひよこむ市場",
-  "en": "",
+  "en": "Hiyokomarket",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1886,9 +1886,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "さっぱり塔",
-  "en": "",
+  "en": "Squeaky Clean Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1897,9 +1897,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "隠された森林",
-  "en": "",
+  "en": "Hidden Woods",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1908,9 +1908,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "勇気の森",
-  "en": "",
+  "en": "Forest of Courage",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1919,9 +1919,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "生き別れの海",
-  "en": "",
+  "en": "Sea of Parting",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -1930,9 +1930,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "悟りの森",
-  "en": "",
+  "en": "Forest of Awakening",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1941,9 +1941,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "魔女の森",
-  "en": "",
+  "en": "Witch's Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1952,9 +1952,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "お色気氷河",
-  "en": "",
+  "en": "Sexy Glacier",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1963,9 +1963,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "大地の懐",
-  "en": "",
+  "en": "Bosom of the Earth",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -1974,9 +1974,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "アタッチ沼",
-  "en": "",
+  "en": "Attach Swamp",
   "max": 10,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1985,9 +1985,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "筋肉盛り森",
-  "en": "",
+  "en": "Muscle-Bound Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -1996,9 +1996,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "さわやかな沼",
-  "en": "",
+  "en": "Refreshing Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2007,9 +2007,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "小さい海",
-  "en": "",
+  "en": "Small Sea",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2018,9 +2018,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "石塔",
-  "en": "",
+  "en": "Stone Tower",
   "max": 4,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=4"
  },
  {
@@ -2029,9 +2029,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "恨みの間",
-  "en": "",
+  "en": "Chamber of Grudges",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2040,9 +2040,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "眠る森",
-  "en": "",
+  "en": "Sleeping Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -2051,9 +2051,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "息づく世界",
-  "en": "",
+  "en": "Breathing World",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2062,9 +2062,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "閉ざされた森",
-  "en": "",
+  "en": "Sealed Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2073,9 +2073,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "さまよい墓場",
-  "en": "",
+  "en": "Wandering Graveyard",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2084,9 +2084,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "オーシャン海",
-  "en": "",
+  "en": "Ocean Sea",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2095,9 +2095,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "幻覚の森",
-  "en": "",
+  "en": "Hallucination Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2106,9 +2106,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "学びの森",
-  "en": "",
+  "en": "Forest of Learning",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2117,9 +2117,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "悶魂の森",
-  "en": "",
+  "en": "Anguished Soul Wood",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2128,9 +2128,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "悪魔の道",
-  "en": "",
+  "en": "Devil's Road",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2139,9 +2139,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "めまいの森",
-  "en": "",
+  "en": "Dizzy Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2150,9 +2150,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "カブ森",
-  "en": "",
+  "en": "Turnip Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -2161,9 +2161,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "輝く国",
-  "en": "",
+  "en": "Shining Land",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -2172,9 +2172,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "幽玄の森林",
-  "en": "",
+  "en": "Woods of Mystery",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2183,9 +2183,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "無添加の沼",
-  "en": "",
+  "en": "Additive-Free Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2194,9 +2194,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "永遠の塔",
-  "en": "",
+  "en": "Eternal Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2205,9 +2205,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ハピーロード",
-  "en": "",
+  "en": "Happy Road",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2216,9 +2216,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "シルバー氷河",
-  "en": "",
+  "en": "Silver Glacier",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2227,9 +2227,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ゴールド氷河",
-  "en": "",
+  "en": "Gold Glacier",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2238,9 +2238,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "どどどの洞窟",
-  "en": "",
+  "en": "Dododo Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2249,9 +2249,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "犬の学校",
-  "en": "",
+  "en": "Dog School",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2260,9 +2260,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "冷たい氷山",
-  "en": "",
+  "en": "Cold Iceberg",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2271,9 +2271,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "パンダ園",
-  "en": "",
+  "en": "Panda Park",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2282,9 +2282,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "エランの洞窟",
-  "en": "",
+  "en": "Elan Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2293,9 +2293,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "魔界の塔",
-  "en": "",
+  "en": "Demon Realm Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2304,9 +2304,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "マジェの遺跡",
-  "en": "",
+  "en": "Maje Ruins",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2315,9 +2315,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "セルシーの海",
-  "en": "",
+  "en": "Celsy Sea",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2326,9 +2326,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "エムニの洞窟",
-  "en": "",
+  "en": "Emuni Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2337,9 +2337,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ツクネの塔",
-  "en": "",
+  "en": "Tsukune Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2348,9 +2348,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "サエラの沼",
-  "en": "",
+  "en": "Saera Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2359,9 +2359,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "オビの森",
-  "en": "",
+  "en": "Obi Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2370,9 +2370,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "太陽の昇る海",
-  "en": "",
+  "en": "Sunrise Sea",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2381,9 +2381,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "賢者の洞窟",
-  "en": "",
+  "en": "Sage's Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2392,9 +2392,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "オボオボ塔",
-  "en": "",
+  "en": "Obo-Obo Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2403,9 +2403,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "繁栄の森",
-  "en": "",
+  "en": "Forest of Prosperity",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2414,9 +2414,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ドックの森",
-  "en": "",
+  "en": "Dock Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2425,9 +2425,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "パラノビーチ",
-  "en": "",
+  "en": "Parano Beach",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2436,9 +2436,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "鉄の箱",
-  "en": "",
+  "en": "Iron Box",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -2447,9 +2447,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ジムノグラン",
-  "en": "",
+  "en": "Gymnogran",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2458,9 +2458,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "森が一番",
-  "en": "",
+  "en": "Forests Are Best",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2469,9 +2469,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "超越の間",
-  "en": "",
+  "en": "Transcendence Hall",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2480,9 +2480,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "デジタルな海",
-  "en": "",
+  "en": "Digital Sea",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2491,9 +2491,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "無の灯台",
-  "en": "",
+  "en": "Lighthouse of Nothing",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2502,9 +2502,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "聖氷壁",
-  "en": "",
+  "en": "Holy Ice Wall",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -2513,9 +2513,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ティンツリー",
-  "en": "",
+  "en": "Tin Tree",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2524,9 +2524,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "きのこ村",
-  "en": "",
+  "en": "Mushroom Village",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2535,9 +2535,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ミルク金時",
-  "en": "",
+  "en": "Milk Kintoki",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2546,9 +2546,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ラ・ゼノ",
-  "en": "",
+  "en": "La Xeno",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2557,9 +2557,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "疑惑の赤",
-  "en": "",
+  "en": "Red of Suspicion",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2568,9 +2568,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "私の彼は塔",
-  "en": "",
+  "en": "My Guy Is a Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2579,9 +2579,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "陽気な森林",
-  "en": "",
+  "en": "Merry Woods",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2590,9 +2590,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "叫びの洞窟",
-  "en": "",
+  "en": "Cave of Screams",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2601,9 +2601,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "炎竜降臨遺跡",
-  "en": "",
+  "en": "Flame Dragon Advent",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2612,9 +2612,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "西への海路",
-  "en": "",
+  "en": "Sea Route West",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2623,9 +2623,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "修練場",
-  "en": "",
+  "en": "Training Ground",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -2634,9 +2634,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "星の宮",
-  "en": "",
+  "en": "Star Palace",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -2645,9 +2645,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "癒やしの沼",
-  "en": "",
+  "en": "Healing Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2656,9 +2656,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "輝きの海",
-  "en": "",
+  "en": "Sea of Radiance",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2667,9 +2667,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "むちゃ古い塔",
-  "en": "",
+  "en": "Crazy Old Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2678,9 +2678,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "そびえる森",
-  "en": "",
+  "en": "Towering Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2689,9 +2689,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "超浅い沼",
-  "en": "",
+  "en": "Super Shallow Swamp",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2700,9 +2700,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "王者のほこら",
-  "en": "",
+  "en": "Champion's Shrine",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2711,9 +2711,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "遊びの森",
-  "en": "",
+  "en": "Forest of Play",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2722,9 +2722,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "昆虫村",
-  "en": "",
+  "en": "Insect Village",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -2733,9 +2733,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "呪いの沼",
-  "en": "",
+  "en": "Cursed Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2744,9 +2744,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "陽の封印所",
-  "en": "",
+  "en": "Seal of the Sun",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2755,9 +2755,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "迷わずの森",
-  "en": "",
+  "en": "Never-Lost Forest",
   "max": 10,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2766,9 +2766,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "鳥獣保護区",
-  "en": "",
+  "en": "Wildlife Sanctuary",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2777,9 +2777,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "未練の心",
-  "en": "",
+  "en": "Lingering Heart",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2788,9 +2788,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "死霊の塔",
-  "en": "",
+  "en": "Tower of the Dead",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2799,9 +2799,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "水竜降臨の海",
-  "en": "",
+  "en": "Water Dragon Advent",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2810,9 +2810,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "痛みのほこら",
-  "en": "",
+  "en": "Shrine of Pain",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2821,9 +2821,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "じじいの秘密",
-  "en": "",
+  "en": "Gramps's Secret",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2832,9 +2832,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "黒竜降臨の洞",
-  "en": "",
+  "en": "Black Dragon Advent",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2843,9 +2843,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "白竜降臨の森",
-  "en": "",
+  "en": "White Dragon Advent",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2854,9 +2854,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "理力の海",
-  "en": "",
+  "en": "Sea of the Force",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2865,9 +2865,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "緑竜降臨の氷",
-  "en": "",
+  "en": "Green Dragon Advent",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2876,9 +2876,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "名利のほこら",
-  "en": "",
+  "en": "Fame and Gain Shrine",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2887,9 +2887,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "あみだ沼",
-  "en": "",
+  "en": "Amida Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2898,9 +2898,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "悪党の巣",
-  "en": "",
+  "en": "Villains' Den",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2909,9 +2909,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "無垢の結晶",
-  "en": "",
+  "en": "Crystal of Innocence",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -2920,9 +2920,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "きわものの森",
-  "en": "",
+  "en": "Oddball Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2931,9 +2931,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "地獄の街",
-  "en": "",
+  "en": "Hell Town",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2942,9 +2942,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "食糧の森",
-  "en": "",
+  "en": "Food Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2953,9 +2953,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "物見矢倉",
-  "en": "",
+  "en": "Lookout Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2964,9 +2964,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "青春の大氷河",
-  "en": "",
+  "en": "Big Glacier of Youth",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2975,9 +2975,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "希望の道",
-  "en": "",
+  "en": "Road of Hope",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -2986,9 +2986,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "祈りのほこら",
-  "en": "",
+  "en": "Shrine of Prayer",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -2997,9 +2997,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "凍てつく洞窟",
-  "en": "",
+  "en": "Freezing Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3008,9 +3008,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "花天宮",
-  "en": "",
+  "en": "Flower Heaven Palace",
   "max": 6,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -3019,9 +3019,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "雪女の繁華街",
-  "en": "",
+  "en": "Yuki-Onna Downtown",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3030,9 +3030,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "息吹の森",
-  "en": "",
+  "en": "Forest of Breath",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3041,9 +3041,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "収穫の森",
-  "en": "",
+  "en": "Harvest Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3052,9 +3052,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "暖冬ぎみの森",
-  "en": "",
+  "en": "Mildish Winter Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3063,9 +3063,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "根元の海",
-  "en": "",
+  "en": "Sea of Origins",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3074,9 +3074,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "泥流沼",
-  "en": "",
+  "en": "Mudflow Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -3085,9 +3085,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "アラモード沼",
-  "en": "",
+  "en": "A la Mode Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3096,9 +3096,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "赤光神殿",
-  "en": "",
+  "en": "Scarlet Glow Temple",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3107,9 +3107,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "古雅の森",
-  "en": "",
+  "en": "Forest of Old Grace",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3118,9 +3118,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "メルヘン茸",
-  "en": "",
+  "en": "Fairy Tale Mushroom",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3129,9 +3129,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ぷるる洞窟",
-  "en": "",
+  "en": "Jiggly Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3140,9 +3140,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "天に続く塔",
-  "en": "",
+  "en": "Tower to Heaven",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3151,9 +3151,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "しながわ沼",
-  "en": "",
+  "en": "Shinagawa Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3162,9 +3162,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "迷いの氷山",
-  "en": "",
+  "en": "Iceberg of Doubt",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3173,9 +3173,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "人工の森",
-  "en": "",
+  "en": "Man-Made Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3184,9 +3184,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "模造の森",
-  "en": "",
+  "en": "Imitation Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3195,9 +3195,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "みかか森",
-  "en": "",
+  "en": "Mikaka Forest",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3206,9 +3206,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "波打つ沼",
-  "en": "",
+  "en": "Rippling Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3217,9 +3217,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "レジストリ沼",
-  "en": "",
+  "en": "Registry Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3228,9 +3228,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "困苦の沼",
-  "en": "",
+  "en": "Swamp of Hardship",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3239,9 +3239,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "夕日の結晶",
-  "en": "",
+  "en": "Sunset Crystal",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3250,9 +3250,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ふれあいの森",
-  "en": "",
+  "en": "Friendly Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3261,9 +3261,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "遠泳大会会場",
-  "en": "",
+  "en": "Long Swim Meet Site",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3272,9 +3272,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "秘密基地跡",
-  "en": "",
+  "en": "Old Secret Base",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3283,9 +3283,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "悲痛の塔",
-  "en": "",
+  "en": "Tower of Grief",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3294,9 +3294,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "うひょひょ沼",
-  "en": "",
+  "en": "Woo-Hoo Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3305,9 +3305,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "凍える土地",
-  "en": "",
+  "en": "Freezing Land",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3316,9 +3316,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "長き春の森",
-  "en": "",
+  "en": "Long Spring Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3327,9 +3327,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "仮想森林",
-  "en": "",
+  "en": "Virtual Woods",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3338,9 +3338,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "吹雪の樹林",
-  "en": "",
+  "en": "Blizzard Woods",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3349,9 +3349,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "マッシュの森",
-  "en": "",
+  "en": "Mash Forest",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3360,9 +3360,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "千年樹",
-  "en": "",
+  "en": "Thousand-Year Tree",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -3371,9 +3371,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "厳冬の群沼",
-  "en": "",
+  "en": "Harsh Winter Swamps",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3382,9 +3382,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "紅の城",
-  "en": "",
+  "en": "Crimson Castle",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -3393,9 +3393,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "戻らずの氷丘",
-  "en": "",
+  "en": "Ice Hill of No Return",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3404,9 +3404,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "肥沃な海",
-  "en": "",
+  "en": "Fertile Sea",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3415,9 +3415,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "古代人の洞窟",
-  "en": "",
+  "en": "Ancients' Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3426,9 +3426,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "竜神の塔",
-  "en": "",
+  "en": "Dragon God Tower",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3437,9 +3437,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "斧伝説の沼",
-  "en": "",
+  "en": "Axe Legend Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3448,9 +3448,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "無限氷原",
-  "en": "",
+  "en": "Infinite Icefield",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3459,9 +3459,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "幻の神林",
-  "en": "",
+  "en": "Phantom Holy Wood",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3470,9 +3470,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "近所の雑木林",
-  "en": "",
+  "en": "Neighborhood Thicket",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3481,9 +3481,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "静寂の森",
-  "en": "",
+  "en": "Forest of Silence",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3492,9 +3492,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "湿気の多い沼",
-  "en": "",
+  "en": "Humid Swamp",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3503,9 +3503,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "リ・サ・ミグ",
-  "en": "",
+  "en": "Li Sa Mig",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3514,9 +3514,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ハイ・スィア",
-  "en": "",
+  "en": "High Sia",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3525,9 +3525,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "パンディム",
-  "en": "",
+  "en": "Pandim",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3536,9 +3536,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ミド・スィア",
-  "en": "",
+  "en": "Mid Sia",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3547,9 +3547,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "守樹",
-  "en": "",
+  "en": "Guardian Tree",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=4"
  },
  {
@@ -3558,9 +3558,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "約束された森",
-  "en": "",
+  "en": "Promised Forest",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3580,9 +3580,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "夢迷路",
-  "en": "",
+  "en": "Dream Maze",
   "max": 6,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -3591,9 +3591,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "小雪路",
-  "en": "",
+  "en": "Light Snow Road",
   "max": 6,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -3602,9 +3602,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "モチモチの国",
-  "en": "",
+  "en": "Chewy-Chewy Land",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3613,9 +3613,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "妖精の国",
-  "en": "",
+  "en": "Land of Fairies",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3624,9 +3624,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "妖怪湖",
-  "en": "",
+  "en": "Yokai Lake",
   "max": 6,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -3635,9 +3635,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "キノコの村",
-  "en": "",
+  "en": "Village of Mushrooms",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3646,9 +3646,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "バフーの森",
-  "en": "",
+  "en": "Buffoo Forest",
   "max": 10,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3657,9 +3657,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "きのこランド",
-  "en": "",
+  "en": "Mushroom Land",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3668,9 +3668,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ドラゴン氷河",
-  "en": "",
+  "en": "Dragon Glacier",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3679,9 +3679,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ラブ氷河",
-  "en": "",
+  "en": "Love Glacier",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3690,9 +3690,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "こううん洞窟",
-  "en": "",
+  "en": "Lucky Cave",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3701,9 +3701,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ダンジョン名",
-  "en": "",
+  "en": "Dungeon Name",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3712,9 +3712,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ダンジョン名",
-  "en": "",
+  "en": "Dungeon Name",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3723,9 +3723,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ダンジョン名",
-  "en": "",
+  "en": "Dungeon Name",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3734,9 +3734,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ダンジョン名",
-  "en": "",
+  "en": "Dungeon Name",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3745,9 +3745,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ダンジョン名",
-  "en": "",
+  "en": "Dungeon Name",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3756,9 +3756,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ダンジョン名",
-  "en": "",
+  "en": "Dungeon Name",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3767,9 +3767,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ダンジョン名",
-  "en": "",
+  "en": "Dungeon Name",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3778,9 +3778,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ダンジョン名",
-  "en": "",
+  "en": "Dungeon Name",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3789,9 +3789,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ダンジョン名",
-  "en": "",
+  "en": "Dungeon Name",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3800,9 +3800,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ダンジョン名",
-  "en": "",
+  "en": "Dungeon Name",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3811,9 +3811,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ダンジョン名",
-  "en": "",
+  "en": "Dungeon Name",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3822,9 +3822,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ダンジョン名",
-  "en": "",
+  "en": "Dungeon Name",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3833,9 +3833,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ダンジョン名",
-  "en": "",
+  "en": "Dungeon Name",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3844,9 +3844,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ダンジョン名",
-  "en": "",
+  "en": "Dungeon Name",
   "max": 13,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -3855,9 +3855,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "華姫の路",
-  "en": "",
+  "en": "Flower Princess Path",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3866,9 +3866,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "龍骨の路",
-  "en": "",
+  "en": "Dragon Bone Path",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3877,9 +3877,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "天狗の里",
-  "en": "",
+  "en": "Tengu Village",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3888,9 +3888,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "竜の祭壇",
-  "en": "",
+  "en": "Dragon Altar",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3899,9 +3899,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "中央砂漠",
-  "en": "",
+  "en": "Central Desert",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3910,9 +3910,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "魔界の森",
-  "en": "",
+  "en": "Demon Realm Forest",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3921,9 +3921,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "初心者の森",
-  "en": "",
+  "en": "Beginner's Forest",
   "max": 10,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3932,9 +3932,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "悪心の森",
-  "en": "",
+  "en": "Evil Heart Forest",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3943,9 +3943,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "古代遺跡",
-  "en": "",
+  "en": "Ancient Ruins",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3954,9 +3954,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "大冥宮",
-  "en": "",
+  "en": "Great Nether Palace",
   "max": 6,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=6"
  },
  {
@@ -3965,9 +3965,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "地獄の沼地",
-  "en": "",
+  "en": "Hell's Marsh",
   "max": 10,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3976,9 +3976,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "精霊の海",
-  "en": "",
+  "en": "Sea of Spirits",
   "max": 8,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=8"
  },
  {
@@ -3987,9 +3987,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "修行場の沼",
-  "en": "",
+  "en": "Training Swamp",
   "max": 10,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {
@@ -3998,9 +3998,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "旅立ちの遺跡",
-  "en": "",
+  "en": "Ruins of Departure",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=12"
  },
  {
@@ -4009,9 +4009,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "お助けの海",
-  "en": "",
+  "en": "Sea of Aid",
   "max": 10,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  }
 ]

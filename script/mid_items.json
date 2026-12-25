@@ -14,9 +14,9 @@
   "idx": 1,
   "group": "item_desc",
   "jp": "少しだけＨＰが回復する水{nl}体力が減った時に使おう",
-  "en": "",
+  "en": "Water that restores a little HP.{nl}Use it when your HP has dropped.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*001,元気水*/"
  },
  {
@@ -24,9 +24,9 @@
   "idx": 2,
   "group": "item_desc",
   "jp": "かなりＨＰが回復する水{nl}体力が大きく減った時に使おう",
-  "en": "",
+  "en": "Water that restores a lot of HP.{nl}Use it when your HP has dropped a lot.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*002,超元気水*/"
  },
  {
@@ -34,9 +34,9 @@
   "idx": 3,
   "group": "item_desc",
   "jp": "完全にＨＰが回復する水{nl}体力がすごく少ない時に使おう",
-  "en": "",
+  "en": "Water that restores all HP.{nl}Use it when your HP is terribly low.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*003,超元気水スーパー*/"
  },
  {
@@ -44,9 +44,9 @@
   "idx": 4,
   "group": "item_desc",
   "jp": "体の中の毒を消し去る水{nl}毒を受けている時に使おう",
-  "en": "",
+  "en": "Water that clears poison from the body.{nl}Use it when poisoned.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*004,毒消しの薬*/"
  },
  {
@@ -54,9 +54,9 @@
   "idx": 5,
   "group": "item_desc",
   "jp": "完全に眠気をなくす水{nl}戦闘で眠ってしまったら使おう",
-  "en": "",
+  "en": "Water that chases off all drowsiness.{nl}Use it if you fall asleep in battle.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*005,眠気覚ましの薬*/"
  },
  {
@@ -64,9 +64,9 @@
   "idx": 6,
   "group": "item_desc",
   "jp": "石の状態から元に戻す水{nl}石化したら使おう",
-  "en": "",
+  "en": "Water that turns stone back to normal.{nl}Use it when petrified.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*006,やわらかくなる薬*/"
  },
  {
@@ -74,9 +74,9 @@
   "idx": 7,
   "group": "item_desc",
   "jp": "毒、眠り、石化を完全に治す水{nl}ステータス異常の時に使おう",
-  "en": "",
+  "en": "Fully cures poison, sleep and stone.{nl}Use it for any status ailment.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*007,神秘の水*/"
  },
  {
@@ -84,9 +84,9 @@
   "idx": 8,
   "group": "item_desc",
   "jp": "ＨＰの最大値を上げる水{nl}弱点の強化などに使おう",
-  "en": "",
+  "en": "Water that raises maximum HP.{nl}Use it to shore up a weak point.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*008,長寿の霊水*/"
  },
  {
@@ -94,9 +94,9 @@
   "idx": 9,
   "group": "item_desc",
   "jp": "コウゲキの最大値を上げる水{nl}弱点の強化などに使おう",
-  "en": "",
+  "en": "Water that raises maximum Attack.{nl}Use it to shore up a weak point.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*009,増強の霊水*/"
  },
  {
@@ -104,9 +104,9 @@
   "idx": 10,
   "group": "item_desc",
   "jp": "シュビの最大値を上げる水{nl}弱点の強化などに使おう",
-  "en": "",
+  "en": "Water that raises maximum Defense.{nl}Use it to shore up a weak point.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*010,守護の霊水*/"
  },
  {
@@ -114,9 +114,9 @@
   "idx": 11,
   "group": "item_desc",
   "jp": "スバヤサの最大値を上げる水{nl}弱点の強化などに使おう",
-  "en": "",
+  "en": "Water that raises maximum Speed.{nl}Use it to shore up a weak point.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*011,速動の霊水*/"
  },
  {
@@ -124,9 +124,9 @@
   "idx": 12,
   "group": "item_desc",
   "jp": "マリョクの最大値を上げる水{nl}弱点の強化などに使おう",
-  "en": "",
+  "en": "Water that raises maximum Magic.{nl}Use it to shore up a weak point.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*012,魔法の霊水*/"
  },
  {
@@ -134,9 +134,9 @@
   "idx": 13,
   "group": "item_desc",
   "jp": "一瞬で町へ戻る事ができる{nl}ボス攻略後などに使おう",
-  "en": "",
+  "en": "Takes you back to town in an instant.{nl}Use it after beating a boss, for example.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*013,スカラベ*/"
  },
  {
@@ -144,9 +144,9 @@
   "idx": 14,
   "group": "item_desc",
   "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
-  "en": "",
+  "en": "A crest whose effect is unknown.{nl}What will you get? Use it and find out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*014,謎の紋章*/"
  },
  {
@@ -154,9 +154,9 @@
   "idx": 15,
   "group": "item_desc",
   "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
-  "en": "",
+  "en": "A crest whose effect is unknown.{nl}What will you get? Use it and find out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*015,謎の紋章*/"
  },
  {
@@ -164,9 +164,9 @@
   "idx": 16,
   "group": "item_desc",
   "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
-  "en": "",
+  "en": "A crest whose effect is unknown.{nl}What will you get? Use it and find out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*016,謎の紋章*/"
  },
  {
@@ -174,9 +174,9 @@
   "idx": 17,
   "group": "item_desc",
   "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
-  "en": "",
+  "en": "A crest whose effect is unknown.{nl}What will you get? Use it and find out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*017,謎の紋章*/"
  },
  {
@@ -184,9 +184,9 @@
   "idx": 18,
   "group": "item_desc",
   "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
-  "en": "",
+  "en": "A crest whose effect is unknown.{nl}What will you get? Use it and find out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*018,謎の紋章*/"
  },
  {
@@ -194,9 +194,9 @@
   "idx": 19,
   "group": "item_desc",
   "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
-  "en": "",
+  "en": "A crest whose effect is unknown.{nl}What will you get? Use it and find out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*019,謎の紋章*/"
  },
  {
@@ -204,9 +204,9 @@
   "idx": 20,
   "group": "item_desc",
   "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
-  "en": "",
+  "en": "A crest whose effect is unknown.{nl}What will you get? Use it and find out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*020,謎の紋章*/"
  },
  {
@@ -214,9 +214,9 @@
   "idx": 21,
   "group": "item_desc",
   "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
-  "en": "",
+  "en": "A crest whose effect is unknown.{nl}What will you get? Use it and find out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*021,謎の紋章*/"
  },
  {
@@ -224,9 +224,9 @@
   "idx": 22,
   "group": "item_desc",
   "jp": "淡い青の光を放つキレイな指輪{nl}おこづかいの足しになる",
-  "en": "",
+  "en": "A pretty ring with a pale blue glow.{nl}It makes for some extra pocket money.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*022,青く光る指輪*/"
  },
  {
@@ -234,9 +234,9 @@
   "idx": 23,
   "group": "item_desc",
   "jp": "うすい輝きを放つキレイな指輪{nl}おこづかいの足しになる",
-  "en": "",
+  "en": "A pretty ring with a faint sparkle.{nl}It makes for some extra pocket money.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*023,白く光る指輪*/"
  },
  {
@@ -244,9 +244,9 @@
   "idx": 24,
   "group": "item_desc",
   "jp": "まばゆい光を放つ神々しい指輪{nl}おこづかいの足しになる",
-  "en": "",
+  "en": "A divine ring that shines dazzlingly.{nl}It makes for some extra pocket money.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*024,神秘の指輪*/"
  },
  {
@@ -254,9 +254,9 @@
   "idx": 25,
   "group": "item_desc",
   "jp": "傷がつき、変形し、サビている指輪{nl}価値はあまりない",
-  "en": "",
+  "en": "A scratched, bent and rusty ring.{nl}It isn't worth much.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*025,変な指輪*/"
  },
  {
@@ -264,9 +264,9 @@
   "idx": 26,
   "group": "item_desc",
   "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
-  "en": "",
+  "en": "A crest whose effect is unknown.{nl}What will you get? Use it and find out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*026,謎の紋章*/"
  },
  {
@@ -274,9 +274,9 @@
   "idx": 27,
   "group": "item_desc",
   "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
-  "en": "",
+  "en": "A crest whose effect is unknown.{nl}What will you get? Use it and find out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*027,謎の紋章*/"
  },
  {
@@ -284,9 +284,9 @@
   "idx": 28,
   "group": "item_desc",
   "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
-  "en": "",
+  "en": "A crest whose effect is unknown.{nl}What will you get? Use it and find out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*028,謎の紋章*/"
  },
  {
@@ -294,9 +294,9 @@
   "idx": 29,
   "group": "item_desc",
   "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
-  "en": "",
+  "en": "A crest whose effect is unknown.{nl}What will you get? Use it and find out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*029,謎の紋章*/"
  },
  {
@@ -304,9 +304,9 @@
   "idx": 30,
   "group": "item_desc",
   "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
-  "en": "",
+  "en": "A crest whose effect is unknown.{nl}What will you get? Use it and find out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*030,修行の心得*/"
  },
  {
@@ -314,9 +314,9 @@
   "idx": 31,
   "group": "item_desc",
   "jp": "モンコン技を覚えさせる紋章{nl}紋章には聖なる紋様が刻まれてる",
-  "en": "",
+  "en": "A crest that teaches a MonCom Skill.{nl}It is carved with a holy pattern.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*031,聖の紋章*/"
  },
  {
@@ -324,9 +324,9 @@
   "idx": 32,
   "group": "item_desc",
   "jp": "モンコン技を覚えさせる紋章{nl}紋章には死の紋様が刻まれてる",
-  "en": "",
+  "en": "A crest that teaches a MonCom Skill.{nl}It is carved with the pattern of death.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*032,死の紋章*/"
  },
  {
@@ -334,9 +334,9 @@
   "idx": 33,
   "group": "item_desc",
   "jp": "モンコン技を覚えさせる紋章{nl}紋章には瞬を表す紋様が刻まれてる",
-  "en": "",
+  "en": "A crest that teaches a MonCom Skill.{nl}Its carved pattern means \"instant\".",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*033,瞬の紋章*/"
  },
  {
@@ -344,9 +344,9 @@
   "idx": 34,
   "group": "item_desc",
   "jp": "モンコン技を覚えさせる紋章{nl}紋章には天を表す紋様が刻まれてる",
-  "en": "",
+  "en": "A crest that teaches a MonCom Skill.{nl}Its carved pattern stands for heaven.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*034,天の紋章*/"
  },
  {
@@ -354,9 +354,9 @@
   "idx": 35,
   "group": "item_desc",
   "jp": "モンコン技を覚えさせる紋章{nl}紋章には邪なる紋様が刻まれてる",
-  "en": "",
+  "en": "A crest that teaches a MonCom Skill.{nl}It is carved with an evil pattern.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*035,邪の紋章*/"
  },
  {
@@ -364,9 +364,9 @@
   "idx": 36,
   "group": "item_desc",
   "jp": "モンコン技を覚えさせる紋章{nl}紋章には炎が描かれてる",
-  "en": "",
+  "en": "A crest that teaches a MonCom Skill.{nl}It has flames drawn on it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*036,紅蓮の紋章*/"
  },
  {
@@ -374,9 +374,9 @@
   "idx": 37,
   "group": "item_desc",
   "jp": "モンコン技を覚えさせる紋章{nl}紋章には氷が描かれてる",
-  "en": "",
+  "en": "A crest that teaches a MonCom Skill.{nl}It has ice drawn on it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*037,極寒の紋章*/"
  },
  {
@@ -384,9 +384,9 @@
   "idx": 38,
   "group": "item_desc",
   "jp": "モンコン技を覚えさせる紋章{nl}紋章には光が描かれてる",
-  "en": "",
+  "en": "A crest that teaches a MonCom Skill.{nl}It has light drawn on it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*038,天光の紋章*/"
  },
  {
@@ -394,9 +394,9 @@
   "idx": 39,
   "group": "item_desc",
   "jp": "モンコン技を覚えさせる紋章{nl}紋章には地が描かれてる",
-  "en": "",
+  "en": "A crest that teaches a MonCom Skill.{nl}It has the earth drawn on it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*039,大地の紋章*/"
  },
  {
@@ -404,9 +404,9 @@
   "idx": 40,
   "group": "item_desc",
   "jp": "モンコン技を覚えさせる紋章{nl}紋章には風が描かれてる",
-  "en": "",
+  "en": "A crest that teaches a MonCom Skill.{nl}It has wind drawn on it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*040,風牙の紋章*/"
  },
  {
@@ -414,9 +414,9 @@
   "idx": 41,
   "group": "item_desc",
   "jp": "モンコン技を覚えさせる紋章{nl}紋章には水が描かれてる",
-  "en": "",
+  "en": "A crest that teaches a MonCom Skill.{nl}It has water drawn on it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*041,水神の紋章*/"
  },
  {
@@ -424,9 +424,9 @@
   "idx": 42,
   "group": "item_desc",
   "jp": "モンコン技を覚えさせる紋章{nl}紋章には無を司る紋様が刻まれてる",
-  "en": "",
+  "en": "A crest that teaches a MonCom Skill.{nl}Its carved pattern governs the void.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*042,無の紋章*/"
  },
  {
@@ -434,9 +434,9 @@
   "idx": 43,
   "group": "item_desc",
   "jp": "モンコン技を覚えさせる紋章{nl}紋章には真を表す文字が刻まれてる",
-  "en": "",
+  "en": "A crest that teaches a MonCom Skill.{nl}Its carved letters stand for truth.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*043,真の紋章*/"
  },
  {
@@ -444,9 +444,9 @@
   "idx": 44,
   "group": "item_desc",
   "jp": "モンコン技を覚えさせる紋章{nl}紋章には空のイメージが描かれてる",
-  "en": "",
+  "en": "A crest that teaches a MonCom Skill.{nl}It has an image of the sky drawn on it.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*044,空の紋章*/"
  },
  {
@@ -454,9 +454,9 @@
   "idx": 45,
   "group": "item_desc",
   "jp": "特定モンスターを進化させる水{nl}レベルが２０以上ないと使えない",
-  "en": "",
+  "en": "Water that evolves certain monsters.{nl}It only works at level 20 or higher.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*045,赤い薬*/"
  },
  {
@@ -464,9 +464,9 @@
   "idx": 46,
   "group": "item_desc",
   "jp": "特定モンスターを進化させる水{nl}レベルが２０以上ないと使えない",
-  "en": "",
+  "en": "Water that evolves certain monsters.{nl}It only works at level 20 or higher.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*046,青い薬*/"
  },
  {
@@ -474,9 +474,9 @@
   "idx": 47,
   "group": "item_desc",
   "jp": "特定モンスターを進化させる水{nl}レベルが２０以上ないと使えない",
-  "en": "",
+  "en": "Water that evolves certain monsters.{nl}It only works at level 20 or higher.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*047,白い薬*/"
  },
  {
@@ -484,9 +484,9 @@
   "idx": 48,
   "group": "item_desc",
   "jp": "性別を変えるといわれる木の実{nl}レベルが２０以上ないと使えない",
-  "en": "",
+  "en": "A nut said to change a monster's sex.{nl}It only works at level 20 or higher.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*048,禁断の実*/"
  },
  {
@@ -494,9 +494,9 @@
   "idx": 49,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる葉{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "A leaf that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*049,虫食いの葉*/"
  },
  {
@@ -504,9 +504,9 @@
   "idx": 50,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる葉{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "A leaf that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*050,青き葉*/"
  },
  {
@@ -514,9 +514,9 @@
   "idx": 51,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる葉{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "A leaf that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*051,理想的な葉*/"
  },
  {
@@ -524,9 +524,9 @@
   "idx": 52,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる葉{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "A leaf that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*52,厄介な葉*/"
  },
  {
@@ -534,9 +534,9 @@
   "idx": 53,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる葉{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "A leaf that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*53,スジ付きの葉*/"
  },
  {
@@ -544,9 +544,9 @@
   "idx": 54,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる葉{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "A leaf that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*54,みずみずしい葉*/"
  },
  {
@@ -554,9 +554,9 @@
   "idx": 55,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる実{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "A nut that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*055,木の実のカケラ*/"
  },
  {
@@ -564,9 +564,9 @@
   "idx": 56,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる実{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "A nut that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*056,赤い木の実*/"
  },
  {
@@ -574,9 +574,9 @@
   "idx": 57,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる実{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "A nut that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*057,輝く木の実*/"
  },
  {
@@ -584,9 +584,9 @@
   "idx": 58,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる実{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "A nut that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*058,ミニミニナッツ*/"
  },
  {
@@ -594,9 +594,9 @@
   "idx": 59,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる実{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "A nut that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*059,ナッツ*/"
  },
  {
@@ -604,9 +604,9 @@
   "idx": 60,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる実{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "A nut that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*060,ビッグナッツ*/"
  },
  {
@@ -614,9 +614,9 @@
   "idx": 61,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる肉{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "Meat that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*061,食べかけの肉*/"
  },
  {
@@ -624,9 +624,9 @@
   "idx": 62,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる肉{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "Meat that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*062,人気の肉*/"
  },
  {
@@ -634,9 +634,9 @@
   "idx": 63,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる肉{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "Meat that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*063,黄金色の肉*/"
  },
  {
@@ -644,9 +644,9 @@
   "idx": 64,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる肉{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "Meat that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*064,くさい肉*/"
  },
  {
@@ -654,9 +654,9 @@
   "idx": 65,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる肉{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "Meat that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*065,肉*/"
  },
  {
@@ -664,9 +664,9 @@
   "idx": 66,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる肉{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "Meat that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*066,すばらしい肉*/"
  },
  {
@@ -674,9 +674,9 @@
   "idx": 67,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる魚{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "A fish that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*067,雑魚*/"
  },
  {
@@ -684,9 +684,9 @@
   "idx": 68,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる魚{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "A fish that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*068,魚*/"
  },
  {
@@ -694,9 +694,9 @@
   "idx": 69,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる魚{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "A fish that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*069,おおきい魚*/"
  },
  {
@@ -704,9 +704,9 @@
   "idx": 70,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる魚{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "A fish that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*070,くさった魚*/"
  },
  {
@@ -714,9 +714,9 @@
   "idx": 71,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる魚{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "A fish that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*071,生きた魚*/"
  },
  {
@@ -724,9 +724,9 @@
   "idx": 72,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる魚{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "A fish that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*072,うまい魚*/"
  },
  {
@@ -734,9 +734,9 @@
   "idx": 73,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる果物{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "A fruit that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*073,におう果物*/"
  },
  {
@@ -744,9 +744,9 @@
   "idx": 74,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる果物{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "A fruit that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*074,うれた果物*/"
  },
  {
@@ -754,9 +754,9 @@
   "idx": 75,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる果物{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "A fruit that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*075,デカイ果物*/"
  },
  {
@@ -764,9 +764,9 @@
   "idx": 76,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる果物{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "A fruit that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*076,きたない果実*/"
  },
  {
@@ -774,9 +774,9 @@
   "idx": 77,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる果物{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "A fruit that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*077,青い果実*/"
  },
  {
@@ -784,9 +784,9 @@
   "idx": 78,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる果物{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "A fruit that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*078,甘い果実*/"
  },
  {
@@ -794,9 +794,9 @@
   "idx": 79,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる虫{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "A bug that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*079,ヘナヘナ虫*/"
  },
  {
@@ -804,9 +804,9 @@
   "idx": 80,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる虫{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "A bug that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*080,クルクル虫*/"
  },
  {
@@ -814,9 +814,9 @@
   "idx": 81,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる虫{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "A bug that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*081,シャキシャキ虫*/"
  },
  {
@@ -824,9 +824,9 @@
   "idx": 82,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる虫{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "A bug that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*082,ゴキゴキ虫*/"
  },
  {
@@ -834,9 +834,9 @@
   "idx": 83,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる虫{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "A bug that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*083,カナカナ虫*/"
  },
  {
@@ -844,9 +844,9 @@
   "idx": 84,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる虫{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "A bug that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*084,カブカブ虫*/"
  },
  {
@@ -854,9 +854,9 @@
   "idx": 85,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる骨{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "A bone that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*085,ミニボーン*/"
  },
  {
@@ -864,9 +864,9 @@
   "idx": 86,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる骨{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "A bone that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t\t/*086,ボンボンボーン*/"
  },
  {
@@ -874,9 +874,9 @@
   "idx": 87,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる骨{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "A bone that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*087,デリシャスボーン*/"
  },
  {
@@ -884,9 +884,9 @@
   "idx": 88,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる骨{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "A bone that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*088,呪いの骨*/"
  },
  {
@@ -894,9 +894,9 @@
   "idx": 89,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる骨{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "A bone that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*089,骨*/"
  },
  {
@@ -904,9 +904,9 @@
   "idx": 90,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる骨{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "A bone that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*090,かがやく骨*/"
  },
  {
@@ -914,9 +914,9 @@
   "idx": 91,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる金属{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "Metal that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t/*091,鉛のコイン*/"
  },
  {
@@ -924,9 +924,9 @@
   "idx": 92,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる金属{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "Metal that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*092,鋼のコイン*/"
  },
  {
@@ -934,9 +934,9 @@
   "idx": 93,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる金属{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "Metal that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t/*093,白銀のコイン*/"
  },
  {
@@ -944,9 +944,9 @@
   "idx": 94,
   "group": "item_desc",
   "jp": "少しお腹をふくれさせる金属{nl}好物なら仲間に出来るかもしれない",
-  "en": "",
+  "en": "Metal that fills the belly a little.{nl}Monsters that love it might join you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t/*094,不幸のコイン*/"
  },
  {
@@ -954,9 +954,9 @@
   "idx": 95,
   "group": "item_desc",
   "jp": "かなりお腹をふくれさせる金属{nl}好物なら仲間に出来る可能性は半々",
-  "en": "",
+  "en": "Metal that fills the belly quite a bit.{nl}Monsters that love it join half the time.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*095,運命のコイン*/"
  },
  {
@@ -964,9 +964,9 @@
   "idx": 96,
   "group": "item_desc",
   "jp": "すごくお腹をふくれさせる金属{nl}好物なら仲間に出来る可能性は大",
-  "en": "",
+  "en": "Metal that fills the belly right up.{nl}Monsters that love it are likely to join.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ";\t\t\t\t/*096,幸福のコイン*/"
  }
 ]

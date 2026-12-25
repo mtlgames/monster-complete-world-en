@@ -82,8 +82,28 @@ LINE_MAX    equ 272         ; last pen position that still draws
 .org 0x80028BBC             ; name entry: the typed name sits over one underscore per letter (0x80 = fixed pitch)
     ori  v0,zero,0x80 | CELL
 
+.org 0x8007EFD0             ; random dungeon names: two parts out of one list, each with a capital ("TonKazuki")
+    jal  join_name
+.org 0x80085620
+    jal  join_name
+
 ; ---------------------------------------------------------------- code and data in the freed kanji font
 .org FREE
+
+; join_name(a0 = first part, a1 = second part): strcat, with the second part's first letter made small
+join_name:
+    move t0,a0
+@@end:
+    lbu  t1,0(t0)
+    nop
+    bnez t1,@@end
+    addiu t0,t0,1
+    lbu  t1,0(a1)
+    addiu a1,a1,1
+    ori  t1,t1,0x20
+    sb   t1,-1(t0)          ; t0 is one past the old end
+    j    0x800EB08C         ; strcat
+    sb   zero,0(t0)
 
 ; text = pointer behind a 0x0E byte -> the name it stands for; ref_ret = where the text goes on
 .macro enter_ref,text

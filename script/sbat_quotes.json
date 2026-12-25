@@ -6,9 +6,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "毛虫だからって馬鹿にすんなよ！",
-  "en": "",
+  "en": "Don't mock me just 'cause I'm a caterpillar!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -18,9 +18,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "毛虫の底力を見てみろ！",
-  "en": "",
+  "en": "See what a caterpillar can really do!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -30,9 +30,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "気持ち悪いって言うなぁーーーっ！",
-  "en": "",
+  "en": "Don't call me grooooss!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -42,9 +42,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ふふふふふふふ・・・",
-  "en": "",
+  "en": "Heheheheheheheh...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -54,9 +54,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "そこだっ！",
-  "en": "",
+  "en": "There!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -66,9 +66,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "くらえっ！",
-  "en": "",
+  "en": "Take this!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -90,9 +90,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "いくぞ・・・・・",
-  "en": "",
+  "en": "Here I come...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -102,9 +102,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "くらえ・・・・・",
-  "en": "",
+  "en": "Take this...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -114,9 +114,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "蝶のように舞い、蜂のように刺す！",
-  "en": "",
+  "en": "Float like a butterfly, sting like a bee!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -126,9 +126,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "いっけぇーーーー！",
-  "en": "",
+  "en": "Goooooo!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -138,9 +138,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "これでどうだっ！",
-  "en": "",
+  "en": "How about this!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -150,9 +150,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "僕を甘く見ないほうがいいよ",
-  "en": "",
+  "en": "You'd better not underestimate me.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -162,9 +162,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "僕だってやれるんだ",
-  "en": "",
+  "en": "I can do it too, y'know.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -174,9 +174,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "僕のほうが強いんだぞ",
-  "en": "",
+  "en": "I'm the stronger one, so there.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -186,9 +186,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "わたしを甘く見ないで下さい",
-  "en": "",
+  "en": "Please do not underestimate me.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -198,9 +198,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "わたしだってやれるんです",
-  "en": "",
+  "en": "I can do it too, you know.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -210,9 +210,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "わたしのほうが強いんですよ",
-  "en": "",
+  "en": "I am the stronger one, I assure you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -222,9 +222,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "殺して欲しいか・・・",
-  "en": "",
+  "en": "Do you want me to kill you...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -234,9 +234,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "おまえの存在は今、消える・・・",
-  "en": "",
+  "en": "Your existence ends now...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -246,9 +246,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "死ね・・・",
-  "en": "",
+  "en": "Die...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -294,9 +294,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ゲヘッゲヘッゲヘッ",
-  "en": "",
+  "en": "Geheh geheh geheh",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -306,9 +306,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ヒーーーーーーーーーッ",
-  "en": "",
+  "en": "Heeeeeeeeeeek",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -318,9 +318,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "でゅひゅひゅひゅひゅひゅ",
-  "en": "",
+  "en": "Dyuhyuhyuhyuhyuhyu",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -330,9 +330,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ホォーーーーーーッ！",
-  "en": "",
+  "en": "Hohhhhhhhh!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -342,9 +342,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "じじいだからと馬鹿にするでない",
-  "en": "",
+  "en": "Mock me not for being an old man.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -354,9 +354,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "バカモン！",
-  "en": "",
+  "en": "Blithering fool!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -366,9 +366,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "どうして欲しい？",
-  "en": "",
+  "en": "What would you have me do to you?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -378,9 +378,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "これで終わりだっ！",
-  "en": "",
+  "en": "This ends it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -390,9 +390,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "それっ！",
-  "en": "",
+  "en": "Hyah!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -402,9 +402,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "俺の心が真っ赤に燃えるっ！",
-  "en": "",
+  "en": "This heart of mine burns bright red!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -414,9 +414,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "俺の心が敵を倒せと燃え盛る！",
-  "en": "",
+  "en": "My blazing heart tells me to defeat you!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -426,9 +426,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "くらえぇーーーっ！",
-  "en": "",
+  "en": "Take thiiiiis!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -438,9 +438,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "私に勝つつもりなのですか？",
-  "en": "",
+  "en": "Do you intend to defeat me?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -450,9 +450,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "愚かな・・・",
-  "en": "",
+  "en": "Foolish...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -462,9 +462,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ふっ・・・",
-  "en": "",
+  "en": "Hmph...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -474,9 +474,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "な、何だよ。こっち見ないでくれよ・・",
-  "en": "",
+  "en": "Wh-what? Please don't look at me...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -486,9 +486,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "よけられませんように・・・",
-  "en": "",
+  "en": "Please don't let them dodge...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -498,9 +498,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "逃げちゃだめだ、逃げちゃだめだ・・・",
-  "en": "",
+  "en": "I mustn't run away, I mustn't run away...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -510,9 +510,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "おいらの技を受けてみるっぺ！",
-  "en": "",
+  "en": "Have a taste of my skill, I tell ya!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -522,9 +522,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "これで終わりだっぺ！",
-  "en": "",
+  "en": "This here's the end, I tell ya!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -534,9 +534,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "だっぺだっぺ",
-  "en": "",
+  "en": "I tell ya, I tell ya",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -546,9 +546,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "なんでわたしをいぢめるの？",
-  "en": "",
+  "en": "Why are you being a meanie to me?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -558,9 +558,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "きゃーっイヤーッ助けてーっ！",
-  "en": "",
+  "en": "Eeeek! Nooo! Somebody heeelp!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -570,9 +570,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "もうやだーーっ！",
-  "en": "",
+  "en": "I can't take any mooore!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -582,9 +582,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "なんでちゅか？",
-  "en": "",
+  "en": "Whazzat?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -594,9 +594,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "やるでちゅ！",
-  "en": "",
+  "en": "I'm gonna getcha!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -606,9 +606,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "これで終わりでちゅ！",
-  "en": "",
+  "en": "Dis is da end!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -618,9 +618,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "うーん、どうしよう？",
-  "en": "",
+  "en": "Hmm, what should I do?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -726,9 +726,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "覚悟の用意はいいか？",
-  "en": "",
+  "en": "Are you prepared for your fate?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -738,9 +738,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "おまえの命はもう無いも同然・・・",
-  "en": "",
+  "en": "Your life is already as good as gone...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -750,9 +750,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "おまえには見えるだろう、死の星が・・・",
-  "en": "",
+  "en": "You can see it, can't you? The star of death...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -762,9 +762,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "バクハツすんぞー、バクハツすんぞー",
-  "en": "",
+  "en": "Gonna explooode, gonna explooode",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -774,9 +774,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "バクハツバクハツバクハツ",
-  "en": "",
+  "en": "Explode explode explode",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -786,9 +786,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "えいドリアーーーーーーン！",
-  "en": "",
+  "en": "Yo, A-duriaaaaaaan!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -798,9 +798,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "命を粗末にするな！",
-  "en": "",
+  "en": "Don't throw your life away!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -810,9 +810,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "どんな命でも無駄なんかじゃない！",
-  "en": "",
+  "en": "No life is ever a waste!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -822,9 +822,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "命より大切なものなど無い！",
-  "en": "",
+  "en": "Nothing is more precious than life!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -834,9 +834,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "この自爆スイッチが目に入らねぇか！",
-  "en": "",
+  "en": "Dost thou not see this self-destruct switch!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -846,9 +846,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "散らぬなら散らしてみせよう我が命！",
-  "en": "",
+  "en": "If my life won't scatter, I'll make it scatter!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -858,9 +858,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "死して屍拾えるものなし",
-  "en": "",
+  "en": "I die, and leave no corpse to pick up.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -870,9 +870,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ヘーイ！えんじょいシヨーゼ",
-  "en": "",
+  "en": "HEEEY! LET US enjoy, YES!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -882,9 +882,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "みーノヒッサツワザキョウリョくネ",
-  "en": "",
+  "en": "me SPECIAL MOVE IS VERY STRONG, YES",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -894,9 +894,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "えすけいぷスンナヨ",
-  "en": "",
+  "en": "YOU NO DO escape",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -906,9 +906,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "動くなよ・・・",
-  "en": "",
+  "en": "Don't move...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -918,9 +918,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "じっとしてろ・・・",
-  "en": "",
+  "en": "Hold still...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -930,9 +930,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "手を上げろ・・・",
-  "en": "",
+  "en": "Hands up...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -942,9 +942,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "俺様に逆らうなんて１００年早い",
-  "en": "",
+  "en": "Defy the great me? Try in 100 years.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -954,9 +954,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "俺様が最強なのだ！",
-  "en": "",
+  "en": "The great me is the strongest!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -966,9 +966,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "俺様と貴様の実力の差を思い知れ！",
-  "en": "",
+  "en": "Learn how far below the great me you are!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -978,9 +978,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "僕の力を見せてやる！",
-  "en": "",
+  "en": "I'll show you my power!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -990,9 +990,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "これでどうだっ！",
-  "en": "",
+  "en": "How about this!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1002,9 +1002,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "あたれぇーっ！",
-  "en": "",
+  "en": "Hit the maaark!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1014,9 +1014,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "おちろっ！",
-  "en": "",
+  "en": "Go down!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1026,9 +1026,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "昇天しやがれ！",
-  "en": "",
+  "en": "Off to heaven with ya!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1038,9 +1038,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "あの世でエンマが待ってるぞ！",
-  "en": "",
+  "en": "King Enma's waiting for you in the afterlife!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1050,9 +1050,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ザコが・・・",
-  "en": "",
+  "en": "Small fry...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1062,9 +1062,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "人に見せられない体にしてやる・・・",
-  "en": "",
+  "en": "I'll leave your body unfit to be seen...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1074,9 +1074,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "なめてもらっては困る・・・",
-  "en": "",
+  "en": "I won't be taken lightly...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1086,9 +1086,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "抵抗するな・・・",
-  "en": "",
+  "en": "Do not resist...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1098,9 +1098,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "私の成長のために死んでもらおう",
-  "en": "",
+  "en": "You will die so that I may grow.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1110,9 +1110,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "心配するな、苦しむヒマなど無い・・・",
-  "en": "",
+  "en": "Don't worry, you'll have no time to suffer...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1122,9 +1122,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "血の海に沈めてあげましょう・・・",
-  "en": "",
+  "en": "I shall sink you in a sea of blood...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1134,9 +1134,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "血を血で洗う。それもいい・・・",
-  "en": "",
+  "en": "Blood washed with blood. That, too, is good...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1146,9 +1146,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "そんなに自分の血を見たいのですか？",
-  "en": "",
+  "en": "Do you want to see your own blood so badly?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1158,9 +1158,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "絶望しろ・・・",
-  "en": "",
+  "en": "Despair...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1170,9 +1170,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "殺・・・",
-  "en": "",
+  "en": "Kill...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1182,9 +1182,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "くたばれ・・・",
-  "en": "",
+  "en": "Drop dead...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1194,9 +1194,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "貴様の命、枯らしてやる・・・",
-  "en": "",
+  "en": "I'll wither your life away...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1206,9 +1206,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "泣け！わめけ！叫べ！そして死ね！",
-  "en": "",
+  "en": "Cry! Wail! Scream! And then die!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1218,9 +1218,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "排除完了・・・",
-  "en": "",
+  "en": "Elimination complete...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1230,9 +1230,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "どんな死に方がいいか申告しろ・・・",
-  "en": "",
+  "en": "Declare how you would like to die...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1242,9 +1242,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "王たるべき我が力、思い知るがいい",
-  "en": "",
+  "en": "Know my power, the power of a true king.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1254,9 +1254,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "死ぬ準備は出来たか・・・",
-  "en": "",
+  "en": "Are you ready to die...?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1266,9 +1266,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "チャリィーン",
-  "en": "",
+  "en": "Cha-chiiing",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1278,9 +1278,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "お代は見てのお帰りだ！",
-  "en": "",
+  "en": "See the show now, pay on your way out!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1290,9 +1290,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "１コインを笑う者は１コインに泣く",
-  "en": "",
+  "en": "Laugh at one coin, and you'll cry over one coin.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1302,9 +1302,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "判決を下す！",
-  "en": "",
+  "en": "I shall pass judgment!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1314,9 +1314,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "貴様は打ち首獄門じゃ！",
-  "en": "",
+  "en": "Off with your head, and up on display with it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1326,9 +1326,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "貴様は磔獄門じゃ！",
-  "en": "",
+  "en": "To the cross with you, and up on display!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1338,9 +1338,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "コインとは違うんだよ。コインとは！",
-  "en": "",
+  "en": "I'm no mere coin, you know. No mere coin!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1350,9 +1350,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ステータスの差が実力の差じゃない！",
-  "en": "",
+  "en": "A gap in stats isn't a gap in ability!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1362,9 +1362,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "お前は運に見放されたんだ・・・",
-  "en": "",
+  "en": "Luck has abandoned you...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1374,9 +1374,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "わたしはたまご",
-  "en": "",
+  "en": "I am egg",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1386,9 +1386,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "えいようをくれ",
-  "en": "",
+  "en": "Give me nutrients",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1398,9 +1398,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "もっとたべたい",
-  "en": "",
+  "en": "Want to eat more",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1410,9 +1410,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "塔できたえられた技を見るでちゅう",
-  "en": "",
+  "en": "Behold my tower-trained skills, chuu",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1422,9 +1422,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "しんざんものがなまいきでちゅう！",
-  "en": "",
+  "en": "Pretty cheeky for a newcomer, chuu!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1434,9 +1434,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ひよこむしででちゅうーーーー！",
-  "en": "",
+  "en": "I'm a Hiyokomushi, chuuuuuu!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1446,9 +1446,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "いきますピヨ",
-  "en": "",
+  "en": "Here I come, cheep",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1458,9 +1458,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "わたちのわざをくらうでピヨ",
-  "en": "",
+  "en": "Take dis move of mine, cheep",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1470,9 +1470,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "痛いでピヨ",
-  "en": "",
+  "en": "That hurts, cheep",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1482,9 +1482,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "にわにわにわにわとり",
-  "en": "",
+  "en": "How much cluck could a chicken cluck",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1494,9 +1494,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ぐふぅぅぅーーーっ！",
-  "en": "",
+  "en": "Guhuuuuuh!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1506,9 +1506,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "うがああおおぉぉーー！",
-  "en": "",
+  "en": "Graaaaaoooooh!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1518,9 +1518,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "きゃはははははははっ！",
-  "en": "",
+  "en": "Kyahahahahahaha!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1530,9 +1530,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "いたずらいたずら楽しいな！",
-  "en": "",
+  "en": "Pranks, pranks, pranks are so fun!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1542,9 +1542,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "いくでーー",
-  "en": "",
+  "en": "Here I come, ya hear",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1554,9 +1554,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "いたずら？そんなものじゃすまないで",
-  "en": "",
+  "en": "A prank? Ya ain't gettin' off that easy.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1566,9 +1566,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "なめとるんか？ゆるさへんで！",
-  "en": "",
+  "en": "Ya mockin' me? I ain't lettin' that slide!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1578,9 +1578,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "いくで！今ひっさつの・・・",
-  "en": "",
+  "en": "Here goes! Now, my special...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1590,9 +1590,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "いじめてやるでー",
-  "en": "",
+  "en": "I'm gonna pick on ya good",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1602,9 +1602,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "前に出ろや！",
-  "en": "",
+  "en": "C'mon, step up here!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1614,9 +1614,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "あほちゃうか？",
-  "en": "",
+  "en": "Ya some kinda idiot?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1626,9 +1626,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ひゅーどろどろ",
-  "en": "",
+  "en": "Whoooosh, ooo-ooo-ooo",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1638,9 +1638,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "うらめしやーーー",
-  "en": "",
+  "en": "Curse youuuuu",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1650,9 +1650,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ねえ、こっちにきなよー",
-  "en": "",
+  "en": "Heyyy, come over heeere",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1662,9 +1662,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "うらめしや！",
-  "en": "",
+  "en": "A curse on you!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1674,9 +1674,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "おまえをこっちに引きずり込んでやるー",
-  "en": "",
+  "en": "I'll drag you over to this siiide",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1686,9 +1686,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "おまえは俺を殺したやつに似ている・・",
-  "en": "",
+  "en": "You look like the one who killed me...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1698,9 +1698,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ほ・・・う・・・た・・・い・・・",
-  "en": "",
+  "en": "Ban... da... ges...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1710,9 +1710,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "おまえを溶岩に突き落としてやる",
-  "en": "",
+  "en": "I'll shove you into the lava.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1722,9 +1722,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "悪魔の便所で戦ったことはあるか？",
-  "en": "",
+  "en": "Ever fought in the devil's toilet?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1734,9 +1734,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ギャピーーーーーーーーーーーッ！",
-  "en": "",
+  "en": "Gyapeeeeeeeeeeeee!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1746,9 +1746,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "僕の強さを知らないな？",
-  "en": "",
+  "en": "You don't know how strong I am, do you?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1758,9 +1758,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "僕はマザコンじゃないぃぃぃぃ！",
-  "en": "",
+  "en": "I'm not a mama's boyyyyyy!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1770,9 +1770,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "私が何をしたというのだ？",
-  "en": "",
+  "en": "What is it that I have done?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1782,9 +1782,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "争いは好まないというのに・・・",
-  "en": "",
+  "en": "And yet I have no love of strife...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1794,9 +1794,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "やめるのだ！今なら命の保証は・・・",
-  "en": "",
+  "en": "Cease this! Do so now, and your life will be...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1806,9 +1806,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "なまら必殺技がとぶべあ！",
-  "en": "",
+  "en": "One heck of a finisher's comin', eh!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1818,9 +1818,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "死んでもらうべあ！",
-  "en": "",
+  "en": "Time for ya to die, eh!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1830,9 +1830,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "うがああおぉぉぉぉ！",
-  "en": "",
+  "en": "Graaaaoooooooh!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1842,9 +1842,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "いくバイ！",
-  "en": "",
+  "en": "Here I come, by golly!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1854,9 +1854,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ビシッといくバイ！",
-  "en": "",
+  "en": "Gonna do this up sharp, by golly!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1866,9 +1866,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "なんねなんね？",
-  "en": "",
+  "en": "What's this, what's this?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1878,9 +1878,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "俺に触れるとやけどするだぎゃー！",
-  "en": "",
+  "en": "Touch me an' ye'll get burnt, so ye will!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1890,9 +1890,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "おまえなんか俺の敵じゃないだぎゃー！",
-  "en": "",
+  "en": "Ye're no match for me, so ye're not!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1902,9 +1902,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "死ねだぎゃ",
-  "en": "",
+  "en": "Die, so ye will",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1914,9 +1914,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ぴーぴー",
-  "en": "",
+  "en": "Peep peep",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1926,9 +1926,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ぴーぴーぴー",
-  "en": "",
+  "en": "Peep peep peep",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1938,9 +1938,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ぴーぴーぴーぴー",
-  "en": "",
+  "en": "Peep peep peep peep",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1950,9 +1950,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ぐえっへっへっへっへっ",
-  "en": "",
+  "en": "Gweh-heh-heh-heh-heh",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1962,9 +1962,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "おまえの運はここで尽きるのだ！",
-  "en": "",
+  "en": "Your luck runs out here!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -1974,9 +1974,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "いい気分だ。おまえを殺せるのだからな",
-  "en": "",
+  "en": "I feel good. After all, I get to kill you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -1986,9 +1986,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "あなたの命が私の力となりましょう",
-  "en": "",
+  "en": "Your life shall become my strength.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -1998,9 +1998,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ふふふふ・・・・",
-  "en": "",
+  "en": "Heheheheh...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2010,9 +2010,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "あなたには帰りを待つ人はいますか？",
-  "en": "",
+  "en": "Is anyone waiting for you to come home?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2022,9 +2022,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "私に・・・・・触れるなっ！",
-  "en": "",
+  "en": "Do not... touch me!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2034,9 +2034,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ぐぅおおおおおおおおおお！",
-  "en": "",
+  "en": "Gwoooooooooooh!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2046,9 +2046,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "こ、これで、お・・わり・・だ・・っ",
-  "en": "",
+  "en": "Th-this... is... the... end...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2058,9 +2058,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "死神の役目を知っているか？",
-  "en": "",
+  "en": "Do you know the duty of a reaper?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2070,9 +2070,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "魂は輪廻する。だから安心して死ね",
-  "en": "",
+  "en": "Souls are reborn. So die in peace.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2082,9 +2082,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "永遠に輪をまわる。それが運命だ！",
-  "en": "",
+  "en": "Round the wheel forever. That is fate!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2094,9 +2094,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "われらにだって死ぬ権利はある！",
-  "en": "",
+  "en": "Even we have the right to die!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2106,9 +2106,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "死の裏には生がある。意味が分かるか？",
-  "en": "",
+  "en": "Behind death lies life. Do you understand?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2118,9 +2118,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "貴様らの魂は永遠に死なない・・・",
-  "en": "",
+  "en": "Your souls will never die...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2130,9 +2130,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "貴様に死ねない者の気持ちが分かるか？",
-  "en": "",
+  "en": "Can you know how it feels to be unable to die?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2142,9 +2142,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "意味無く死を狩る。苦痛なのだよ・・・",
-  "en": "",
+  "en": "Reaping death without meaning. It is agony...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2154,9 +2154,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "死があるというのがうらやましい・・・",
-  "en": "",
+  "en": "How I envy you for having death...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2166,9 +2166,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "がんばるぞーー",
-  "en": "",
+  "en": "I'll do my beeest",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2178,9 +2178,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "これで終わってくれないかなぁ・・・",
-  "en": "",
+  "en": "I sure hope this finishes it...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2190,9 +2190,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "なんだかなぁ、ナンセンスって感じ？",
-  "en": "",
+  "en": "Oh, brother. It's, like, total nonsense?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2202,9 +2202,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "がぁおおおおおおおおおおおおお！",
-  "en": "",
+  "en": "Grooooooooooooar!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2214,9 +2214,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "がぁおおおお・・ゲッ、ゲホゲホッ！",
-  "en": "",
+  "en": "Groooooar... Urk, cough, cough!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2226,9 +2226,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "無駄に年を重ねたわけではないぞ・・",
-  "en": "",
+  "en": "I have not piled up years for nothing...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2238,9 +2238,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "出力２００％・・・",
-  "en": "",
+  "en": "Output at 200%...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2250,9 +2250,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "世界の力よ！我に集いて我が力となれ！",
-  "en": "",
+  "en": "Power of the world! Gather and be my strength!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2262,9 +2262,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "自分の誇りを賭け・・・貴様を討つ！",
-  "en": "",
+  "en": "Upon my pride... I shall strike you down!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2274,9 +2274,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "友情や努力は無意味なんだよ！",
-  "en": "",
+  "en": "Friendship and effort are meaningless!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2286,9 +2286,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "クズのくせに私に力を使わせるな",
-  "en": "",
+  "en": "Scum like you dares make me use my power.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2298,9 +2298,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "永遠なる死の世界に旅立つがよい",
-  "en": "",
+  "en": "Depart for the world of eternal death.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2310,9 +2310,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "死の世界を知りたくはないか？",
-  "en": "",
+  "en": "Do you not wish to know the world of death?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2322,9 +2322,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "貴様相手にこれは使いたくはなかった",
-  "en": "",
+  "en": "I had not wished to use this on you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2334,9 +2334,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "三途の川までなら付き合ってやる・・・",
-  "en": "",
+  "en": "I'll join you as far as the Sanzu River...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2346,9 +2346,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "耐えれるものなら耐えてみな！",
-  "en": "",
+  "en": "Withstand it if you can!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2358,9 +2358,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "抵抗？無駄だ、無駄！",
-  "en": "",
+  "en": "Resist? It's useless, useless!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2370,9 +2370,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "貴様が肉塊になる。それだけだ！",
-  "en": "",
+  "en": "You'll become a lump of meat. That is all!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2382,9 +2382,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "大丈夫・・・死にはしない・・・",
-  "en": "",
+  "en": "Don't worry... You won't die...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2394,9 +2394,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "貴様のそれは勇気ではない、蛮勇だ",
-  "en": "",
+  "en": "That is not courage, but recklessness.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2406,9 +2406,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "少しは考えて行動するんだな",
-  "en": "",
+  "en": "Try thinking a little before you act.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2418,9 +2418,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "次のやつは準備をしろ・・・",
-  "en": "",
+  "en": "Next one, get ready...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2430,9 +2430,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "夢は見ないほうがいい、待つのは絶望だ",
-  "en": "",
+  "en": "Better not to dream. Only despair awaits.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2442,9 +2442,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "目に焼き付けておけ！最後の世界をな！",
-  "en": "",
+  "en": "Burn it in your mind! Your last view of the world!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2454,9 +2454,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "究極、それは求めてやまぬ夢・・・",
-  "en": "",
+  "en": "The ultimate is a dream forever sought...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2466,9 +2466,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "絶対、それはありえないこと・・・",
-  "en": "",
+  "en": "The absolute is a thing that cannot be...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2478,9 +2478,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "存在、それは愚の骨頂・・・",
-  "en": "",
+  "en": "Existence is the height of folly...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2490,9 +2490,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "死を持たぬ絶対の神、それが私だ！",
-  "en": "",
+  "en": "The absolute god who has no death, that is I!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2502,9 +2502,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "生きることになんの意味がある？",
-  "en": "",
+  "en": "What meaning is there in living?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2514,9 +2514,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "全てが無！それが私の理想の世界だ！",
-  "en": "",
+  "en": "All is nothing! That is my ideal world!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2526,9 +2526,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "がーがー、負けられないない",
-  "en": "",
+  "en": "Honk honk, I can't lose lose",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2538,9 +2538,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "くわぁー、行くぞくぞ",
-  "en": "",
+  "en": "Hooonk, here I go go",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2550,9 +2550,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ぐわぁー、これでもくらえらえ",
-  "en": "",
+  "en": "Hoooonk, take this this",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2562,9 +2562,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "まぁ、お下品ですこと",
-  "en": "",
+  "en": "My, how very vulgar.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2574,9 +2574,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "私の視界から消えてくださらない？",
-  "en": "",
+  "en": "Would you kindly vanish from my sight?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2586,9 +2586,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "私の半径５メートル以内に入らないで！",
-  "en": "",
+  "en": "Do not come within five meters of me!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2598,9 +2598,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ぱたぱたぱたぱた・・・",
-  "en": "",
+  "en": "Flap flap flap flap...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2610,9 +2610,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "必殺技？何それ？",
-  "en": "",
+  "en": "Special move? What's that?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2622,9 +2622,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ここをこうすると相手は倒れるのか・・",
-  "en": "",
+  "en": "So if I do this here, the enemy falls over...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2634,9 +2634,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "あーーーーーうーーーーーー",
-  "en": "",
+  "en": "Aaaaaaaah... uuuuuuuh",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2646,9 +2646,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "うーーーん、どうなんだろ？",
-  "en": "",
+  "en": "Hmmm, I wonder?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2658,9 +2658,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ここをこうしてっと・・・",
-  "en": "",
+  "en": "Now I just do this here, and...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2670,9 +2670,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "あっぽーーーーーっ",
-  "en": "",
+  "en": "Appooooooole",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2682,9 +2682,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "君は何様のつもりだ？",
-  "en": "",
+  "en": "Just who do you think you are?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2694,9 +2694,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "無駄な抵抗は止めろって！",
-  "en": "",
+  "en": "I said, stop your useless resistance!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2706,9 +2706,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ダジャレの対象にするな！",
-  "en": "",
+  "en": "Don't make puns out of me!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2718,9 +2718,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "おまえ・・・寒いぜ・・・",
-  "en": "",
+  "en": "Man... that joke left me cold...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2730,9 +2730,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "そのまんまじゃねーーーかっ！",
-  "en": "",
+  "en": "That's way too literaaaal!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2742,9 +2742,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ワンワンって、ちがう！",
-  "en": "",
+  "en": "Woof woof-- No, wrong!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2754,9 +2754,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "犬じゃないんだワン！",
-  "en": "",
+  "en": "I'm not a dog, woof!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2766,9 +2766,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "バフバフバフーーー・・・ワン？",
-  "en": "",
+  "en": "Buff buff buffooo... Woof?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2778,9 +2778,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "犬じゃない！アザラシだ、アザラシ！",
-  "en": "",
+  "en": "Not a dog! A seal, I'm a seal!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2790,9 +2790,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "海の怪獣アザラシだワン！",
-  "en": "",
+  "en": "The seal, great beast of the sea, woof!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2802,9 +2802,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "バフフーンゥゥゥ・・・ワン！",
-  "en": "",
+  "en": "Buffoooooon... Woof!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2814,9 +2814,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "愛、友情、夢、どれがいい？",
-  "en": "",
+  "en": "Love, friendship, dreams: which do you want?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2826,9 +2826,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "プレゼントはこれでいいよね？",
-  "en": "",
+  "en": "This'll do for your present, right?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2838,9 +2838,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "メリークルシミマス・・",
-  "en": "",
+  "en": "Merry Miserymas...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2850,9 +2850,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ねえねえねえねえあそぼうよーー",
-  "en": "",
+  "en": "Hey hey hey hey, let's plaaay",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2862,9 +2862,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "きゃははははは、たのしいなーー",
-  "en": "",
+  "en": "Kyahahahaha, this is fuuun",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2874,9 +2874,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "おもしろーーーい",
-  "en": "",
+  "en": "So funnyyyyy",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2886,9 +2886,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "もう、終わりにしよう・・・",
-  "en": "",
+  "en": "Let's end this now...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2898,9 +2898,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "僕たちは出会ってはいけなかったんだ！",
-  "en": "",
+  "en": "We should never have met!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2910,9 +2910,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "さよなら・・・たのしかったよ・・・",
-  "en": "",
+  "en": "Goodbye... It was fun...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2922,9 +2922,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ぐるるるるるる、腹減ったなあ・・・",
-  "en": "",
+  "en": "Grrrrrumble, I'm so hungry...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2934,9 +2934,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "お、おまえ、うまそうだなぁーーー！",
-  "en": "",
+  "en": "Y-you look deliciooous!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2946,9 +2946,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "食いたい・・・早く食いたい・・・",
-  "en": "",
+  "en": "Wanna eat... Wanna eat now...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2958,9 +2958,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "食べちゃうぞーーーー",
-  "en": "",
+  "en": "I'm gonna eat you uuuup",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -2970,9 +2970,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "こわいだろ、こわいだろーーー",
-  "en": "",
+  "en": "Scary, huh? Scary, huuuuh?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -2982,9 +2982,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "うほっうほっうほっうほっ",
-  "en": "",
+  "en": "Oohoh oohoh oohoh oohoh",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -2994,9 +2994,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "氷の彫像になるか？",
-  "en": "",
+  "en": "Shall I make an ice statue of you?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3006,9 +3006,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "くくくくく、騒いでも無駄だ",
-  "en": "",
+  "en": "Kukukukuku, no use making a fuss.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3018,9 +3018,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "助けをこえ、見苦しく・・・な",
-  "en": "",
+  "en": "Beg for help. Make it unsightly...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3030,9 +3030,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ぴぽぴぺぽぴぱーーー！",
-  "en": "",
+  "en": "Pipopipepopipaaa!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3042,9 +3042,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ぴぷ？ぷぽぷぺぽぴぺ",
-  "en": "",
+  "en": "Pipu? Pupopupepopipe",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3054,9 +3054,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ぽぴ！ぷぷぺぴぽーーー",
-  "en": "",
+  "en": "Popi! Pupupepipooo",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3066,9 +3066,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ゆーらゆーら",
-  "en": "",
+  "en": "Swaaay, swaaay",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3078,9 +3078,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "なーんーだー？",
-  "en": "",
+  "en": "Whaaat iiis iiit?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3090,9 +3090,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ぼーくーのーわーざーをーうーけーろー",
-  "en": "",
+  "en": "Taaake thiiis mooove ooof miiine",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3102,9 +3102,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "てめえ！今、俺にメンチきったな！？",
-  "en": "",
+  "en": "Hey, punk! You just give me the evil eye!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3114,9 +3114,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "あーん？殺されてぇのか！？",
-  "en": "",
+  "en": "Huuuh? You wanna get killed!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3126,9 +3126,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "るっせぇよ！殺すぞ！",
-  "en": "",
+  "en": "Shaddup! I'll kill ya!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3138,9 +3138,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "とげとげー",
-  "en": "",
+  "en": "Spiky spiky",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3150,9 +3150,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "はりはりー",
-  "en": "",
+  "en": "Needly needly",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3162,9 +3162,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "うにうにー",
-  "en": "",
+  "en": "Urchin urchin",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3174,9 +3174,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "いくぞトゲ！受けてみろトゲ！",
-  "en": "",
+  "en": "Here I come, spike! Try and take it, spike!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3186,9 +3186,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "くらえトゲ！",
-  "en": "",
+  "en": "Eat this, spike!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3198,9 +3198,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "これで終わりだトゲ！",
-  "en": "",
+  "en": "This is the end, spike!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3210,9 +3210,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "戦いは好きじゃないのに・・",
-  "en": "",
+  "en": "And I don't even like fighting...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3222,9 +3222,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "やるときはやるんだ！",
-  "en": "",
+  "en": "When it's time to act, I act!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3234,9 +3234,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ど、どうすればいいの？",
-  "en": "",
+  "en": "Wh-what should I do?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3246,9 +3246,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ふっ、これで終幕だ・・・",
-  "en": "",
+  "en": "Heh, the curtain falls...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3258,9 +3258,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ふっ、俺にやられることに感謝しろ",
-  "en": "",
+  "en": "Heh, be grateful it's me who beats you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3270,9 +3270,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ふっ、俺にこの技を出させるとはな・・",
-  "en": "",
+  "en": "Heh, to think you'd make me use this move...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3282,9 +3282,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "刃向かわなければ生きていられたものを",
-  "en": "",
+  "en": "Had you not defied me, you could have lived.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3294,9 +3294,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "またひとつ、はかない命が消える・・・",
-  "en": "",
+  "en": "One more fleeting life goes out...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3306,9 +3306,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "終わりだよ・・・",
-  "en": "",
+  "en": "It's over...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3318,9 +3318,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ボゲナズが",
-  "en": "",
+  "en": "You dibwit",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3330,9 +3330,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ごごでぐだばれ！",
-  "en": "",
+  "en": "Drob dead righd here!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3342,9 +3342,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "どあぼぅ・・・",
-  "en": "",
+  "en": "Dubskull...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3354,9 +3354,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "これがどういうことかわかってる？",
-  "en": "",
+  "en": "Do you get what this means?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3366,9 +3366,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "俺ってやなやつだよねぇー",
-  "en": "",
+  "en": "I'm such a jerk, aren't I?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3378,9 +3378,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "あーあ、これで終わりか・・・",
-  "en": "",
+  "en": "Aww, so this is the end...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3390,9 +3390,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "えいえいえいっ！",
-  "en": "",
+  "en": "Hiyah hiyah hiyah!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3402,9 +3402,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "いっくぞぉーー！",
-  "en": "",
+  "en": "Here I gooo!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3414,9 +3414,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ねぇ、もう終わろうよ・・・",
-  "en": "",
+  "en": "Hey, let's stop now...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3426,9 +3426,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "我が目はどのようなものでも見抜くぞ",
-  "en": "",
+  "en": "My eye sees through all things.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3438,9 +3438,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ふん、つまらんな・・・",
-  "en": "",
+  "en": "Hmph, how dull...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3450,9 +3450,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ぬるいな・・・ぬるすぎる！",
-  "en": "",
+  "en": "Feeble... Far too feeble!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3462,9 +3462,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "たおれろっ！",
-  "en": "",
+  "en": "Fall!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3474,9 +3474,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "今、俺の中は満ち満ちているぜ！",
-  "en": "",
+  "en": "Right now, I'm full to bursting!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3486,9 +3486,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "運が無かったな・・・",
-  "en": "",
+  "en": "You were out of luck...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3498,9 +3498,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "戦う相手が悪かったな・・・",
-  "en": "",
+  "en": "You fought the wrong opponent...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3510,9 +3510,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "次からは戦う相手を選べ・・・",
-  "en": "",
+  "en": "Choose your opponent better next time...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3522,9 +3522,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "死んでも恨むなよ・・・",
-  "en": "",
+  "en": "Don't hold it against me when you die...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3534,9 +3534,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "パーのくせに勝てると思ってるのか！",
-  "en": "",
+  "en": "You think you can win with mere Paper!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3546,9 +3546,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "グーなんて生意気だ！",
-  "en": "",
+  "en": "Rock? You've got some nerve!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3558,9 +3558,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "チョキは一人で十分だ！",
-  "en": "",
+  "en": "One Scissors is plenty!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3570,9 +3570,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "黙れ、こめつぶ！",
-  "en": "",
+  "en": "Shut it, you grain of rice!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3582,9 +3582,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "死にたいのか、ノミ！",
-  "en": "",
+  "en": "You wanna die, you flea!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3594,9 +3594,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "びびってんじゃねぇぞぉ？",
-  "en": "",
+  "en": "You ain't gettin' scared, are yaaa?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3606,9 +3606,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "最強？違うな、最凶だ！",
-  "en": "",
+  "en": "The best? Wrong. The beast!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3618,9 +3618,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ザコが出る幕じゃあない！",
-  "en": "",
+  "en": "This is no stage for small fry!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3630,9 +3630,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "逆らうか？馬鹿なやつだ・・・",
-  "en": "",
+  "en": "You defy me? What a fool...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3642,9 +3642,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "死にたくなければ逃げるんだな・・・",
-  "en": "",
+  "en": "Run, if you don't want to die...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3654,9 +3654,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "おろかなるものに絶対の死を・・・",
-  "en": "",
+  "en": "Absolute death to the foolish...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3666,9 +3666,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "おまえの悪夢、現実に変えてやろうか？",
-  "en": "",
+  "en": "Shall I turn your nightmare into reality?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3678,9 +3678,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "すごいんだぞ、僕の必殺技は",
-  "en": "",
+  "en": "My special move is awesome, y'know.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3690,9 +3690,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "あーあ、つまんないな",
-  "en": "",
+  "en": "Aww, this is boring.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3702,9 +3702,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "たえられるかな？",
-  "en": "",
+  "en": "Think you can take it?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3714,9 +3714,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "あっ、あの、お、怒らないで下さいね？",
-  "en": "",
+  "en": "Um, p-please don't get angry, okay?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3726,9 +3726,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "あの、わ、わざとじゃないんですよ？",
-  "en": "",
+  "en": "Um, I-I'm not doing it on purpose, okay?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3738,9 +3738,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ごっ、ごめんなさい！",
-  "en": "",
+  "en": "I-I'm sorry!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3750,9 +3750,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "なっとらん！昔はこう・・・（以下略）",
-  "en": "",
+  "en": "Disgraceful! In my day... (etc., etc.)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3762,9 +3762,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "昔はよかったものじゃ・・・（以下略）",
-  "en": "",
+  "en": "Ah, the good old days... (etc., etc.)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3774,9 +3774,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "最近の者はせっかちで・・・（以下略）",
-  "en": "",
+  "en": "Folk today are so hasty... (etc., etc.)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3786,9 +3786,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ドーレーミーファーソーラーシードー",
-  "en": "",
+  "en": "Dooo reee miii faaa sooo laaa tiii dooo",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3798,9 +3798,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ドはドーナツのド、レはレモンのレ",
-  "en": "",
+  "en": "Do is for donut, Re is for relish",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3810,9 +3810,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ミはみかんのミ、ファはファンタのファ",
-  "en": "",
+  "en": "Mi is for mikan, Fa is for Fanta",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3822,9 +3822,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ソはソーセージ、ラはラーメンでー",
-  "en": "",
+  "en": "So is for sausage, La is for lasagnaaa",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3834,9 +3834,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "シはシバヅケよー",
-  "en": "",
+  "en": "Ti is for tiny pickles, oh yeees",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3846,9 +3846,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "さあ、たべましょうー",
-  "en": "",
+  "en": "Now then, let's all eaaat",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3858,9 +3858,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ゲコゲコ",
-  "en": "",
+  "en": "Ribbit ribbit",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3870,9 +3870,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "これ終わったらカエル",
-  "en": "",
+  "en": "Once this is over, I'm hopping home.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3882,9 +3882,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "元気でな",
-  "en": "",
+  "en": "Take care.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3894,9 +3894,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "おーほっほっほっほっほっ！",
-  "en": "",
+  "en": "Ohhh-hohohohohoho!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3906,9 +3906,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ひざまずいて靴をおなめっ！",
-  "en": "",
+  "en": "Kneel and lick my shoes!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3918,9 +3918,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "快楽を味わわせてあげるわよ・・・",
-  "en": "",
+  "en": "I'll give you a taste of pleasure...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3930,9 +3930,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "どろどろー、どろどろー",
-  "en": "",
+  "en": "Oozyyy oozyyy, oozyyy oozyyy",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3942,9 +3942,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "骨折り損にならないように・・・",
-  "en": "",
+  "en": "Hope I don't break my bones for nothing...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3954,9 +3954,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "きゃはきゃはきゃはきゃは",
-  "en": "",
+  "en": "Kyaha kyaha kyaha kyaha",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -3966,9 +3966,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ううーー、許せないでやんす！",
-  "en": "",
+  "en": "Oooh, I can't forgive this, guv'nor!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -3978,9 +3978,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "おいらの技は強力でやんすよ！",
-  "en": "",
+  "en": "My moves are powerful, guv'nor!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -3990,9 +3990,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "この技は避けられないでやんすよ！",
-  "en": "",
+  "en": "There's no dodging this move, guv'nor!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4002,9 +4002,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ゆけっ！",
-  "en": "",
+  "en": "Go!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4014,9 +4014,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ここできめるっ！",
-  "en": "",
+  "en": "I'll settle it here!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4026,9 +4026,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "くらいなっ！",
-  "en": "",
+  "en": "Eat this!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4038,9 +4038,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "これが勝負を決めるデシよ！",
-  "en": "",
+  "en": "Thish will shettle the match!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4050,9 +4050,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "必殺！・・・えーと、なんだっけ？",
-  "en": "",
+  "en": "Special move! ...Uh, what was it again?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4062,9 +4062,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "終わりが近づいてるようデシね",
-  "en": "",
+  "en": "Looksh like the end ish near.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4074,9 +4074,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "大いなる力よ、我に宿れ！",
-  "en": "",
+  "en": "O great power, dwell within me!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4086,9 +4086,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "神よ、我に力を！",
-  "en": "",
+  "en": "O God, grant me strength!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4098,9 +4098,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "みなの者！我に力を分けてくれ！",
-  "en": "",
+  "en": "Everyone! Share your power with me!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4110,9 +4110,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "茶番は終わりだ・・・",
-  "en": "",
+  "en": "The farce is over...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4122,9 +4122,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "これで最後だ・・・",
-  "en": "",
+  "en": "This is the last of it...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4134,9 +4134,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "あばよ・・・",
-  "en": "",
+  "en": "So long...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4146,9 +4146,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "勝手に鳴かすな！",
-  "en": "",
+  "en": "Don't put caws in my beak!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4158,9 +4158,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "どーせおいらは嫌われ者さ",
-  "en": "",
+  "en": "Fine, nobody likes me anyway.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4170,9 +4170,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ユー、ルーズ・・・",
-  "en": "",
+  "en": "You, lose...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4182,9 +4182,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "かっぱっぱー、かっぱっぱー",
-  "en": "",
+  "en": "Kappappaaa, kappappaaa",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4194,9 +4194,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "いくでカッパ！",
-  "en": "",
+  "en": "Here I go, kappa!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4206,9 +4206,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "負けるわけにはいかんでカッパ！",
-  "en": "",
+  "en": "I can't afford to lose, kappa!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4218,9 +4218,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "かっぱっぱー、かっぱっぱー",
-  "en": "",
+  "en": "Kappappaaa, kappappaaa",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4230,9 +4230,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "負けないですことカッパ",
-  "en": "",
+  "en": "I simply shall not lose, kappa.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4242,9 +4242,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "あなた、私を怒らせましたカッパ！",
-  "en": "",
+  "en": "You there, you have angered me, kappa!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4254,9 +4254,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "たーまやーっ",
-  "en": "",
+  "en": "Ooooooh, fireworks",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4266,9 +4266,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "かーぎやーっ",
-  "en": "",
+  "en": "Aaaaaah, fireworks",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4278,9 +4278,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "弱虫、毛虫、はさんで捨てろ",
-  "en": "",
+  "en": "Weakling, wiggle worm, pinch it and toss it",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4290,9 +4290,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "まる飲み！",
-  "en": "",
+  "en": "Swallowed whole!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4302,9 +4302,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "いっき飲み！",
-  "en": "",
+  "en": "Down in one gulp!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4314,9 +4314,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ラッパ飲み！",
-  "en": "",
+  "en": "Straight from the bottle!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4326,9 +4326,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ふむ、この程度で十分だな・・・",
-  "en": "",
+  "en": "Hm, this much should be enough...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4338,9 +4338,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "貴様も違う・・・",
-  "en": "",
+  "en": "You are not the one, either...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4350,9 +4350,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ド・・・ラ・・・ゴ・・・ン・・・",
-  "en": "",
+  "en": "Dra... go... n...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4362,9 +4362,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "さあ、れっつごー！",
-  "en": "",
+  "en": "C'mon, let's go!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4374,9 +4374,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "何も言うな・・・",
-  "en": "",
+  "en": "Don't say a word...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4386,9 +4386,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "戦うって悲しいことだね・・・",
-  "en": "",
+  "en": "Fighting is such a sad thing...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4398,9 +4398,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ケッ・・・",
-  "en": "",
+  "en": "Tch...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4410,9 +4410,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "おらっ！",
-  "en": "",
+  "en": "Take that!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4422,9 +4422,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "めざわりなんだよっ！",
-  "en": "",
+  "en": "You're an eyesore!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4434,9 +4434,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "滅せよ！",
-  "en": "",
+  "en": "Perish!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4446,9 +4446,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "くたばれ！",
-  "en": "",
+  "en": "Drop dead!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4458,9 +4458,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "貴様は死ぬのだ！",
-  "en": "",
+  "en": "You are going to die!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4482,9 +4482,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "・・・・・・・・殺・・・・・・・・・",
-  "en": "",
+  "en": "...Kill...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4494,9 +4494,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "・・・・・・・・死・・・・・・・・・",
-  "en": "",
+  "en": "...Death...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4506,9 +4506,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ぱくぱくー",
-  "en": "",
+  "en": "Chomp chooomp",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4518,9 +4518,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "これでっ！",
-  "en": "",
+  "en": "With this!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4530,9 +4530,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "あらららら、残念もう終わりか・・・",
-  "en": "",
+  "en": "Oh dear, too bad, over already...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4542,9 +4542,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "バリバリだぜ！",
-  "en": "",
+  "en": "I'm rarin' to go!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4554,9 +4554,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "イケイケだぜ！",
-  "en": "",
+  "en": "I'm on a roll!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4566,9 +4566,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "まだまだいけるぜ！",
-  "en": "",
+  "en": "I can still keep goin'!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4578,9 +4578,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "もう、誰も止められない・・・",
-  "en": "",
+  "en": "No one can stop me now...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4590,9 +4590,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "生き残ったらほめてやるよ",
-  "en": "",
+  "en": "If you survive, I'll praise you.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4602,9 +4602,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "さて、どうしてやろうか・・・",
-  "en": "",
+  "en": "Now, what shall I do with you...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4614,9 +4614,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "わしは一体何を使おうとしたんじゃろ？",
-  "en": "",
+  "en": "Now what was it I was about to use, eh?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4626,9 +4626,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "最近もの忘れが激しくてのぅ",
-  "en": "",
+  "en": "I've grown so forgetful of late, you see.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4638,9 +4638,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "さてそろそろいくかの・・・",
-  "en": "",
+  "en": "Well, time I got going...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4650,9 +4650,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "おい、左首。ヘマすんなよ",
-  "en": "",
+  "en": "Hey, Left Head. Don't screw up.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4662,9 +4662,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "右首、ちゃんと動け！",
-  "en": "",
+  "en": "Right Head, move like you're supposed to!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4674,9 +4674,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "準備万端！いくぜ相棒！",
-  "en": "",
+  "en": "All set! Let's go, partner!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4686,9 +4686,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "土の中にも３年・・・",
-  "en": "",
+  "en": "Three long years under the ground...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4698,9 +4698,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "うーん、開放感！",
-  "en": "",
+  "en": "Mmmm, so free!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4710,9 +4710,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "そろそろおねむの時間だよ・・・",
-  "en": "",
+  "en": "It's almost beddy-bye time...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4722,9 +4722,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "土の中にも８年・・・",
-  "en": "",
+  "en": "Eight long years under the ground...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4734,9 +4734,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "コロと一緒にするなよ・・・",
-  "en": "",
+  "en": "Don't lump me in with Koro...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4746,9 +4746,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "おまえなんか嫌いだーーーーーっ！",
-  "en": "",
+  "en": "I hate youuuuuu!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4758,9 +4758,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "献血にご協力ください",
-  "en": "",
+  "en": "Please help by donating blood.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4770,9 +4770,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "あなたの血が僕を救います",
-  "en": "",
+  "en": "Your blood will save me.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4782,9 +4782,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "大至急あなたの血が必要です",
-  "en": "",
+  "en": "Your blood is needed urgently.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4794,9 +4794,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "私・・・やります・・・ね！",
-  "en": "",
+  "en": "I'll... do it... okay!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4806,9 +4806,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "私が・・・がんばらなきゃ・・・ね！",
-  "en": "",
+  "en": "I have to... do my best... okay!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4818,9 +4818,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ここが・・・勝負どころ・・・ね！",
-  "en": "",
+  "en": "This is... the big moment... okay!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4830,9 +4830,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "避けたら呪ってやる・・・",
-  "en": "",
+  "en": "Dodge and I'll curse you...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4842,9 +4842,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "避けたら毎晩枕元に立ってやる・・・",
-  "en": "",
+  "en": "Dodge and I'll be at your bedside nightly...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4854,9 +4854,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "とりついてやる・・・",
-  "en": "",
+  "en": "I'll possess you...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4866,9 +4866,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ああぁぁーーーー・・・",
-  "en": "",
+  "en": "Aaahhhhhh...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4878,9 +4878,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "あーーーーー・・・",
-  "en": "",
+  "en": "Aaaaaaaah...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4890,9 +4890,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "あぁあぁああぁーーー・・・",
-  "en": "",
+  "en": "Aah aah aaahhhhh...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4902,9 +4902,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "うあぁぁぁぁぁぁぁー",
-  "en": "",
+  "en": "Uwaaaaaaaaaah",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4914,9 +4914,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "うぅぅぅぅぅぅぅぅー",
-  "en": "",
+  "en": "Uuuuuuuuuuuh",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4926,9 +4926,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "がぁぁぁぁぁぁぁぁー",
-  "en": "",
+  "en": "Gaaaaaaaaaaah",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4938,9 +4938,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "イェーーーーーイ！",
-  "en": "",
+  "en": "Yeaaaaaaaah!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4950,9 +4950,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "てめえら！ノッてるかーー！",
-  "en": "",
+  "en": "Hey, you lot! Are you feelin' iiit!?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4962,9 +4962,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "次いくぜ！",
-  "en": "",
+  "en": "On to the next one!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -4974,9 +4974,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ほーーーーーーーねーーーーーーー",
-  "en": "",
+  "en": "Booooooooones",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -4986,9 +4986,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "こおおおぉぉぉぉーーー！",
-  "en": "",
+  "en": "Kohhhhhhhhh!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -4998,9 +4998,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ホネロック・・・",
-  "en": "",
+  "en": "Bone lock...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -5010,9 +5010,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "モノモノ、モノモノ",
-  "en": "",
+  "en": "Mono mono, mono mono",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -5022,9 +5022,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "モノ、モノモノモノモノ？",
-  "en": "",
+  "en": "Mono, mono mono mono mono?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -5034,9 +5034,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "モノモノモノノモモノ",
-  "en": "",
+  "en": "Mono mono mono no mo mono",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -5046,9 +5046,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ドスコイ！",
-  "en": "",
+  "en": "Dosukoi!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -5058,9 +5058,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "そこに直れ！",
-  "en": "",
+  "en": "Kneel right there!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -5070,9 +5070,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "気を付けっ！",
-  "en": "",
+  "en": "Attention!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -5082,9 +5082,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "知能を持ったゾンビの力、見せてやる",
-  "en": "",
+  "en": "Behold the power of a zombie with a brain.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -5094,9 +5094,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "私は生前より強くなったのだ！",
-  "en": "",
+  "en": "I am stronger than I was in life!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -5106,9 +5106,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "死すら超越した私は最強だ！",
-  "en": "",
+  "en": "I surpassed even death. I am the strongest!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -5118,9 +5118,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "暗いところは好き？",
-  "en": "",
+  "en": "Do you like dark places?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -5130,9 +5130,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "闇に一名様ごあんなーい",
-  "en": "",
+  "en": "One guest for the daaarkness",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -5142,9 +5142,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "闇が光に・・・",
-  "en": "",
+  "en": "Darkness, into light...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -5154,9 +5154,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "くえっくえっくえっ",
-  "en": "",
+  "en": "Kweh kweh kweh",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -5166,9 +5166,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "おまえ、まずそうだなぁ・・・",
-  "en": "",
+  "en": "You look like you'd taste awful...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -5178,9 +5178,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ここで終わりにするか・・・",
-  "en": "",
+  "en": "Guess I'll end it here...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -5190,9 +5190,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "フンフンフンフンフンフン",
-  "en": "",
+  "en": "DOO DOO DOO DOO DOO DOO",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -5202,9 +5202,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ふんふんふんふんふんふん",
-  "en": "",
+  "en": "Doo doo doo doo doo doo",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -5214,9 +5214,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ンフンフンフンフンフンフ",
-  "en": "",
+  "en": "Ood ood ood ood ood ood",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -5226,9 +5226,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "あいや、待たれい！",
-  "en": "",
+  "en": "Aiya, hold it right there!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -5238,9 +5238,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "あいや、ツモマンガン、ですな",
-  "en": "",
+  "en": "Aiya, a self-drawn mangan, I do believe.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -5250,9 +5250,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "あいやーーーーーーっ！",
-  "en": "",
+  "en": "Aiyaaaaaaaa!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -5262,9 +5262,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "へい、むっしゅ！",
-  "en": "",
+  "en": "Hey, monsieur!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -5274,9 +5274,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "まどもあぜーる！",
-  "en": "",
+  "en": "Mademoiselle!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -5286,9 +5286,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "しるぶぷれ！",
-  "en": "",
+  "en": "S'il vous plait!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  },
  {
@@ -5298,9 +5298,9 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ぎょーーーーーーー！",
-  "en": "",
+  "en": "Gyoooooooo!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*0*/"
  },
  {
@@ -5310,9 +5310,9 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "いぐべぇーー！",
-  "en": "",
+  "en": "Le's git goooin'!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*1*/"
  },
  {
@@ -5322,9 +5322,9 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "どっこいしょ！",
-  "en": "",
+  "en": "Heave-ho!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "/*2*/"
  }
 ]

@@ -86,7 +86,7 @@ enforces them, and each batch's `build/terms_<batch>.txt` lists the ones it uses
 ## Terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| モンスターコンプリワールド | Monster Complete World | | the game | |
+| モンスターコンプリワールド | Monster Complete World / ＭｏｎＣｏｍ　Ｗｏｒｌｄ | | the game; the second form only as the title of the save on the console's memory card screen (14 full-width letters) | |
 | モンコン | MonCom | | short for Monster Complete; also in every compound | MonCon, Moncon, Moncom |
 | モンコン技 | MonCom Skill | | | MonCom Move |
 | モンコン玉 | MonCom orb | | the balls that pay for MonCom Skills | |
@@ -119,7 +119,7 @@ enforces them, and each batch's `build/terms_<batch>.txt` lists the ones it uses
 | サソリ団 | Scorpion Gang / Scorpion Captain | | ３番隊 = 3rd Squad; the second form only in Axel's title | |
 | ビッキ族 | Bikki tribe | | | |
 | 野生モンスター | wild monster / wild monsters | | | |
-| 支援効果 | support effect / support effects | | menu label: Support | |
+| 支援効果 | support effect / support effects / Support: | | the last form is the menu label | |
 | 突然変異 | mutate / mutation / mutated / mutates | | | |
 | 進化アイテム | evolution item / evolution items | | | |
 | 特技 | skill / skills | | | |
@@ -174,10 +174,33 @@ enforces them, and each batch's `build/terms_<batch>.txt` lists the ones it uses
 | スペクトラルタワー | Spectral Tower | | | |
 | アイラ降臨 | Aira Descends | | | |
 | スペクトラル | Spectral | | the dragon; the team | |
+| 魔王 | Demon King | | | |
+| 前衛 | front row / front | | | |
+| 後衛 | back row / back | | | |
+| 待機モンスター | reserve monster / reserve monsters | | | |
+| ステータス異常 | status ailment / status ailments / ailment / ailments | | | |
+| 方向キー | D-Pad | | | |
+| ２人対戦 | 2-player battle / 2-player battles | | | two-player |
+| 海の３巨頭 | Big Three of the Sea | | | |
+| 総合優勝者 | overall champion | | | |
+| 免許皆伝 | true master | | | |
+| メリークルシミマス | Merry Miserymas | | Christmas + 苦しみ | |
+| ライラ | Lyla | | one of Johnny's fiancées, with シェスタ and フレイア | |
+| シェスタ | Shesta | | | |
+| フレイア | Freya | | | |
+| ヨウカン | bean jelly | | | |
+| つづきから | Continue | | title menu | |
 
 Elements: 火 fire, 氷 ice, 水 water, 光 light, 土/地 earth, 風 wind, 無 none. Terrains: 森 forest, 沼 swamp, 海 sea,
 氷 ice, 遺跡 ruins, 洞窟 cave. Foods: 葉 leaf, 木の実 nut, 肉 meat, 魚 fish, 虫 bug, 骨 bone, コイン coin, 果物 fruit.
 Sundays, cups and ranks: 日曜日 Sunday, Ｃランク大会 C-Rank Tournament. Partner titles: the affix a trainer glues onto
 their monsters' names.
 
+Buttons: ○ button, × button, △ button, □ button, as signs, never "Circle" or "X". Battle commands: 仲間にする Befriend, 食べ物あげる Give Food,
+入れ替え Swap, 防御 Defend, アイテム Items, 逃げる Run. Menu labels a line of dialogue names must read as in the menu
+(モンスター編成 Arrange Monsters, 引き取り picking up, 治療 treatment).
+
 ## Decisions from earlier batches
+
+- Dungeon names: X竜降臨 "X Dragon Advent" ("Descent" does not fit); 凍土 Tundra, 氷原 Icefield, 氷穴 Ice Cave.
+  Random dungeons join two parts of a list and a terrain ("Tonkazuki Forest"; `join_name` in `asm/text.asm`).

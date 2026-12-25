@@ -7358,9 +7358,9 @@
   "ram": "0x80130735",
   "group": "tbl_announcer",
   "jp": "の勝利ですが、",
-  "en": "",
+  "en": " is the winner, but...",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7372,9 +7372,9 @@
   "ram": "0x8013075e",
   "group": "tbl_announcer",
   "jp": "戦闘中の反則について審議してます・・",
-  "en": "",
+  "en": "The judges are discussing a foul...",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7386,9 +7386,9 @@
   "ram": "0x80130787",
   "group": "tbl_announcer",
   "jp": "おお、判決が下ったぁっ！",
-  "en": "",
+  "en": "Ohh, the verdict is iiin!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7400,9 +7400,9 @@
   "ram": "0x801307b0",
   "group": "tbl_announcer",
   "jp": "の勝利だぁーーーっ！",
-  "en": "",
+  "en": " is the winnerrrr!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7414,9 +7414,9 @@
   "ram": "0x801307d9",
   "group": "tbl_announcer",
   "jp": "さすが今回の優勝候補っ！",
-  "en": "",
+  "en": "That's this year's favorite for you!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7428,9 +7428,9 @@
   "ram": "0x80130802",
   "group": "tbl_announcer",
   "jp": "実力的に頭１つ分はぬけています！",
-  "en": "",
+  "en": "Head and shoulders above the rest!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7442,9 +7442,9 @@
   "ram": "0x8013082b",
   "group": "tbl_announcer",
   "jp": "が圧倒的大差で",
-  "en": "",
+  "en": " wins by a landslide!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7456,9 +7456,9 @@
   "ram": "0x80130854",
   "group": "tbl_announcer",
   "jp": "に勝利いたしました！",
-  "en": "",
+  "en": " goes down in defeat!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7470,9 +7470,9 @@
   "ram": "0x8013087d",
   "group": "tbl_announcer",
   "jp": "あのモンコン技が出ていれば、",
-  "en": "",
+  "en": "If only that MonCom Skill had gone off,",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7484,9 +7484,9 @@
   "ram": "0x801308a6",
   "group": "tbl_announcer",
   "jp": "勝敗は逆転していたかもしれません！",
-  "en": "",
+  "en": "it might have turned the match around!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7498,9 +7498,9 @@
   "ram": "0x801308cf",
   "group": "tbl_announcer",
   "jp": "手に汗握る、アツイ戦いでした！",
-  "en": "",
+  "en": "A heated, nail-biting battle!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7512,9 +7512,9 @@
   "ram": "0x801308f8",
   "group": "tbl_announcer",
   "jp": "の勝利ですっ！",
-  "en": "",
+  "en": " wins it!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7526,9 +7526,9 @@
   "ram": "0x80130921",
   "group": "tbl_announcer",
   "jp": "強い、強い、強いーーっ！",
-  "en": "",
+  "en": "Strong, strong, stroooong!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7540,9 +7540,9 @@
   "ram": "0x8013094a",
   "group": "tbl_announcer",
   "jp": "もはや、君を止める者は誰もいないっ！",
-  "en": "",
+  "en": "There's no one left who can stop you!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7554,9 +7554,9 @@
   "ram": "0x80130973",
   "group": "tbl_announcer",
   "jp": "君に最強の称号をあげようっ！",
-  "en": "",
+  "en": "We dub you the strongest of all!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7568,9 +7568,9 @@
   "ram": "0x8013099c",
   "group": "tbl_announcer",
   "jp": "よ、突き進めーーっ！",
-  "en": "",
+  "en": ", charge onwaaard!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7582,9 +7582,9 @@
   "ram": "0x801309c5",
   "group": "tbl_announcer",
   "jp": "うわーーっ、大金星ーーっ！",
-  "en": "",
+  "en": "Whoaaa, a massive upseeet!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7596,9 +7596,9 @@
   "ram": "0x801309ee",
   "group": "tbl_announcer",
   "jp": "なんと優勝候補を倒してしまいました！",
-  "en": "",
+  "en": "The favorite has actually been beaten!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7610,9 +7610,9 @@
   "ram": "0x80130a17",
   "group": "tbl_announcer",
   "jp": "、勝ったことを",
-  "en": "",
+  "en": " won, but that face says",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7624,9 +7624,9 @@
   "ram": "0x80130a40",
   "group": "tbl_announcer",
   "jp": "まだ信じられないという顔をしています",
-  "en": "",
+  "en": "it's still too good to be true!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7638,9 +7638,9 @@
   "ram": "0x80130a69",
   "group": "tbl_announcer",
   "jp": "すさまじい大技が決まったーっ！",
-  "en": "",
+  "en": "An incredible big move strikes hooome!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7652,9 +7652,9 @@
   "ram": "0x80130a92",
   "group": "tbl_announcer",
   "jp": "なんと最後の最後で劇的な逆転っ！",
-  "en": "",
+  "en": "A dramatic comeback at the very end!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7666,9 +7666,9 @@
   "ram": "0x80130abb",
   "group": "tbl_announcer",
   "jp": "モンスター達は疲労しています",
-  "en": "",
+  "en": "The monsters are worn out!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7680,9 +7680,9 @@
   "ram": "0x80130ae4",
   "group": "tbl_announcer",
   "jp": "、苦しい勝利です！",
-  "en": "",
+  "en": ", that was a hard-won victory!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7694,9 +7694,9 @@
   "ram": "0x80130b0d",
   "group": "tbl_announcer",
   "jp": "途中、試合会場にフンドウが入るという",
-  "en": "",
+  "en": "Mid-match, a Fundo got into the arena,",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7708,9 +7708,9 @@
   "ram": "0x80130b36",
   "group": "tbl_announcer",
   "jp": "思わぬ珍事がありました",
-  "en": "",
+  "en": "a freak event no one saw coming!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7722,9 +7722,9 @@
   "ram": "0x80130b5f",
   "group": "tbl_announcer",
   "jp": "結果は試合中盤の山を制した",
-  "en": "",
+  "en": "Having won the crucial mid-match clash,",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7736,9 +7736,9 @@
   "ram": "0x80130b88",
   "group": "tbl_announcer",
   "jp": "の勝利です！",
-  "en": "",
+  "en": " is the winner!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7750,9 +7750,9 @@
   "ram": "0x80130bb1",
   "group": "tbl_announcer",
   "jp": "会場が静まり返っていますっ！",
-  "en": "",
+  "en": "The arena has gone dead silent!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7764,9 +7764,9 @@
   "ram": "0x80130bda",
   "group": "tbl_announcer",
   "jp": "あまりの試合内容に皆、声が出ません！",
-  "en": "",
+  "en": "No one can speak after such a match!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7778,9 +7778,9 @@
   "ram": "0x80130c03",
   "group": "tbl_announcer",
   "jp": "では止められないっ！",
-  "en": "",
+  "en": " just can't stop this!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7792,9 +7792,9 @@
   "ram": "0x80130c2c",
   "group": "tbl_announcer",
   "jp": "の大楽勝ーーっ！",
-  "en": "",
+  "en": " wins it in a waaalk!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7806,9 +7806,9 @@
   "ram": "0x80130c55",
   "group": "tbl_announcer",
   "jp": "これはまさに芸術的勝利！",
-  "en": "",
+  "en": "Now that is a truly artistic victory!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7820,9 +7820,9 @@
   "ram": "0x80130c7e",
   "group": "tbl_announcer",
   "jp": "まさにまさにバトルのアーティスト！",
-  "en": "",
+  "en": "A true, true artist of battle!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7834,9 +7834,9 @@
   "ram": "0x80130ca7",
   "group": "tbl_announcer",
   "jp": "、すばらしいっ！",
-  "en": "",
+  "en": ", that was wonderful!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7848,9 +7848,9 @@
   "ram": "0x80130cd0",
   "group": "tbl_announcer",
   "jp": "神業としか言いようがないーーーーっ！",
-  "en": "",
+  "en": "It can only be the work of a gooood!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7862,9 +7862,9 @@
   "ram": "0x80130cf9",
   "group": "tbl_announcer",
   "jp": "どうしたらあのような事ができるのか！",
-  "en": "",
+  "en": "How is it possible to do such a thing!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7876,9 +7876,9 @@
   "ram": "0x80130d22",
   "group": "tbl_announcer",
   "jp": "この者は神の力を持つ者かっ！？",
-  "en": "",
+  "en": "Does this trainer have divine powers!?",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7890,9 +7890,9 @@
   "ram": "0x80130d4b",
   "group": "tbl_announcer",
   "jp": "の巧みな戦術に",
-  "en": "",
+  "en": " shows masterful tactics!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7904,9 +7904,9 @@
   "ram": "0x80130d74",
   "group": "tbl_announcer",
   "jp": "敗北ーーッ！！",
-  "en": "",
+  "en": " is defeateeed!!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7918,9 +7918,9 @@
   "ram": "0x80130d9d",
   "group": "tbl_announcer",
   "jp": "戦闘の序盤から終盤まで",
-  "en": "",
+  "en": "From the opening to the final moments,",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7932,9 +7932,9 @@
   "ram": "0x80130dc6",
   "group": "tbl_announcer",
   "jp": "抜きつ抜かれつの大攻防！",
-  "en": "",
+  "en": "a great battle, neck and neck!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7946,9 +7946,9 @@
   "ram": "0x80130def",
   "group": "tbl_announcer",
   "jp": "が勝利を手にしました",
-  "en": "",
+  "en": " has seized victory!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7960,9 +7960,9 @@
   "ram": "0x80130e18",
   "group": "tbl_announcer",
   "jp": "と友情の握手です！",
-  "en": "",
+  "en": " joins in a friendly handshake!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7974,9 +7974,9 @@
   "ram": "0x80130e41",
   "group": "tbl_announcer",
   "jp": "すぐさま医療班がかけよります",
-  "en": "",
+  "en": "The medical team rushes right over!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -7988,9 +7988,9 @@
   "ram": "0x80130e6a",
   "group": "tbl_announcer",
   "jp": "２人のすばらしい戦士達は大丈夫かっ？",
-  "en": "",
+  "en": "Are our two fine warriors all right?",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -8002,9 +8002,9 @@
   "ram": "0x80130e93",
   "group": "tbl_announcer",
   "jp": "すさまじい戦いを見せてもらいました！",
-  "en": "",
+  "en": "They showed us an incredible battle!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -8016,9 +8016,9 @@
   "ram": "0x80130ebc",
   "group": "tbl_announcer",
   "jp": "の大勝利っ！",
-  "en": "",
+  "en": " wins big!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -8030,9 +8030,9 @@
   "ram": "0x80130ee5",
   "group": "tbl_announcer",
   "jp": "見せてくれます、やってくれます！",
-  "en": "",
+  "en": "What a show! What a performance!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -8044,9 +8044,9 @@
   "ram": "0x80130f0e",
   "group": "tbl_announcer",
   "jp": "見たこともないような技の応酬！",
-  "en": "",
+  "en": "Skills traded like we've never seen!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -8058,9 +8058,9 @@
   "ram": "0x80130f37",
   "group": "tbl_announcer",
   "jp": "最後は気力の勝負になりましたが",
-  "en": "",
+  "en": "It ended up a battle of wills, but",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -8072,9 +8072,9 @@
   "ram": "0x80130f60",
   "group": "tbl_announcer",
   "jp": "の勝利ですっ！",
-  "en": "",
+  "en": " wins it!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -8086,9 +8086,9 @@
   "ram": "0x80130f89",
   "group": "tbl_announcer",
   "jp": "すごい、すごい、すごすぎるぅーーっ！",
-  "en": "",
+  "en": "Amazing, amazing, too amaaazing!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -8100,9 +8100,9 @@
   "ram": "0x80130fb2",
   "group": "tbl_announcer",
   "jp": "他の選手は脇役になってしまうのかっ？",
-  "en": "",
+  "en": "Will the others be mere extras?",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -8114,9 +8114,9 @@
   "ram": "0x80130fdb",
   "group": "tbl_announcer",
   "jp": "が子供扱いですっ！",
-  "en": "",
+  "en": " is treated like a child!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -8128,9 +8128,9 @@
   "ram": "0x80131004",
   "group": "tbl_announcer",
   "jp": "、楽々勝利ーー！",
-  "en": "",
+  "en": " wins with eeease!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -8142,9 +8142,9 @@
   "ram": "0x8013102d",
   "group": "tbl_announcer",
   "jp": "口に出せる言葉が見当たらないっ！",
-  "en": "",
+  "en": "I can't find the words to say!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -8156,9 +8156,9 @@
   "ram": "0x80131056",
   "group": "tbl_announcer",
   "jp": "この戦いをどう表現していいのかっ！",
-  "en": "",
+  "en": "How can I even describe this battle!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -8170,9 +8170,9 @@
   "ram": "0x8013107f",
   "group": "tbl_announcer",
   "jp": "大会の歴史に残る戦いとなるでしょう！",
-  "en": "",
+  "en": "It will go down in tournament history!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {
@@ -8184,9 +8184,9 @@
   "ram": "0x801310a8",
   "group": "tbl_announcer",
   "jp": "、激烈な勝利だっ！",
-  "en": "",
+  "en": ", a ferocious victory!",
   "max": 39,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x29 cap=40"
  },
  {

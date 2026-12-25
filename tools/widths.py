@@ -58,6 +58,25 @@ SHARED = {"eve_dialogue", "eve_choice", "battle_quote", "item_desc", "monster_de
 # it (0x800C1D64), its narrowest place is beside the floor map; a team's name has the bar under the battle to itself
 ROOM = {"map_name": 110}
 TEAM_BAR = 100
+# strings that take turns in one place have the room of the widest Japanese one there; a part the game glues into a
+# longer line has the room its neighbours leave. (first id, last id, px); docs/re/text.md "Shared places"
+SAME_PLACE = (
+    ("exe_0025b0", "exe_002638", 118),  # what an item does, battle
+    ("exe_0043c0", "exe_004544", 246),  # names of tournaments and trophies
+    ("exe_004c84", "exe_004d88", 91), ("exe_004dc4", "exe_004e38", 104),  # menus of the guild
+    ("exe_0052b8", "exe_0052b8", 78),  # "Star stones: " + n + " to find this dungeon"
+    ("exe_005870", "exe_0058ac", 50),  # "Poison,Stone,Sick,Hungry,Rebellious". in one bar of 196 px
+    ("exe_0058bc", "exe_0058bc", 130), ("exe_005ce8", "exe_005ce8", 104),  # + number + short rest
+    ("exe_13e384", "exe_13e3e4", 75),  # element, power, accuracy and kind of a skill
+    ("exe_13e480", "exe_13e480", 52), ("exe_13e4a4", "exe_13e4c8", 52),  # parts of battle lines
+    ("exe_13e56c", "exe_13e584", 22),  # weekday
+    ("exe_13e608", "exe_13e608", 78),  # "Star stones (" + n + ")"
+    ("exe_13e75c", "exe_13e784", 116), ("exe_13e85c", "exe_13e884", 60),  # food
+    ("exe_13e824", "exe_13e854", 65),  # weekday of the dungeon's clock
+    ("exe_13e890", "exe_13e8ac", 50), ("exe_13e8b0", "exe_13e8c4", 151),  # terrain, element
+    ("exe_13e970", "exe_13e970", 45),  # a stat, up to its bar
+    ("exe_13e9e0", "exe_13e9e0", 45),  # length or weight not known
+)
 
 
 def pick(table, value):
@@ -121,6 +140,7 @@ def budgets(script=None):
             px, lines = max(jp_px(line, marker.small(e)) for line in jp), len(jp)
             if e["id"] in rooms and not marker.small(e):
                 px = max(px, rooms[e["id"]][0])
+            px = max([px] + [room for first, last, room in SAME_PLACE if first <= e["id"] <= last])
         out[e["id"]] = group, min(px, LINE_MAX), lines
     return out
 

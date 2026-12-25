@@ -586,7 +586,7 @@
   "ram": "0x8014da84",
   "group": "exe_sdata",
   "jp": "月",
-  "en": "",
+  "en": "/",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -600,7 +600,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -609,7 +609,7 @@
   "ram": "0x8014da88",
   "group": "exe_sdata",
   "jp": "日",
-  "en": "",
+  "en": " (M/D)",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -623,7 +623,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,7 +689,7 @@
   "ram": "0x8014da98",
   "group": "exe_sdata",
   "jp": "型",
-  "en": "",
+  "en": " type",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -703,7 +703,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,14 +794,14 @@
   "ram": "0x8014db34",
   "group": "exe_sdata",
   "jp": "ハッパ",
-  "en": "",
+  "en": "Leaf",
   "max": 7,
   "ptrs": [
    "0x2aa0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -810,14 +810,14 @@
   "ram": "0x8014db3c",
   "group": "exe_sdata",
   "jp": "キノミ",
-  "en": "",
+  "en": "Nut",
   "max": 7,
   "ptrs": [
    "0x2aa4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,14 +826,14 @@
   "ram": "0x8014db44",
   "group": "exe_sdata",
   "jp": "ニク",
-  "en": "",
+  "en": "Meat",
   "max": 7,
   "ptrs": [
    "0x2aa8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,14 +842,14 @@
   "ram": "0x8014db4c",
   "group": "exe_sdata",
   "jp": "サカナ",
-  "en": "",
+  "en": "Fish",
   "max": 7,
   "ptrs": [
    "0x2aac"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,14 +858,14 @@
   "ram": "0x8014db54",
   "group": "exe_sdata",
   "jp": "ムシ",
-  "en": "",
+  "en": "Bug",
   "max": 7,
   "ptrs": [
    "0x2ab4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -874,14 +874,14 @@
   "ram": "0x8014db5c",
   "group": "exe_sdata",
   "jp": "ホネ",
-  "en": "",
+  "en": "Bone",
   "max": 7,
   "ptrs": [
    "0x2ab8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,14 +890,14 @@
   "ram": "0x8014db64",
   "group": "exe_sdata",
   "jp": "コイン",
-  "en": "",
+  "en": "Coin",
   "max": 7,
   "ptrs": [
    "0x2abc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,7 +906,7 @@
   "ram": "0x8014db6c",
   "group": "exe_sdata",
   "jp": "やめる",
-  "en": "",
+  "en": "Never Mind",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -920,7 +920,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -929,7 +929,7 @@
   "ram": "0x8014db74",
   "group": "exe_sdata",
   "jp": "は{nl}",
-  "en": "",
+  "en": ":{nl}",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -947,7 +947,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -956,7 +956,7 @@
   "ram": "0x8014db7c",
   "group": "exe_sdata",
   "jp": "を{nl}",
-  "en": "",
+  "en": ":{nl}",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -974,7 +974,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -983,7 +983,7 @@
   "ram": "0x8014db84",
   "group": "exe_sdata",
   "jp": "火",
-  "en": "",
+  "en": "Fire",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -993,7 +993,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,7 +1002,7 @@
   "ram": "0x8014db88",
   "group": "exe_sdata",
   "jp": "氷",
-  "en": "",
+  "en": "Ice",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1012,7 +1012,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1021,7 +1021,7 @@
   "ram": "0x8014db8c",
   "group": "exe_sdata",
   "jp": "光",
-  "en": "",
+  "en": "Light",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1031,7 +1031,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1040,7 +1040,7 @@
   "ram": "0x8014db90",
   "group": "exe_sdata",
   "jp": "土",
-  "en": "",
+  "en": "Earth",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1050,7 +1050,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1059,7 +1059,7 @@
   "ram": "0x8014db94",
   "group": "exe_sdata",
   "jp": "風",
-  "en": "",
+  "en": "Wind",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1069,7 +1069,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1078,7 +1078,7 @@
   "ram": "0x8014db98",
   "group": "exe_sdata",
   "jp": "水",
-  "en": "",
+  "en": "Water",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1088,7 +1088,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1097,7 +1097,7 @@
   "ram": "0x8014db9c",
   "group": "exe_sdata",
   "jp": "無",
-  "en": "",
+  "en": "None",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1107,7 +1107,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1155,7 +1155,7 @@
   "ram": "0x8014dba8",
   "group": "exe_sdata",
   "jp": "小",
-  "en": "",
+  "en": "Small",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1165,7 +1165,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1174,7 +1174,7 @@
   "ram": "0x8014dbac",
   "group": "exe_sdata",
   "jp": "中",
-  "en": "",
+  "en": "Medium",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1188,7 +1188,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1197,7 +1197,7 @@
   "ram": "0x8014dbb0",
   "group": "exe_sdata",
   "jp": "大",
-  "en": "",
+  "en": "Large",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1207,7 +1207,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1216,7 +1216,7 @@
   "ram": "0x8014dbb4",
   "group": "exe_sdata",
   "jp": "特殊",
-  "en": "",
+  "en": "Special",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -1226,7 +1226,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1235,7 +1235,7 @@
   "ram": "0x8014dbbc",
   "group": "exe_sdata",
   "jp": "無し",
-  "en": "",
+  "en": "None",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -1245,7 +1245,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1254,7 +1254,7 @@
   "ram": "0x8014dbc4",
   "group": "exe_sdata",
   "jp": "低",
-  "en": "",
+  "en": "Low",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1264,7 +1264,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1273,7 +1273,7 @@
   "ram": "0x8014dbc8",
   "group": "exe_sdata",
   "jp": "高",
-  "en": "",
+  "en": "High",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1283,7 +1283,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1292,7 +1292,7 @@
   "ram": "0x8014dbcc",
   "group": "exe_sdata",
   "jp": "回復技",
-  "en": "",
+  "en": "Healing",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -1302,7 +1302,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1311,7 +1311,7 @@
   "ram": "0x8014dbd4",
   "group": "exe_sdata",
   "jp": "補助技",
-  "en": "",
+  "en": "Aid",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -1321,7 +1321,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1330,7 +1330,7 @@
   "ram": "0x8014dbdc",
   "group": "exe_sdata",
   "jp": "打撃技",
-  "en": "",
+  "en": "Strike",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -1340,7 +1340,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1349,7 +1349,7 @@
   "ram": "0x8014dbe4",
   "group": "exe_sdata",
   "jp": "魔法技",
-  "en": "",
+  "en": "Magic",
   "max": 6,
   "ptrs": [],
   "lui_refs": [
@@ -1359,7 +1359,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1565,7 +1565,7 @@
   "ram": "0x8014dc74",
   "group": "exe_sdata",
   "jp": "体力が",
-  "en": "",
+  "en": "HP ",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -1579,7 +1579,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1588,7 +1588,7 @@
   "ram": "0x8014dc7c",
   "group": "exe_sdata",
   "jp": "は",
-  "en": "",
+  "en": ": ",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1610,7 +1610,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1619,7 +1619,7 @@
   "ram": "0x8014dc80",
   "group": "exe_sdata",
   "jp": "達は",
-  "en": "",
+  "en": "'s team ",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -1629,7 +1629,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1762,7 +1762,7 @@
   "ram": "0x8014dcb0",
   "group": "exe_sdata",
   "jp": "攻撃　",
-  "en": "",
+  "en": "Attack ",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -1772,7 +1772,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1781,7 +1781,7 @@
   "ram": "0x8014dcb8",
   "group": "exe_sdata",
   "jp": "守備　",
-  "en": "",
+  "en": "Defense ",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -1791,7 +1791,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1800,7 +1800,7 @@
   "ram": "0x8014dcc0",
   "group": "exe_sdata",
   "jp": "素早さ",
-  "en": "",
+  "en": "Speed ",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -1810,7 +1810,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1819,7 +1819,7 @@
   "ram": "0x8014dcc8",
   "group": "exe_sdata",
   "jp": "魔力　",
-  "en": "",
+  "en": "Magic ",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -1829,7 +1829,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2592,14 +2592,14 @@
   "ram": "0x8014dd6c",
   "group": "exe_sdata",
   "jp": "土",
-  "en": "",
+  "en": "Sat",
   "max": 3,
   "ptrs": [
    "0x116590"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2608,14 +2608,14 @@
   "ram": "0x8014dd70",
   "group": "exe_sdata",
   "jp": "金",
-  "en": "",
+  "en": "Fri",
   "max": 3,
   "ptrs": [
    "0x11658c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2624,14 +2624,14 @@
   "ram": "0x8014dd74",
   "group": "exe_sdata",
   "jp": "木",
-  "en": "",
+  "en": "Thu",
   "max": 3,
   "ptrs": [
    "0x116588"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2640,14 +2640,14 @@
   "ram": "0x8014dd78",
   "group": "exe_sdata",
   "jp": "水",
-  "en": "",
+  "en": "Wed",
   "max": 3,
   "ptrs": [
    "0x116584"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2656,14 +2656,14 @@
   "ram": "0x8014dd7c",
   "group": "exe_sdata",
   "jp": "火",
-  "en": "",
+  "en": "Tue",
   "max": 3,
   "ptrs": [
    "0x116580"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2672,7 +2672,7 @@
   "ram": "0x8014dd80",
   "group": "exe_sdata",
   "jp": "月",
-  "en": "",
+  "en": "Mon",
   "max": 3,
   "ptrs": [
    "0x11657c"
@@ -2692,7 +2692,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2701,7 +2701,7 @@
   "ram": "0x8014dd84",
   "group": "exe_sdata",
   "jp": "日",
-  "en": "",
+  "en": "Sun",
   "max": 3,
   "ptrs": [
    "0x116578"
@@ -2717,7 +2717,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2848,7 +2848,7 @@
   "ram": "0x8014ddf0",
   "group": "exe_sdata",
   "jp": "やめる",
-  "en": "",
+  "en": "Quit",
   "max": 7,
   "ptrs": [
    "0x116a30"
@@ -2860,7 +2860,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2869,7 +2869,7 @@
   "ram": "0x8014ddf8",
   "group": "exe_sdata",
   "jp": "もどる",
-  "en": "",
+  "en": "Back",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -2887,7 +2887,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2896,7 +2896,7 @@
   "ram": "0x8014de08",
   "group": "exe_sdata",
   "jp": "星石　",
-  "en": "",
+  "en": "Star stones ( ",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -2906,7 +2906,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2915,7 +2915,7 @@
   "ram": "0x8014de10",
   "group": "exe_sdata",
   "jp": "個",
-  "en": "",
+  "en": ")",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -2925,7 +2925,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3041,7 +3041,7 @@
   "ram": "0x8014de50",
   "group": "exe_sdata",
   "jp": "」です",
-  "en": "",
+  "en": "\".",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -3051,7 +3051,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3099,7 +3099,7 @@
   "ram": "0x8014de64",
   "group": "exe_sdata",
   "jp": "は",
-  "en": "",
+  "en": ":",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -3109,7 +3109,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3118,14 +3118,14 @@
   "ram": "0x8014de68",
   "group": "exe_sdata",
   "jp": "出る",
-  "en": "",
+  "en": "Exit",
   "max": 7,
   "ptrs": [
    "0x116a5c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3134,7 +3134,7 @@
   "ram": "0x8014de70",
   "group": "exe_sdata",
   "jp": "を",
-  "en": "",
+  "en": ":",
   "max": 3,
   "ptrs": [
    "0x116a3c"
@@ -3158,7 +3158,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3167,14 +3167,14 @@
   "ram": "0x8014de74",
   "group": "exe_sdata",
   "jp": "売る",
-  "en": "",
+  "en": "Sell",
   "max": 7,
   "ptrs": [
    "0x116a2c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3183,14 +3183,14 @@
   "ram": "0x8014de7c",
   "group": "exe_sdata",
   "jp": "買う",
-  "en": "",
+  "en": "Buy",
   "max": 7,
   "ptrs": [
    "0x116a28"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3199,14 +3199,14 @@
   "ram": "0x8014de84",
   "group": "exe_sdata",
   "jp": "ここ",
-  "en": "",
+  "en": "Shop",
   "max": 7,
   "ptrs": [
    "0x116a18"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3326,7 +3326,7 @@
   "ram": "0x8014ded4",
   "group": "exe_sdata",
   "jp": "準優　",
-  "en": "",
+  "en": "2nd　",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -3336,7 +3336,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3345,7 +3345,7 @@
   "ram": "0x8014dedc",
   "group": "exe_sdata",
   "jp": "３位　",
-  "en": "",
+  "en": "3rd　",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -3355,7 +3355,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3364,7 +3364,7 @@
   "ram": "0x8014dee4",
   "group": "exe_sdata",
   "jp": "圏外　",
-  "en": "",
+  "en": "Out　",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -3374,7 +3374,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3421,7 +3421,7 @@
   "ram": "0x8014defc",
   "group": "exe_sdata",
   "jp": "今日は",
-  "en": "",
+  "en": "Today:",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -3431,7 +3431,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3535,7 +3535,7 @@
   "ram": "0x8014df28",
   "group": "exe_sdata",
   "jp": "回",
-  "en": "",
+  "en": ")",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -3549,7 +3549,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3558,7 +3558,7 @@
   "ram": "0x8014df34",
   "group": "exe_sdata",
   "jp": "を選択",
-  "en": "",
+  "en": " chosen",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -3572,7 +3572,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3598,14 +3598,14 @@
   "ram": "0x8014df5c",
   "group": "exe_sdata",
   "jp": "コイン",
-  "en": "",
+  "en": "Coin",
   "max": 7,
   "ptrs": [
    "0x1220cc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3614,14 +3614,14 @@
   "ram": "0x8014df64",
   "group": "exe_sdata",
   "jp": "骨",
-  "en": "",
+  "en": "Bone",
   "max": 3,
   "ptrs": [
    "0x1220c8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3630,14 +3630,14 @@
   "ram": "0x8014df68",
   "group": "exe_sdata",
   "jp": "虫",
-  "en": "",
+  "en": "Bug",
   "max": 3,
   "ptrs": [
    "0x1220c4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3646,14 +3646,14 @@
   "ram": "0x8014df6c",
   "group": "exe_sdata",
   "jp": "果物",
-  "en": "",
+  "en": "Fruit",
   "max": 7,
   "ptrs": [
    "0x1220c0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3662,14 +3662,14 @@
   "ram": "0x8014df74",
   "group": "exe_sdata",
   "jp": "魚",
-  "en": "",
+  "en": "Fish",
   "max": 3,
   "ptrs": [
    "0x1220bc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3678,14 +3678,14 @@
   "ram": "0x8014df78",
   "group": "exe_sdata",
   "jp": "肉",
-  "en": "",
+  "en": "Meat",
   "max": 3,
   "ptrs": [
    "0x1220b8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3694,14 +3694,14 @@
   "ram": "0x8014df7c",
   "group": "exe_sdata",
   "jp": "木の実",
-  "en": "",
+  "en": "Nut",
   "max": 7,
   "ptrs": [
    "0x1220b4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3710,14 +3710,14 @@
   "ram": "0x8014df84",
   "group": "exe_sdata",
   "jp": "葉",
-  "en": "",
+  "en": "Leaf",
   "max": 3,
   "ptrs": [
    "0x1220b0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3811,7 +3811,7 @@
   "ram": "0x8014df9c",
   "group": "exe_sdata",
   "jp": "好物",
-  "en": "",
+  "en": "Likes",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -3825,7 +3825,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3953,7 +3953,7 @@
   "ram": "0x8014dfc4",
   "group": "exe_sdata",
   "jp": "回",
-  "en": "",
+  "en": ")",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -3963,7 +3963,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4086,14 +4086,14 @@
   "ram": "0x8014e004",
   "group": "exe_sdata",
   "jp": "ヒール",
-  "en": "",
+  "en": "Heal",
   "max": 7,
   "ptrs": [
    "0x122b00"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4102,14 +4102,14 @@
   "ram": "0x8014e00c",
   "group": "exe_sdata",
   "jp": "マネー",
-  "en": "",
+  "en": "Money",
   "max": 7,
   "ptrs": [
    "0x122afc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4118,14 +4118,14 @@
   "ram": "0x8014e014",
   "group": "exe_sdata",
   "jp": "ヒット",
-  "en": "",
+  "en": "Hit",
   "max": 7,
   "ptrs": [
    "0x122af4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4134,14 +4134,14 @@
   "ram": "0x8014e01c",
   "group": "exe_sdata",
   "jp": "ガード",
-  "en": "",
+  "en": "Guard",
   "max": 7,
   "ptrs": [
    "0x122ae8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4150,14 +4150,14 @@
   "ram": "0x8014e024",
   "group": "exe_sdata",
   "jp": "　　土",
-  "en": "",
+  "en": "　　Satur",
   "max": 7,
   "ptrs": [
    "0x122b24"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4166,14 +4166,14 @@
   "ram": "0x8014e02c",
   "group": "exe_sdata",
   "jp": "　　金",
-  "en": "",
+  "en": "　　Fri",
   "max": 7,
   "ptrs": [
    "0x122b20"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4182,14 +4182,14 @@
   "ram": "0x8014e034",
   "group": "exe_sdata",
   "jp": "　　木",
-  "en": "",
+  "en": "　　Thurs",
   "max": 7,
   "ptrs": [
    "0x122b1c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4198,14 +4198,14 @@
   "ram": "0x8014e03c",
   "group": "exe_sdata",
   "jp": "　　水",
-  "en": "",
+  "en": "　　Wednes",
   "max": 7,
   "ptrs": [
    "0x122b18"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4214,14 +4214,14 @@
   "ram": "0x8014e044",
   "group": "exe_sdata",
   "jp": "　　火",
-  "en": "",
+  "en": "　　Tues",
   "max": 7,
   "ptrs": [
    "0x122b14"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4230,14 +4230,14 @@
   "ram": "0x8014e04c",
   "group": "exe_sdata",
   "jp": "　　月",
-  "en": "",
+  "en": "　　Mon",
   "max": 7,
   "ptrs": [
    "0x122b10"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4246,14 +4246,14 @@
   "ram": "0x8014e054",
   "group": "exe_sdata",
   "jp": "　　日",
-  "en": "",
+  "en": "　　Sun",
   "max": 7,
   "ptrs": [
    "0x122b0c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4262,14 +4262,14 @@
   "ram": "0x8014e05c",
   "group": "exe_sdata",
   "jp": "コイン",
-  "en": "",
+  "en": "Coin",
   "max": 7,
   "ptrs": [
    "0x122b48"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4278,14 +4278,14 @@
   "ram": "0x8014e064",
   "group": "exe_sdata",
   "jp": "骨",
-  "en": "",
+  "en": "Bone",
   "max": 3,
   "ptrs": [
    "0x122b44"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4294,14 +4294,14 @@
   "ram": "0x8014e068",
   "group": "exe_sdata",
   "jp": "虫",
-  "en": "",
+  "en": "Bug",
   "max": 3,
   "ptrs": [
    "0x122b40"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4310,14 +4310,14 @@
   "ram": "0x8014e06c",
   "group": "exe_sdata",
   "jp": "果物",
-  "en": "",
+  "en": "Fruit",
   "max": 7,
   "ptrs": [
    "0x122b3c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4326,14 +4326,14 @@
   "ram": "0x8014e074",
   "group": "exe_sdata",
   "jp": "魚",
-  "en": "",
+  "en": "Fish",
   "max": 3,
   "ptrs": [
    "0x122b38"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4342,14 +4342,14 @@
   "ram": "0x8014e078",
   "group": "exe_sdata",
   "jp": "肉",
-  "en": "",
+  "en": "Meat",
   "max": 3,
   "ptrs": [
    "0x122b34"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4358,14 +4358,14 @@
   "ram": "0x8014e07c",
   "group": "exe_sdata",
   "jp": "木の実",
-  "en": "",
+  "en": "Nut",
   "max": 7,
   "ptrs": [
    "0x122b30"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4374,14 +4374,14 @@
   "ram": "0x8014e084",
   "group": "exe_sdata",
   "jp": "葉",
-  "en": "",
+  "en": "Leaf",
   "max": 3,
   "ptrs": [
    "0x122b2c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4390,7 +4390,7 @@
   "ram": "0x8014e088",
   "group": "exe_sdata",
   "jp": "ーーー",
-  "en": "--",
+  "en": "－－－",
   "max": 7,
   "ptrs": [
    "0x122b28"
@@ -4419,14 +4419,14 @@
   "ram": "0x8014e090",
   "group": "exe_sdata",
   "jp": "洞窟",
-  "en": "",
+  "en": "Cave",
   "max": 7,
   "ptrs": [
    "0x122b60"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4435,14 +4435,14 @@
   "ram": "0x8014e098",
   "group": "exe_sdata",
   "jp": "沼",
-  "en": "",
+  "en": "Swamp",
   "max": 3,
   "ptrs": [
    "0x122b5c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4451,14 +4451,14 @@
   "ram": "0x8014e09c",
   "group": "exe_sdata",
   "jp": "海",
-  "en": "",
+  "en": "Sea",
   "max": 3,
   "ptrs": [
    "0x122b58"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4467,7 +4467,7 @@
   "ram": "0x8014e0a0",
   "group": "exe_sdata",
   "jp": "氷",
-  "en": "",
+  "en": "Ice",
   "max": 3,
   "ptrs": [
    "0x122b54",
@@ -4475,7 +4475,7 @@
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4484,14 +4484,14 @@
   "ram": "0x8014e0a4",
   "group": "exe_sdata",
   "jp": "遺跡",
-  "en": "",
+  "en": "Ruins",
   "max": 7,
   "ptrs": [
    "0x122b50"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4500,14 +4500,14 @@
   "ram": "0x8014e0ac",
   "group": "exe_sdata",
   "jp": "森",
-  "en": "",
+  "en": "Forest",
   "max": 3,
   "ptrs": [
    "0x122b4c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4516,14 +4516,14 @@
   "ram": "0x8014e0b0",
   "group": "exe_sdata",
   "jp": "無",
-  "en": "",
+  "en": "None",
   "max": 3,
   "ptrs": [
    "0x122b80"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4532,14 +4532,14 @@
   "ram": "0x8014e0b4",
   "group": "exe_sdata",
   "jp": "水",
-  "en": "",
+  "en": "Water",
   "max": 3,
   "ptrs": [
    "0x122b7c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4548,14 +4548,14 @@
   "ram": "0x8014e0b8",
   "group": "exe_sdata",
   "jp": "風",
-  "en": "",
+  "en": "Wind",
   "max": 3,
   "ptrs": [
    "0x122b78"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4564,14 +4564,14 @@
   "ram": "0x8014e0bc",
   "group": "exe_sdata",
   "jp": "土",
-  "en": "",
+  "en": "Earth",
   "max": 3,
   "ptrs": [
    "0x122b74"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4580,14 +4580,14 @@
   "ram": "0x8014e0c0",
   "group": "exe_sdata",
   "jp": "光",
-  "en": "",
+  "en": "Light",
   "max": 3,
   "ptrs": [
    "0x122b70"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4596,14 +4596,14 @@
   "ram": "0x8014e0c4",
   "group": "exe_sdata",
   "jp": "火",
-  "en": "",
+  "en": "Fire",
   "max": 3,
   "ptrs": [
    "0x122b68"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4612,7 +4612,7 @@
   "ram": "0x8014e0c8",
   "group": "exe_sdata",
   "jp": "ー",
-  "en": "--",
+  "en": "－",
   "max": 3,
   "ptrs": [
    "0x122b64"
@@ -5112,7 +5112,7 @@
   "ram": "0x8014e170",
   "group": "exe_sdata",
   "jp": "シュビ",
-  "en": "",
+  "en": "Defense",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5122,7 +5122,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5131,7 +5131,7 @@
   "ram": "0x8014e188",
   "group": "exe_sdata",
   "jp": "月",
-  "en": "",
+  "en": "/",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -5149,7 +5149,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5329,7 +5329,7 @@
   "ram": "0x8014e1d0",
   "group": "exe_sdata",
   "jp": "ＮＯ、",
-  "en": "ＮＯ,",
+  "en": "No.",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5367,7 +5367,7 @@
   "ram": "0x8014e1e0",
   "group": "exe_sdata",
   "jp": "不明",
-  "en": "",
+  "en": "Unknown",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5385,7 +5385,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5394,7 +5394,7 @@
   "ram": "0x8014e1e8",
   "group": "exe_sdata",
   "jp": "約",
-  "en": "",
+  "en": "About ",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -5408,7 +5408,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5455,7 +5455,7 @@
   "ram": "0x8014e1fc",
   "group": "exe_sdata",
   "jp": "クール",
-  "en": "",
+  "en": "Cool",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5465,7 +5465,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5474,7 +5474,7 @@
   "ram": "0x8014e204",
   "group": "exe_sdata",
   "jp": "くらい",
-  "en": "",
+  "en": "Gloomy",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5484,7 +5484,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5512,7 +5512,7 @@
   "ram": "0x8014e214",
   "group": "exe_sdata",
   "jp": "属性：",
-  "en": "",
+  "en": "Element:",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5522,7 +5522,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5531,7 +5531,7 @@
   "ram": "0x8014e22c",
   "group": "exe_sdata",
   "jp": "　ーー",
-  "en": " --",
+  "en": "　－－",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5550,7 +5550,7 @@
   "ram": "0x8014e234",
   "group": "exe_sdata",
   "jp": "に",
-  "en": "",
+  "en": ":",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -5560,7 +5560,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5569,7 +5569,7 @@
   "ram": "0x8014e238",
   "group": "exe_sdata",
   "jp": "日",
-  "en": "",
+  "en": ",",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -5579,7 +5579,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5662,7 +5662,7 @@
   "ram": "0x8014e278",
   "group": "exe_sdata",
   "jp": "に{nl}",
-  "en": "",
+  "en": ":{nl}",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5676,7 +5676,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5685,7 +5685,7 @@
   "ram": "0x8014e294",
   "group": "exe_sdata",
   "jp": "ナマエ",
-  "en": "",
+  "en": "Name",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5695,7 +5695,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5704,7 +5704,7 @@
   "ram": "0x8014e29c",
   "group": "exe_sdata",
   "jp": "チーム",
-  "en": "",
+  "en": "Team",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5714,7 +5714,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5739,14 +5739,14 @@
   "ram": "0x8014e2b4",
   "group": "exe_sdata",
   "jp": "トン",
-  "en": "",
+  "en": "Ton",
   "max": 7,
   "ptrs": [
    "0x124864"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5755,14 +5755,14 @@
   "ram": "0x8014e2bc",
   "group": "exe_sdata",
   "jp": "カズキ",
-  "en": "",
+  "en": "Kazuki",
   "max": 7,
   "ptrs": [
    "0x124860"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5771,14 +5771,14 @@
   "ram": "0x8014e2c4",
   "group": "exe_sdata",
   "jp": "リル",
-  "en": "",
+  "en": "Lil",
   "max": 7,
   "ptrs": [
    "0x12485c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5787,14 +5787,14 @@
   "ram": "0x8014e2cc",
   "group": "exe_sdata",
   "jp": "イク",
-  "en": "",
+  "en": "Iku",
   "max": 7,
   "ptrs": [
    "0x124858"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5803,14 +5803,14 @@
   "ram": "0x8014e2d4",
   "group": "exe_sdata",
   "jp": "リテ",
-  "en": "",
+  "en": "Rite",
   "max": 7,
   "ptrs": [
    "0x124854"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5819,14 +5819,14 @@
   "ram": "0x8014e2dc",
   "group": "exe_sdata",
   "jp": "ピッ",
-  "en": "",
+  "en": "Pip",
   "max": 7,
   "ptrs": [
    "0x124850"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5835,14 +5835,14 @@
   "ram": "0x8014e2e4",
   "group": "exe_sdata",
   "jp": "ホン",
-  "en": "",
+  "en": "Hon",
   "max": 7,
   "ptrs": [
    "0x12484c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5851,14 +5851,14 @@
   "ram": "0x8014e2ec",
   "group": "exe_sdata",
   "jp": "イツ",
-  "en": "",
+  "en": "Itsu",
   "max": 7,
   "ptrs": [
    "0x124848"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5867,14 +5867,14 @@
   "ram": "0x8014e2f4",
   "group": "exe_sdata",
   "jp": "ラオー",
-  "en": "",
+  "en": "Rao",
   "max": 7,
   "ptrs": [
    "0x124840"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5883,14 +5883,14 @@
   "ram": "0x8014e2fc",
   "group": "exe_sdata",
   "jp": "ホクブ",
-  "en": "",
+  "en": "Hokubu",
   "max": 7,
   "ptrs": [
    "0x12483c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5899,14 +5899,14 @@
   "ram": "0x8014e304",
   "group": "exe_sdata",
   "jp": "ナンブ",
-  "en": "",
+  "en": "Nanbu",
   "max": 7,
   "ptrs": [
    "0x124838"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5915,14 +5915,14 @@
   "ram": "0x8014e30c",
   "group": "exe_sdata",
   "jp": "セイブ",
-  "en": "",
+  "en": "Seibu",
   "max": 7,
   "ptrs": [
    "0x124834"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5931,14 +5931,14 @@
   "ram": "0x8014e314",
   "group": "exe_sdata",
   "jp": "トウブ",
-  "en": "",
+  "en": "Tobu",
   "max": 7,
   "ptrs": [
    "0x124830"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5947,14 +5947,14 @@
   "ram": "0x8014e31c",
   "group": "exe_sdata",
   "jp": "ジャン",
-  "en": "",
+  "en": "Jan",
   "max": 7,
   "ptrs": [
    "0x12482c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5963,14 +5963,14 @@
   "ram": "0x8014e324",
   "group": "exe_sdata",
   "jp": "サイ",
-  "en": "",
+  "en": "Sai",
   "max": 7,
   "ptrs": [
    "0x124828"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5979,14 +5979,14 @@
   "ram": "0x8014e32c",
   "group": "exe_sdata",
   "jp": "バロイ",
-  "en": "",
+  "en": "Baroy",
   "max": 7,
   "ptrs": [
    "0x124824"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5995,14 +5995,14 @@
   "ram": "0x8014e334",
   "group": "exe_sdata",
   "jp": "バル",
-  "en": "",
+  "en": "Bal",
   "max": 7,
   "ptrs": [
    "0x124820"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6011,14 +6011,14 @@
   "ram": "0x8014e33c",
   "group": "exe_sdata",
   "jp": "バキュ",
-  "en": "",
+  "en": "Bacu",
   "max": 7,
   "ptrs": [
    "0x12481c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6027,14 +6027,14 @@
   "ram": "0x8014e344",
   "group": "exe_sdata",
   "jp": "スザク",
-  "en": "",
+  "en": "Suzaku",
   "max": 7,
   "ptrs": [
    "0x124818"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6043,14 +6043,14 @@
   "ram": "0x8014e34c",
   "group": "exe_sdata",
   "jp": "コラ",
-  "en": "",
+  "en": "Kola",
   "max": 7,
   "ptrs": [
    "0x124814"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6059,14 +6059,14 @@
   "ram": "0x8014e354",
   "group": "exe_sdata",
   "jp": "ショ",
-  "en": "",
+  "en": "Sho",
   "max": 7,
   "ptrs": [
    "0x124810"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6075,14 +6075,14 @@
   "ram": "0x8014e35c",
   "group": "exe_sdata",
   "jp": "ルーガ",
-  "en": "",
+  "en": "Luga",
   "max": 7,
   "ptrs": [
    "0x12480c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6091,14 +6091,14 @@
   "ram": "0x8014e364",
   "group": "exe_sdata",
   "jp": "ダンス",
-  "en": "",
+  "en": "Dance",
   "max": 7,
   "ptrs": [
    "0x124808"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6107,14 +6107,14 @@
   "ram": "0x8014e36c",
   "group": "exe_sdata",
   "jp": "トシ",
-  "en": "",
+  "en": "Toshi",
   "max": 7,
   "ptrs": [
    "0x124804"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6123,14 +6123,14 @@
   "ram": "0x8014e374",
   "group": "exe_sdata",
   "jp": "ジェイ",
-  "en": "",
+  "en": "Jay",
   "max": 7,
   "ptrs": [
    "0x124800"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6139,14 +6139,14 @@
   "ram": "0x8014e37c",
   "group": "exe_sdata",
   "jp": "ガン",
-  "en": "",
+  "en": "Gan",
   "max": 7,
   "ptrs": [
    "0x1247fc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6155,14 +6155,14 @@
   "ram": "0x8014e384",
   "group": "exe_sdata",
   "jp": "トップ",
-  "en": "",
+  "en": "Top",
   "max": 7,
   "ptrs": [
    "0x1247f8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6171,14 +6171,14 @@
   "ram": "0x8014e38c",
   "group": "exe_sdata",
   "jp": "レネン",
-  "en": "",
+  "en": "Lenen",
   "max": 7,
   "ptrs": [
    "0x1247f4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6187,14 +6187,14 @@
   "ram": "0x8014e394",
   "group": "exe_sdata",
   "jp": "サス",
-  "en": "",
+  "en": "Sas",
   "max": 7,
   "ptrs": [
    "0x1247f0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6203,14 +6203,14 @@
   "ram": "0x8014e39c",
   "group": "exe_sdata",
   "jp": "ペガ",
-  "en": "",
+  "en": "Pega",
   "max": 7,
   "ptrs": [
    "0x1247ec"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6219,14 +6219,14 @@
   "ram": "0x8014e3a4",
   "group": "exe_sdata",
   "jp": "アン",
-  "en": "",
+  "en": "Ann",
   "max": 7,
   "ptrs": [
    "0x1247e8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6235,14 +6235,14 @@
   "ram": "0x8014e3ac",
   "group": "exe_sdata",
   "jp": "ブライ",
-  "en": "",
+  "en": "Bry",
   "max": 7,
   "ptrs": [
    "0x1247e4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6251,14 +6251,14 @@
   "ram": "0x8014e3b4",
   "group": "exe_sdata",
   "jp": "ニング",
-  "en": "",
+  "en": "Ning",
   "max": 7,
   "ptrs": [
    "0x1247e0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6267,14 +6267,14 @@
   "ram": "0x8014e3bc",
   "group": "exe_sdata",
   "jp": "ウイ",
-  "en": "",
+  "en": "Wii",
   "max": 7,
   "ptrs": [
    "0x1247dc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6283,14 +6283,14 @@
   "ram": "0x8014e3c4",
   "group": "exe_sdata",
   "jp": "タッチ",
-  "en": "",
+  "en": "Touch",
   "max": 7,
   "ptrs": [
    "0x1247d8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6299,14 +6299,14 @@
   "ram": "0x8014e3cc",
   "group": "exe_sdata",
   "jp": "ヤル",
-  "en": "",
+  "en": "Yal",
   "max": 7,
   "ptrs": [
    "0x1247d4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6315,14 +6315,14 @@
   "ram": "0x8014e3d4",
   "group": "exe_sdata",
   "jp": "ロイ",
-  "en": "",
+  "en": "Roy",
   "max": 7,
   "ptrs": [
    "0x1247d0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6331,14 +6331,14 @@
   "ram": "0x8014e3dc",
   "group": "exe_sdata",
   "jp": "ワタ",
-  "en": "",
+  "en": "Wata",
   "max": 7,
   "ptrs": [
    "0x1247cc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6347,14 +6347,14 @@
   "ram": "0x8014e3e4",
   "group": "exe_sdata",
   "jp": "マー",
-  "en": "",
+  "en": "Mar",
   "max": 7,
   "ptrs": [
    "0x1247c8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6363,14 +6363,14 @@
   "ram": "0x8014e3ec",
   "group": "exe_sdata",
   "jp": "パー",
-  "en": "",
+  "en": "Par",
   "max": 7,
   "ptrs": [
    "0x1247c4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6379,14 +6379,14 @@
   "ram": "0x8014e3f4",
   "group": "exe_sdata",
   "jp": "ボー",
-  "en": "",
+  "en": "Bo",
   "max": 7,
   "ptrs": [
    "0x1247bc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6395,14 +6395,14 @@
   "ram": "0x8014e3fc",
   "group": "exe_sdata",
   "jp": "ソブ",
-  "en": "",
+  "en": "Sob",
   "max": 7,
   "ptrs": [
    "0x1247b8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6411,14 +6411,14 @@
   "ram": "0x8014e404",
   "group": "exe_sdata",
   "jp": "ティヴ",
-  "en": "",
+  "en": "Tiv",
   "max": 7,
   "ptrs": [
    "0x1247b4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6427,14 +6427,14 @@
   "ram": "0x8014e40c",
   "group": "exe_sdata",
   "jp": "ネイ",
-  "en": "",
+  "en": "Nay",
   "max": 7,
   "ptrs": [
    "0x1247b0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6443,14 +6443,14 @@
   "ram": "0x8014e414",
   "group": "exe_sdata",
   "jp": "シェン",
-  "en": "",
+  "en": "Shen",
   "max": 7,
   "ptrs": [
    "0x1247ac"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6459,14 +6459,14 @@
   "ram": "0x8014e41c",
   "group": "exe_sdata",
   "jp": "デルタ",
-  "en": "",
+  "en": "Delta",
   "max": 7,
   "ptrs": [
    "0x1247a8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6475,14 +6475,14 @@
   "ram": "0x8014e424",
   "group": "exe_sdata",
   "jp": "ズー",
-  "en": "",
+  "en": "Zoo",
   "max": 7,
   "ptrs": [
    "0x1247a4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6491,14 +6491,14 @@
   "ram": "0x8014e42c",
   "group": "exe_sdata",
   "jp": "シュウ",
-  "en": "",
+  "en": "Shu",
   "max": 7,
   "ptrs": [
    "0x1247a0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6507,14 +6507,14 @@
   "ram": "0x8014e434",
   "group": "exe_sdata",
   "jp": "リデラ",
-  "en": "",
+  "en": "Ridela",
   "max": 7,
   "ptrs": [
    "0x12479c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6523,14 +6523,14 @@
   "ram": "0x8014e43c",
   "group": "exe_sdata",
   "jp": "ヤワ",
-  "en": "",
+  "en": "Yawa",
   "max": 7,
   "ptrs": [
    "0x124798"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6539,14 +6539,14 @@
   "ram": "0x8014e444",
   "group": "exe_sdata",
   "jp": "アケ",
-  "en": "",
+  "en": "Ake",
   "max": 7,
   "ptrs": [
    "0x124794"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6555,14 +6555,14 @@
   "ram": "0x8014e44c",
   "group": "exe_sdata",
   "jp": "パイン",
-  "en": "",
+  "en": "Pine",
   "max": 7,
   "ptrs": [
    "0x124790"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6571,14 +6571,14 @@
   "ram": "0x8014e454",
   "group": "exe_sdata",
   "jp": "ヨイ",
-  "en": "",
+  "en": "Yoi",
   "max": 7,
   "ptrs": [
    "0x12478c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6587,14 +6587,14 @@
   "ram": "0x8014e45c",
   "group": "exe_sdata",
   "jp": "ラネ",
-  "en": "",
+  "en": "Rane",
   "max": 7,
   "ptrs": [
    "0x124788"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6603,14 +6603,14 @@
   "ram": "0x8014e464",
   "group": "exe_sdata",
   "jp": "ハナ",
-  "en": "",
+  "en": "Hana",
   "max": 7,
   "ptrs": [
    "0x124784"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6619,14 +6619,14 @@
   "ram": "0x8014e46c",
   "group": "exe_sdata",
   "jp": "エスリ",
-  "en": "",
+  "en": "Esli",
   "max": 7,
   "ptrs": [
    "0x124780"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6635,14 +6635,14 @@
   "ram": "0x8014e474",
   "group": "exe_sdata",
   "jp": "キザ",
-  "en": "",
+  "en": "Kiza",
   "max": 7,
   "ptrs": [
    "0x12477c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6651,14 +6651,14 @@
   "ram": "0x8014e47c",
   "group": "exe_sdata",
   "jp": "ミール",
-  "en": "",
+  "en": "Meel",
   "max": 7,
   "ptrs": [
    "0x124778"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6667,14 +6667,14 @@
   "ram": "0x8014e484",
   "group": "exe_sdata",
   "jp": "フゼ",
-  "en": "",
+  "en": "Fuze",
   "max": 7,
   "ptrs": [
    "0x124774"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6683,14 +6683,14 @@
   "ram": "0x8014e48c",
   "group": "exe_sdata",
   "jp": "ニザン",
-  "en": "",
+  "en": "Nizan",
   "max": 7,
   "ptrs": [
    "0x124770"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6699,14 +6699,14 @@
   "ram": "0x8014e494",
   "group": "exe_sdata",
   "jp": "ウー",
-  "en": "",
+  "en": "Woo",
   "max": 7,
   "ptrs": [
    "0x12476c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6715,14 +6715,14 @@
   "ram": "0x8014e49c",
   "group": "exe_sdata",
   "jp": "ガイツ",
-  "en": "",
+  "en": "Gaitz",
   "max": 7,
   "ptrs": [
    "0x124768"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6731,14 +6731,14 @@
   "ram": "0x8014e4a4",
   "group": "exe_sdata",
   "jp": "ハープ",
-  "en": "",
+  "en": "Harp",
   "max": 7,
   "ptrs": [
    "0x124764"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6747,14 +6747,14 @@
   "ram": "0x8014e4ac",
   "group": "exe_sdata",
   "jp": "ヘキ",
-  "en": "",
+  "en": "Heki",
   "max": 7,
   "ptrs": [
    "0x124760"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6763,14 +6763,14 @@
   "ram": "0x8014e4b4",
   "group": "exe_sdata",
   "jp": "トジム",
-  "en": "",
+  "en": "Tojim",
   "max": 7,
   "ptrs": [
    "0x12475c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6779,14 +6779,14 @@
   "ram": "0x8014e4bc",
   "group": "exe_sdata",
   "jp": "ヘドル",
-  "en": "",
+  "en": "Hedle",
   "max": 7,
   "ptrs": [
    "0x124758"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6795,14 +6795,14 @@
   "ram": "0x8014e4c4",
   "group": "exe_sdata",
   "jp": "モケギ",
-  "en": "",
+  "en": "Mokegi",
   "max": 7,
   "ptrs": [
    "0x124754"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6811,14 +6811,14 @@
   "ram": "0x8014e4cc",
   "group": "exe_sdata",
   "jp": "ニゾ",
-  "en": "",
+  "en": "Nizo",
   "max": 7,
   "ptrs": [
    "0x124750"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6827,14 +6827,14 @@
   "ram": "0x8014e4d4",
   "group": "exe_sdata",
   "jp": "モロ",
-  "en": "",
+  "en": "Moro",
   "max": 7,
   "ptrs": [
    "0x12474c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6843,14 +6843,14 @@
   "ram": "0x8014e4dc",
   "group": "exe_sdata",
   "jp": "ヒルエ",
-  "en": "",
+  "en": "Hirue",
   "max": 7,
   "ptrs": [
    "0x124748"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6859,14 +6859,14 @@
   "ram": "0x8014e4e4",
   "group": "exe_sdata",
   "jp": "ラサイ",
-  "en": "",
+  "en": "Lasai",
   "max": 7,
   "ptrs": [
    "0x124744"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6875,14 +6875,14 @@
   "ram": "0x8014e4ec",
   "group": "exe_sdata",
   "jp": "メニ",
-  "en": "",
+  "en": "Meni",
   "max": 7,
   "ptrs": [
    "0x124740"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6891,14 +6891,14 @@
   "ram": "0x8014e4f4",
   "group": "exe_sdata",
   "jp": "ゲレ",
-  "en": "",
+  "en": "Gere",
   "max": 7,
   "ptrs": [
    "0x12473c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6907,14 +6907,14 @@
   "ram": "0x8014e4fc",
   "group": "exe_sdata",
   "jp": "タセ",
-  "en": "",
+  "en": "Tase",
   "max": 7,
   "ptrs": [
    "0x124738"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6923,14 +6923,14 @@
   "ram": "0x8014e504",
   "group": "exe_sdata",
   "jp": "ボホー",
-  "en": "",
+  "en": "Boho",
   "max": 7,
   "ptrs": [
    "0x124734"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6939,14 +6939,14 @@
   "ram": "0x8014e50c",
   "group": "exe_sdata",
   "jp": "ヒセン",
-  "en": "",
+  "en": "Hisen",
   "max": 7,
   "ptrs": [
    "0x124730"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6955,14 +6955,14 @@
   "ram": "0x8014e514",
   "group": "exe_sdata",
   "jp": "レガ",
-  "en": "",
+  "en": "Lega",
   "max": 7,
   "ptrs": [
    "0x12472c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6971,14 +6971,14 @@
   "ram": "0x8014e51c",
   "group": "exe_sdata",
   "jp": "ダロ",
-  "en": "",
+  "en": "Daro",
   "max": 7,
   "ptrs": [
    "0x124724"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6987,14 +6987,14 @@
   "ram": "0x8014e524",
   "group": "exe_sdata",
   "jp": "メケェ",
-  "en": "",
+  "en": "Mekay",
   "max": 7,
   "ptrs": [
    "0x124720"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7003,14 +7003,14 @@
   "ram": "0x8014e52c",
   "group": "exe_sdata",
   "jp": "シタニ",
-  "en": "",
+  "en": "Shitan",
   "max": 7,
   "ptrs": [
    "0x12471c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7019,14 +7019,14 @@
   "ram": "0x8014e534",
   "group": "exe_sdata",
   "jp": "リラル",
-  "en": "",
+  "en": "Liral",
   "max": 7,
   "ptrs": [
    "0x124718"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7035,14 +7035,14 @@
   "ram": "0x8014e53c",
   "group": "exe_sdata",
   "jp": "ブウ",
-  "en": "",
+  "en": "Boo",
   "max": 7,
   "ptrs": [
    "0x124714"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7051,14 +7051,14 @@
   "ram": "0x8014e544",
   "group": "exe_sdata",
   "jp": "ムエ",
-  "en": "",
+  "en": "Mue",
   "max": 7,
   "ptrs": [
    "0x124710"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7067,14 +7067,14 @@
   "ram": "0x8014e54c",
   "group": "exe_sdata",
   "jp": "ミオ",
-  "en": "",
+  "en": "Mio",
   "max": 7,
   "ptrs": [
    "0x12470c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7083,14 +7083,14 @@
   "ram": "0x8014e554",
   "group": "exe_sdata",
   "jp": "ベナ",
-  "en": "",
+  "en": "Bena",
   "max": 7,
   "ptrs": [
    "0x124708"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7099,14 +7099,14 @@
   "ram": "0x8014e55c",
   "group": "exe_sdata",
   "jp": "ラーヤ",
-  "en": "",
+  "en": "Laya",
   "max": 7,
   "ptrs": [
    "0x124704"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7115,14 +7115,14 @@
   "ram": "0x8014e564",
   "group": "exe_sdata",
   "jp": "サイズ",
-  "en": "",
+  "en": "Size",
   "max": 7,
   "ptrs": [
    "0x124700"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7131,14 +7131,14 @@
   "ram": "0x8014e56c",
   "group": "exe_sdata",
   "jp": "ビユ",
-  "en": "",
+  "en": "Biyu",
   "max": 7,
   "ptrs": [
    "0x1246fc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7147,14 +7147,14 @@
   "ram": "0x8014e574",
   "group": "exe_sdata",
   "jp": "トヌ",
-  "en": "",
+  "en": "Tonu",
   "max": 7,
   "ptrs": [
    "0x1246f8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7163,14 +7163,14 @@
   "ram": "0x8014e57c",
   "group": "exe_sdata",
   "jp": "ダイス",
-  "en": "",
+  "en": "Dice",
   "max": 7,
   "ptrs": [
    "0x1246f4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7179,14 +7179,14 @@
   "ram": "0x8014e584",
   "group": "exe_sdata",
   "jp": "バーゼ",
-  "en": "",
+  "en": "Baze",
   "max": 7,
   "ptrs": [
    "0x1246f0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7195,14 +7195,14 @@
   "ram": "0x8014e58c",
   "group": "exe_sdata",
   "jp": "キャツ",
-  "en": "",
+  "en": "Cats",
   "max": 7,
   "ptrs": [
    "0x1246ec"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7211,14 +7211,14 @@
   "ram": "0x8014e594",
   "group": "exe_sdata",
   "jp": "ユガ",
-  "en": "",
+  "en": "Yuga",
   "max": 7,
   "ptrs": [
    "0x1246e8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7227,14 +7227,14 @@
   "ram": "0x8014e59c",
   "group": "exe_sdata",
   "jp": "トノ",
-  "en": "",
+  "en": "Tono",
   "max": 7,
   "ptrs": [
    "0x1246e4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7243,14 +7243,14 @@
   "ram": "0x8014e5a4",
   "group": "exe_sdata",
   "jp": "ハウル",
-  "en": "",
+  "en": "Howl",
   "max": 7,
   "ptrs": [
    "0x1246e0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7259,14 +7259,14 @@
   "ram": "0x8014e5ac",
   "group": "exe_sdata",
   "jp": "ラス",
-  "en": "",
+  "en": "Rath",
   "max": 7,
   "ptrs": [
    "0x1246dc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7275,14 +7275,14 @@
   "ram": "0x8014e5b4",
   "group": "exe_sdata",
   "jp": "ユチ",
-  "en": "",
+  "en": "Yuchi",
   "max": 7,
   "ptrs": [
    "0x1246d8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7291,14 +7291,14 @@
   "ram": "0x8014e5bc",
   "group": "exe_sdata",
   "jp": "ホエ",
-  "en": "",
+  "en": "Hoe",
   "max": 7,
   "ptrs": [
    "0x1246d4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7307,14 +7307,14 @@
   "ram": "0x8014e5c4",
   "group": "exe_sdata",
   "jp": "カノ",
-  "en": "",
+  "en": "Kano",
   "max": 7,
   "ptrs": [
    "0x1246d0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7323,14 +7323,14 @@
   "ram": "0x8014e5cc",
   "group": "exe_sdata",
   "jp": "クワ",
-  "en": "",
+  "en": "Kuwa",
   "max": 7,
   "ptrs": [
    "0x1246cc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7339,14 +7339,14 @@
   "ram": "0x8014e5d4",
   "group": "exe_sdata",
   "jp": "ケイト",
-  "en": "",
+  "en": "Kate",
   "max": 7,
   "ptrs": [
    "0x1246c8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7355,14 +7355,14 @@
   "ram": "0x8014e5dc",
   "group": "exe_sdata",
   "jp": "シャズ",
-  "en": "",
+  "en": "Shaz",
   "max": 7,
   "ptrs": [
    "0x1246c4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7371,14 +7371,14 @@
   "ram": "0x8014e5e4",
   "group": "exe_sdata",
   "jp": "ベイス",
-  "en": "",
+  "en": "Bass",
   "max": 7,
   "ptrs": [
    "0x1246c0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7387,14 +7387,14 @@
   "ram": "0x8014e5ec",
   "group": "exe_sdata",
   "jp": "リュー",
-  "en": "",
+  "en": "Ryu",
   "max": 7,
   "ptrs": [
    "0x1246bc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7403,14 +7403,14 @@
   "ram": "0x8014e5f4",
   "group": "exe_sdata",
   "jp": "トユタ",
-  "en": "",
+  "en": "Toyuta",
   "max": 7,
   "ptrs": [
    "0x1246b8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7419,14 +7419,14 @@
   "ram": "0x8014e5fc",
   "group": "exe_sdata",
   "jp": "ゼニ",
-  "en": "",
+  "en": "Zeni",
   "max": 7,
   "ptrs": [
    "0x1246b4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7435,14 +7435,14 @@
   "ram": "0x8014e604",
   "group": "exe_sdata",
   "jp": "エリフ",
-  "en": "",
+  "en": "Elif",
   "max": 7,
   "ptrs": [
    "0x1246b0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7451,14 +7451,14 @@
   "ram": "0x8014e60c",
   "group": "exe_sdata",
   "jp": "ガケ",
-  "en": "",
+  "en": "Gake",
   "max": 7,
   "ptrs": [
    "0x1246a8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7467,14 +7467,14 @@
   "ram": "0x8014e614",
   "group": "exe_sdata",
   "jp": "ペム",
-  "en": "",
+  "en": "Pem",
   "max": 7,
   "ptrs": [
    "0x1246a4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7483,14 +7483,14 @@
   "ram": "0x8014e61c",
   "group": "exe_sdata",
   "jp": "マッツ",
-  "en": "",
+  "en": "Matz",
   "max": 7,
   "ptrs": [
    "0x1246a0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7499,14 +7499,14 @@
   "ram": "0x8014e624",
   "group": "exe_sdata",
   "jp": "リリユ",
-  "en": "",
+  "en": "Liliu",
   "max": 7,
   "ptrs": [
    "0x12469c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7515,14 +7515,14 @@
   "ram": "0x8014e62c",
   "group": "exe_sdata",
   "jp": "ノユ",
-  "en": "",
+  "en": "Noyu",
   "max": 7,
   "ptrs": [
    "0x124698"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7531,14 +7531,14 @@
   "ram": "0x8014e634",
   "group": "exe_sdata",
   "jp": "ミカ",
-  "en": "",
+  "en": "Mika",
   "max": 7,
   "ptrs": [
    "0x124694"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7547,14 +7547,14 @@
   "ram": "0x8014e63c",
   "group": "exe_sdata",
   "jp": "ショウ",
-  "en": "",
+  "en": "Show",
   "max": 7,
   "ptrs": [
    "0x124690"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7563,14 +7563,14 @@
   "ram": "0x8014e644",
   "group": "exe_sdata",
   "jp": "ネラ",
-  "en": "",
+  "en": "Nela",
   "max": 7,
   "ptrs": [
    "0x12468c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7579,14 +7579,14 @@
   "ram": "0x8014e64c",
   "group": "exe_sdata",
   "jp": "ゲン",
-  "en": "",
+  "en": "Gen",
   "max": 7,
   "ptrs": [
    "0x124688"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7595,14 +7595,14 @@
   "ram": "0x8014e654",
   "group": "exe_sdata",
   "jp": "ヤバ",
-  "en": "",
+  "en": "Yaba",
   "max": 7,
   "ptrs": [
    "0x124684"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7611,14 +7611,14 @@
   "ram": "0x8014e65c",
   "group": "exe_sdata",
   "jp": "ヤボ",
-  "en": "",
+  "en": "Yabo",
   "max": 7,
   "ptrs": [
    "0x124680"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7627,14 +7627,14 @@
   "ram": "0x8014e664",
   "group": "exe_sdata",
   "jp": "ブモォ",
-  "en": "",
+  "en": "Bumoo",
   "max": 7,
   "ptrs": [
    "0x12467c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7643,14 +7643,14 @@
   "ram": "0x8014e66c",
   "group": "exe_sdata",
   "jp": "ポヨン",
-  "en": "",
+  "en": "Poyon",
   "max": 7,
   "ptrs": [
    "0x124678"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7659,14 +7659,14 @@
   "ram": "0x8014e674",
   "group": "exe_sdata",
   "jp": "チィコ",
-  "en": "",
+  "en": "Chiko",
   "max": 7,
   "ptrs": [
    "0x124674"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7675,14 +7675,14 @@
   "ram": "0x8014e67c",
   "group": "exe_sdata",
   "jp": "ハッサ",
-  "en": "",
+  "en": "Hassa",
   "max": 7,
   "ptrs": [
    "0x124670"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7691,14 +7691,14 @@
   "ram": "0x8014e684",
   "group": "exe_sdata",
   "jp": "ジャス",
-  "en": "",
+  "en": "Jas",
   "max": 7,
   "ptrs": [
    "0x12466c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7707,14 +7707,14 @@
   "ram": "0x8014e68c",
   "group": "exe_sdata",
   "jp": "アカ",
-  "en": "",
+  "en": "Aka",
   "max": 7,
   "ptrs": [
    "0x124668"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7723,14 +7723,14 @@
   "ram": "0x8014e694",
   "group": "exe_sdata",
   "jp": "モノレ",
-  "en": "",
+  "en": "Monole",
   "max": 7,
   "ptrs": [
    "0x124664"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7739,14 +7739,14 @@
   "ram": "0x8014e69c",
   "group": "exe_sdata",
   "jp": "タス",
-  "en": "",
+  "en": "Tas",
   "max": 7,
   "ptrs": [
    "0x124660"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7755,14 +7755,14 @@
   "ram": "0x8014e6a4",
   "group": "exe_sdata",
   "jp": "トヨカ",
-  "en": "",
+  "en": "Toyoka",
   "max": 7,
   "ptrs": [
    "0x12465c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7771,14 +7771,14 @@
   "ram": "0x8014e6ac",
   "group": "exe_sdata",
   "jp": "ケガ",
-  "en": "",
+  "en": "Kega",
   "max": 7,
   "ptrs": [
    "0x124658"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7787,14 +7787,14 @@
   "ram": "0x8014e6b4",
   "group": "exe_sdata",
   "jp": "マウ",
-  "en": "",
+  "en": "Mau",
   "max": 7,
   "ptrs": [
    "0x124654"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7803,14 +7803,14 @@
   "ram": "0x8014e6bc",
   "group": "exe_sdata",
   "jp": "エバ",
-  "en": "",
+  "en": "Eva",
   "max": 7,
   "ptrs": [
    "0x124650"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7819,14 +7819,14 @@
   "ram": "0x8014e6c4",
   "group": "exe_sdata",
   "jp": "ピヨ",
-  "en": "",
+  "en": "Piyo",
   "max": 7,
   "ptrs": [
    "0x12464c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7835,14 +7835,14 @@
   "ram": "0x8014e6cc",
   "group": "exe_sdata",
   "jp": "ホノカ",
-  "en": "",
+  "en": "Honoka",
   "max": 7,
   "ptrs": [
    "0x124648"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7851,14 +7851,14 @@
   "ram": "0x8014e6d4",
   "group": "exe_sdata",
   "jp": "ツツミ",
-  "en": "",
+  "en": "Tsumi",
   "max": 7,
   "ptrs": [
    "0x124644"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7867,14 +7867,14 @@
   "ram": "0x8014e6dc",
   "group": "exe_sdata",
   "jp": "コージ",
-  "en": "",
+  "en": "Koji",
   "max": 7,
   "ptrs": [
    "0x124640"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7883,14 +7883,14 @@
   "ram": "0x8014e6e4",
   "group": "exe_sdata",
   "jp": "サム",
-  "en": "",
+  "en": "Sam",
   "max": 7,
   "ptrs": [
    "0x12463c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7899,14 +7899,14 @@
   "ram": "0x8014e6ec",
   "group": "exe_sdata",
   "jp": "ザム",
-  "en": "",
+  "en": "Zam",
   "max": 7,
   "ptrs": [
    "0x124638"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7915,14 +7915,14 @@
   "ram": "0x8014e6f4",
   "group": "exe_sdata",
   "jp": "トッキ",
-  "en": "",
+  "en": "Tokki",
   "max": 7,
   "ptrs": [
    "0x124634"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7931,14 +7931,14 @@
   "ram": "0x8014e6fc",
   "group": "exe_sdata",
   "jp": "ラビ",
-  "en": "",
+  "en": "Rabi",
   "max": 7,
   "ptrs": [
    "0x124630"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7947,14 +7947,14 @@
   "ram": "0x8014e704",
   "group": "exe_sdata",
   "jp": "フユク",
-  "en": "",
+  "en": "Fuyuk",
   "max": 7,
   "ptrs": [
    "0x12462c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7963,14 +7963,14 @@
   "ram": "0x8014e70c",
   "group": "exe_sdata",
   "jp": "ソファ",
-  "en": "",
+  "en": "Sofa",
   "max": 7,
   "ptrs": [
    "0x124628"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7979,14 +7979,14 @@
   "ram": "0x8014e714",
   "group": "exe_sdata",
   "jp": "ルファ",
-  "en": "",
+  "en": "Rufa",
   "max": 7,
   "ptrs": [
    "0x124624"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7995,14 +7995,14 @@
   "ram": "0x8014e71c",
   "group": "exe_sdata",
   "jp": "カンリ",
-  "en": "",
+  "en": "Kanri",
   "max": 7,
   "ptrs": [
    "0x124620"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8011,14 +8011,14 @@
   "ram": "0x8014e724",
   "group": "exe_sdata",
   "jp": "ナイ",
-  "en": "",
+  "en": "Nai",
   "max": 7,
   "ptrs": [
    "0x12461c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8027,14 +8027,14 @@
   "ram": "0x8014e72c",
   "group": "exe_sdata",
   "jp": "ガイ",
-  "en": "",
+  "en": "Guy",
   "max": 7,
   "ptrs": [
    "0x124618"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8043,14 +8043,14 @@
   "ram": "0x8014e734",
   "group": "exe_sdata",
   "jp": "データ",
-  "en": "",
+  "en": "Data",
   "max": 7,
   "ptrs": [
    "0x124614"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8059,14 +8059,14 @@
   "ram": "0x8014e73c",
   "group": "exe_sdata",
   "jp": "ソーサ",
-  "en": "",
+  "en": "Sosa",
   "max": 7,
   "ptrs": [
    "0x124610"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8075,14 +8075,14 @@
   "ram": "0x8014e744",
   "group": "exe_sdata",
   "jp": "セージ",
-  "en": "",
+  "en": "Sage",
   "max": 7,
   "ptrs": [
    "0x12460c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8091,14 +8091,14 @@
   "ram": "0x8014e74c",
   "group": "exe_sdata",
   "jp": "トキミ",
-  "en": "",
+  "en": "Tokimi",
   "max": 7,
   "ptrs": [
    "0x124608"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8107,14 +8107,14 @@
   "ram": "0x8014e754",
   "group": "exe_sdata",
   "jp": "ミンク",
-  "en": "",
+  "en": "Mink",
   "max": 7,
   "ptrs": [
    "0x124604"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8123,14 +8123,14 @@
   "ram": "0x8014e75c",
   "group": "exe_sdata",
   "jp": "ニジ",
-  "en": "",
+  "en": "Niji",
   "max": 7,
   "ptrs": [
    "0x124600"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8139,14 +8139,14 @@
   "ram": "0x8014e764",
   "group": "exe_sdata",
   "jp": "クイ",
-  "en": "",
+  "en": "Kui",
   "max": 7,
   "ptrs": [
    "0x1245fc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8155,14 +8155,14 @@
   "ram": "0x8014e76c",
   "group": "exe_sdata",
   "jp": "アプル",
-  "en": "",
+  "en": "Apple",
   "max": 7,
   "ptrs": [
    "0x1245f4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8171,14 +8171,14 @@
   "ram": "0x8014e774",
   "group": "exe_sdata",
   "jp": "ティー",
-  "en": "",
+  "en": "Tee",
   "max": 7,
   "ptrs": [
    "0x1245f0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8187,14 +8187,14 @@
   "ram": "0x8014e77c",
   "group": "exe_sdata",
   "jp": "カナメ",
-  "en": "",
+  "en": "Kaname",
   "max": 7,
   "ptrs": [
    "0x1245ec"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8203,14 +8203,14 @@
   "ram": "0x8014e784",
   "group": "exe_sdata",
   "jp": "オーガ",
-  "en": "",
+  "en": "Ogre",
   "max": 7,
   "ptrs": [
    "0x1245e8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8219,14 +8219,14 @@
   "ram": "0x8014e78c",
   "group": "exe_sdata",
   "jp": "アード",
-  "en": "",
+  "en": "Ard",
   "max": 7,
   "ptrs": [
    "0x1245e4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8235,14 +8235,14 @@
   "ram": "0x8014e794",
   "group": "exe_sdata",
   "jp": "ドライ",
-  "en": "",
+  "en": "Dry",
   "max": 7,
   "ptrs": [
    "0x1245e0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8251,14 +8251,14 @@
   "ram": "0x8014e79c",
   "group": "exe_sdata",
   "jp": "エム",
-  "en": "",
+  "en": "Em",
   "max": 7,
   "ptrs": [
    "0x1245dc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8267,7 +8267,7 @@
   "ram": "0x8014e7a4",
   "group": "exe_sdata",
   "jp": "コン",
-  "en": "",
+  "en": "Kon",
   "max": 7,
   "ptrs": [
    "0x1245d8",
@@ -8275,7 +8275,7 @@
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8284,14 +8284,14 @@
   "ram": "0x8014e7ac",
   "group": "exe_sdata",
   "jp": "モン",
-  "en": "",
+  "en": "Mon",
   "max": 7,
   "ptrs": [
    "0x1245d4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8300,14 +8300,14 @@
   "ram": "0x8014e7b4",
   "group": "exe_sdata",
   "jp": "ノーム",
-  "en": "",
+  "en": "Gnome",
   "max": 7,
   "ptrs": [
    "0x1245d0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8316,14 +8316,14 @@
   "ram": "0x8014e7bc",
   "group": "exe_sdata",
   "jp": "ロンド",
-  "en": "",
+  "en": "Rondo",
   "max": 7,
   "ptrs": [
    "0x1245cc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8332,14 +8332,14 @@
   "ram": "0x8014e7c4",
   "group": "exe_sdata",
   "jp": "ネオ",
-  "en": "",
+  "en": "Neo",
   "max": 7,
   "ptrs": [
    "0x1245c8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8348,14 +8348,14 @@
   "ram": "0x8014e7cc",
   "group": "exe_sdata",
   "jp": "ネチ",
-  "en": "",
+  "en": "Nechi",
   "max": 7,
   "ptrs": [
    "0x1245c4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8364,14 +8364,14 @@
   "ram": "0x8014e7d4",
   "group": "exe_sdata",
   "jp": "コマ",
-  "en": "",
+  "en": "Koma",
   "max": 7,
   "ptrs": [
    "0x1245c0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8380,14 +8380,14 @@
   "ram": "0x8014e7dc",
   "group": "exe_sdata",
   "jp": "トド",
-  "en": "",
+  "en": "Todo",
   "max": 7,
   "ptrs": [
    "0x1245bc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8396,14 +8396,14 @@
   "ram": "0x8014e7e4",
   "group": "exe_sdata",
   "jp": "コケ",
-  "en": "",
+  "en": "Koke",
   "max": 7,
   "ptrs": [
    "0x1245b8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8412,14 +8412,14 @@
   "ram": "0x8014e7ec",
   "group": "exe_sdata",
   "jp": "ラルド",
-  "en": "",
+  "en": "Rald",
   "max": 7,
   "ptrs": [
    "0x1245b4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8428,14 +8428,14 @@
   "ram": "0x8014e7f4",
   "group": "exe_sdata",
   "jp": "エメ",
-  "en": "",
+  "en": "Eme",
   "max": 7,
   "ptrs": [
    "0x1245b0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8444,14 +8444,14 @@
   "ram": "0x8014e7fc",
   "group": "exe_sdata",
   "jp": "ダイヤ",
-  "en": "",
+  "en": "Dia",
   "max": 7,
   "ptrs": [
    "0x1245ac"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8460,14 +8460,14 @@
   "ram": "0x8014e804",
   "group": "exe_sdata",
   "jp": "エース",
-  "en": "",
+  "en": "Ace",
   "max": 7,
   "ptrs": [
    "0x1245a8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8476,14 +8476,14 @@
   "ram": "0x8014e80c",
   "group": "exe_sdata",
   "jp": "セーフ",
-  "en": "",
+  "en": "Safe",
   "max": 7,
   "ptrs": [
    "0x1245a4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8492,14 +8492,14 @@
   "ram": "0x8014e814",
   "group": "exe_sdata",
   "jp": "ミリオ",
-  "en": "",
+  "en": "Milio",
   "max": 7,
   "ptrs": [
    "0x1245a0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8508,14 +8508,14 @@
   "ram": "0x8014e81c",
   "group": "exe_sdata",
   "jp": "アウト",
-  "en": "",
+  "en": "Out",
   "max": 7,
   "ptrs": [
    "0x12459c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8524,14 +8524,14 @@
   "ram": "0x8014e824",
   "group": "exe_sdata",
   "jp": "アウル",
-  "en": "",
+  "en": "Owl",
   "max": 7,
   "ptrs": [
    "0x124598"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8540,14 +8540,14 @@
   "ram": "0x8014e82c",
   "group": "exe_sdata",
   "jp": "ムール",
-  "en": "",
+  "en": "Moor",
   "max": 7,
   "ptrs": [
    "0x124594"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8556,14 +8556,14 @@
   "ram": "0x8014e834",
   "group": "exe_sdata",
   "jp": "アザ",
-  "en": "",
+  "en": "Aza",
   "max": 7,
   "ptrs": [
    "0x124590"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8572,14 +8572,14 @@
   "ram": "0x8014e83c",
   "group": "exe_sdata",
   "jp": "コバ",
-  "en": "",
+  "en": "Koba",
   "max": 7,
   "ptrs": [
    "0x124588"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8588,14 +8588,14 @@
   "ram": "0x8014e844",
   "group": "exe_sdata",
   "jp": "ルーン",
-  "en": "",
+  "en": "Rune",
   "max": 7,
   "ptrs": [
    "0x124584"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8604,14 +8604,14 @@
   "ram": "0x8014e84c",
   "group": "exe_sdata",
   "jp": "ルナ",
-  "en": "",
+  "en": "Luna",
   "max": 7,
   "ptrs": [
    "0x124580"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8620,14 +8620,14 @@
   "ram": "0x8014e854",
   "group": "exe_sdata",
   "jp": "ジッポ",
-  "en": "",
+  "en": "Zippo",
   "max": 7,
   "ptrs": [
    "0x12457c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8636,14 +8636,14 @@
   "ram": "0x8014e85c",
   "group": "exe_sdata",
   "jp": "オメガ",
-  "en": "",
+  "en": "Omega",
   "max": 7,
   "ptrs": [
    "0x124578"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8652,14 +8652,14 @@
   "ram": "0x8014e864",
   "group": "exe_sdata",
   "jp": "ガンマ",
-  "en": "",
+  "en": "Gamma",
   "max": 7,
   "ptrs": [
    "0x124574"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8668,14 +8668,14 @@
   "ram": "0x8014e86c",
   "group": "exe_sdata",
   "jp": "ゴー",
-  "en": "",
+  "en": "Go",
   "max": 7,
   "ptrs": [
    "0x124570"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8684,14 +8684,14 @@
   "ram": "0x8014e874",
   "group": "exe_sdata",
   "jp": "ラリ",
-  "en": "",
+  "en": "Rally",
   "max": 7,
   "ptrs": [
    "0x12456c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8700,14 +8700,14 @@
   "ram": "0x8014e87c",
   "group": "exe_sdata",
   "jp": "ルンバ",
-  "en": "",
+  "en": "Rumba",
   "max": 7,
   "ptrs": [
    "0x124568"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8716,14 +8716,14 @@
   "ram": "0x8014e884",
   "group": "exe_sdata",
   "jp": "サンバ",
-  "en": "",
+  "en": "Samba",
   "max": 7,
   "ptrs": [
    "0x124564"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8732,14 +8732,14 @@
   "ram": "0x8014e88c",
   "group": "exe_sdata",
   "jp": "バクチ",
-  "en": "",
+  "en": "Bakchi",
   "max": 7,
   "ptrs": [
    "0x124560"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8748,14 +8748,14 @@
   "ram": "0x8014e894",
   "group": "exe_sdata",
   "jp": "ゴール",
-  "en": "",
+  "en": "Goal",
   "max": 7,
   "ptrs": [
    "0x12455c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8764,14 +8764,14 @@
   "ram": "0x8014e89c",
   "group": "exe_sdata",
   "jp": "レール",
-  "en": "",
+  "en": "Rail",
   "max": 7,
   "ptrs": [
    "0x124558"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8780,14 +8780,14 @@
   "ram": "0x8014e8a4",
   "group": "exe_sdata",
   "jp": "ヴァル",
-  "en": "",
+  "en": "Val",
   "max": 7,
   "ptrs": [
    "0x124554"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8796,14 +8796,14 @@
   "ram": "0x8014e8ac",
   "group": "exe_sdata",
   "jp": "シンバ",
-  "en": "",
+  "en": "Simba",
   "max": 7,
   "ptrs": [
    "0x124550"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8812,14 +8812,14 @@
   "ram": "0x8014e8b4",
   "group": "exe_sdata",
   "jp": "ダート",
-  "en": "",
+  "en": "Dirt",
   "max": 7,
   "ptrs": [
    "0x12454c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8828,7 +8828,7 @@
   "ram": "0x8014e8bc",
   "group": "exe_sdata",
   "jp": "シバ",
-  "en": "",
+  "en": "Shiba",
   "max": 7,
   "ptrs": [
    "0x124548",
@@ -8836,7 +8836,7 @@
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8845,14 +8845,14 @@
   "ram": "0x8014e8c4",
   "group": "exe_sdata",
   "jp": "カー",
-  "en": "",
+  "en": "Car",
   "max": 7,
   "ptrs": [
    "0x124544"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8861,14 +8861,14 @@
   "ram": "0x8014e8cc",
   "group": "exe_sdata",
   "jp": "ブリン",
-  "en": "",
+  "en": "Brin",
   "max": 7,
   "ptrs": [
    "0x124540"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8877,14 +8877,14 @@
   "ram": "0x8014e8d4",
   "group": "exe_sdata",
   "jp": "ロール",
-  "en": "",
+  "en": "Roll",
   "max": 7,
   "ptrs": [
    "0x12453c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8893,14 +8893,14 @@
   "ram": "0x8014e8dc",
   "group": "exe_sdata",
   "jp": "メンコ",
-  "en": "",
+  "en": "Menko",
   "max": 7,
   "ptrs": [
    "0x124538"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8909,14 +8909,14 @@
   "ram": "0x8014e8e4",
   "group": "exe_sdata",
   "jp": "ハミ",
-  "en": "",
+  "en": "Hami",
   "max": 7,
   "ptrs": [
    "0x124534"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8925,14 +8925,14 @@
   "ram": "0x8014e8ec",
   "group": "exe_sdata",
   "jp": "ルス",
-  "en": "",
+  "en": "Luth",
   "max": 7,
   "ptrs": [
    "0x124530"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8941,14 +8941,14 @@
   "ram": "0x8014e8f4",
   "group": "exe_sdata",
   "jp": "フィー",
-  "en": "",
+  "en": "Fee",
   "max": 7,
   "ptrs": [
    "0x12452c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8957,14 +8957,14 @@
   "ram": "0x8014e8fc",
   "group": "exe_sdata",
   "jp": "アップ",
-  "en": "",
+  "en": "Up",
   "max": 7,
   "ptrs": [
    "0x124528"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8973,14 +8973,14 @@
   "ram": "0x8014e904",
   "group": "exe_sdata",
   "jp": "ネット",
-  "en": "",
+  "en": "Net",
   "max": 7,
   "ptrs": [
    "0x124524"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8989,14 +8989,14 @@
   "ram": "0x8014e90c",
   "group": "exe_sdata",
   "jp": "カット",
-  "en": "",
+  "en": "Cut",
   "max": 7,
   "ptrs": [
    "0x124520"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9005,7 +9005,7 @@
   "ram": "0x8014e914",
   "group": "exe_sdata",
   "jp": "チョウ",
-  "en": "",
+  "en": "Cho",
   "max": 7,
   "ptrs": [
    "0x12451c",
@@ -9013,7 +9013,7 @@
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9022,14 +9022,14 @@
   "ram": "0x8014e91c",
   "group": "exe_sdata",
   "jp": "バン",
-  "en": "",
+  "en": "Ban",
   "max": 7,
   "ptrs": [
    "0x124518"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9038,14 +9038,14 @@
   "ram": "0x8014e924",
   "group": "exe_sdata",
   "jp": "レイ",
-  "en": "",
+  "en": "Ray",
   "max": 7,
   "ptrs": [
    "0x124514"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9054,14 +9054,14 @@
   "ram": "0x8014e92c",
   "group": "exe_sdata",
   "jp": "セイ",
-  "en": "",
+  "en": "Sei",
   "max": 7,
   "ptrs": [
    "0x124510"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9070,14 +9070,14 @@
   "ram": "0x8014e934",
   "group": "exe_sdata",
   "jp": "テツ",
-  "en": "",
+  "en": "Tetsu",
   "max": 7,
   "ptrs": [
    "0x12450c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9086,14 +9086,14 @@
   "ram": "0x8014e93c",
   "group": "exe_sdata",
   "jp": "ゼコ",
-  "en": "",
+  "en": "Zeko",
   "max": 7,
   "ptrs": [
    "0x124508"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9102,14 +9102,14 @@
   "ram": "0x8014e944",
   "group": "exe_sdata",
   "jp": "ラン",
-  "en": "",
+  "en": "Ran",
   "max": 7,
   "ptrs": [
    "0x124504"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9118,14 +9118,14 @@
   "ram": "0x8014e94c",
   "group": "exe_sdata",
   "jp": "ルン",
-  "en": "",
+  "en": "Lun",
   "max": 7,
   "ptrs": [
    "0x124500"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9134,14 +9134,14 @@
   "ram": "0x8014e954",
   "group": "exe_sdata",
   "jp": "ギャイ",
-  "en": "",
+  "en": "Gya",
   "max": 7,
   "ptrs": [
    "0x1244fc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9150,14 +9150,14 @@
   "ram": "0x8014e95c",
   "group": "exe_sdata",
   "jp": "シミ",
-  "en": "",
+  "en": "Simi",
   "max": 7,
   "ptrs": [
    "0x1244f8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9166,14 +9166,14 @@
   "ram": "0x8014e964",
   "group": "exe_sdata",
   "jp": "クル",
-  "en": "",
+  "en": "Kuru",
   "max": 7,
   "ptrs": [
    "0x1244f4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9182,14 +9182,14 @@
   "ram": "0x8014e96c",
   "group": "exe_sdata",
   "jp": "ネバー",
-  "en": "",
+  "en": "Never",
   "max": 7,
   "ptrs": [
    "0x1244f0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9198,14 +9198,14 @@
   "ram": "0x8014e974",
   "group": "exe_sdata",
   "jp": "セット",
-  "en": "",
+  "en": "Set",
   "max": 7,
   "ptrs": [
    "0x1244ec"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9214,14 +9214,14 @@
   "ram": "0x8014e97c",
   "group": "exe_sdata",
   "jp": "リア",
-  "en": "",
+  "en": "Ria",
   "max": 7,
   "ptrs": [
    "0x1244e8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9230,14 +9230,14 @@
   "ram": "0x8014e984",
   "group": "exe_sdata",
   "jp": "ウーズ",
-  "en": "",
+  "en": "Ooze",
   "max": 7,
   "ptrs": [
    "0x1244e4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9246,14 +9246,14 @@
   "ram": "0x8014e98c",
   "group": "exe_sdata",
   "jp": "ドル",
-  "en": "",
+  "en": "Dol",
   "max": 7,
   "ptrs": [
    "0x1244e0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9262,14 +9262,14 @@
   "ram": "0x8014e994",
   "group": "exe_sdata",
   "jp": "ゾン",
-  "en": "",
+  "en": "Zon",
   "max": 7,
   "ptrs": [
    "0x1244dc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9278,14 +9278,14 @@
   "ram": "0x8014e99c",
   "group": "exe_sdata",
   "jp": "アマ",
-  "en": "",
+  "en": "Ama",
   "max": 7,
   "ptrs": [
    "0x1244d8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9294,14 +9294,14 @@
   "ram": "0x8014e9a4",
   "group": "exe_sdata",
   "jp": "ヒシ",
-  "en": "",
+  "en": "Hishi",
   "max": 7,
   "ptrs": [
    "0x1244d4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9310,14 +9310,14 @@
   "ram": "0x8014e9ac",
   "group": "exe_sdata",
   "jp": "タイ",
-  "en": "",
+  "en": "Tai",
   "max": 7,
   "ptrs": [
    "0x1244cc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9326,14 +9326,14 @@
   "ram": "0x8014e9b4",
   "group": "exe_sdata",
   "jp": "ソード",
-  "en": "",
+  "en": "Sword",
   "max": 7,
   "ptrs": [
    "0x1244c8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9342,14 +9342,14 @@
   "ram": "0x8014e9bc",
   "group": "exe_sdata",
   "jp": "ヒデ",
-  "en": "",
+  "en": "Hide",
   "max": 7,
   "ptrs": [
    "0x1244c4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9358,14 +9358,14 @@
   "ram": "0x8014e9c4",
   "group": "exe_sdata",
   "jp": "ハヤ",
-  "en": "",
+  "en": "Haya",
   "max": 7,
   "ptrs": [
    "0x1244c0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9374,14 +9374,14 @@
   "ram": "0x8014e9cc",
   "group": "exe_sdata",
   "jp": "ボーニ",
-  "en": "",
+  "en": "Bonie",
   "max": 7,
   "ptrs": [
    "0x1244b8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9390,14 +9390,14 @@
   "ram": "0x8014e9d4",
   "group": "exe_sdata",
   "jp": "コーギ",
-  "en": "",
+  "en": "Corgi",
   "max": 7,
   "ptrs": [
    "0x1244b4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9406,14 +9406,14 @@
   "ram": "0x8014e9dc",
   "group": "exe_sdata",
   "jp": "キース",
-  "en": "",
+  "en": "Keith",
   "max": 7,
   "ptrs": [
    "0x1244b0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9422,14 +9422,14 @@
   "ram": "0x8014e9e4",
   "group": "exe_sdata",
   "jp": "オー",
-  "en": "",
+  "en": "Oh",
   "max": 7,
   "ptrs": [
    "0x1244ac"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9438,14 +9438,14 @@
   "ram": "0x8014e9ec",
   "group": "exe_sdata",
   "jp": "テイ",
-  "en": "",
+  "en": "Tei",
   "max": 7,
   "ptrs": [
    "0x1244a8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9454,14 +9454,14 @@
   "ram": "0x8014e9f4",
   "group": "exe_sdata",
   "jp": "カイ",
-  "en": "",
+  "en": "Kai",
   "max": 7,
   "ptrs": [
    "0x1244a4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9470,14 +9470,14 @@
   "ram": "0x8014e9fc",
   "group": "exe_sdata",
   "jp": "トウ",
-  "en": "",
+  "en": "Toh",
   "max": 7,
   "ptrs": [
    "0x1244a0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9486,14 +9486,14 @@
   "ram": "0x8014ea04",
   "group": "exe_sdata",
   "jp": "ルフ",
-  "en": "",
+  "en": "Ruf",
   "max": 7,
   "ptrs": [
    "0x12449c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9502,7 +9502,7 @@
   "ram": "0x8014ea0c",
   "group": "exe_sdata",
   "jp": "ルド",
-  "en": "",
+  "en": "Rudo",
   "max": 7,
   "ptrs": [
    "0x124498",
@@ -9510,7 +9510,7 @@
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9519,14 +9519,14 @@
   "ram": "0x8014ea14",
   "group": "exe_sdata",
   "jp": "ボリ",
-  "en": "",
+  "en": "Boli",
   "max": 7,
   "ptrs": [
    "0x124494"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9535,7 +9535,7 @@
   "ram": "0x8014ea1c",
   "group": "exe_sdata",
   "jp": "シン",
-  "en": "",
+  "en": "Shin",
   "max": 7,
   "ptrs": [
    "0x124490",
@@ -9543,7 +9543,7 @@
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9552,14 +9552,14 @@
   "ram": "0x8014ea24",
   "group": "exe_sdata",
   "jp": "リー",
-  "en": "",
+  "en": "Lee",
   "max": 7,
   "ptrs": [
    "0x12448c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9568,14 +9568,14 @@
   "ram": "0x8014ea2c",
   "group": "exe_sdata",
   "jp": "ホー",
-  "en": "",
+  "en": "Ho",
   "max": 7,
   "ptrs": [
    "0x124488"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9584,14 +9584,14 @@
   "ram": "0x8014ea34",
   "group": "exe_sdata",
   "jp": "ビッグ",
-  "en": "",
+  "en": "Big",
   "max": 7,
   "ptrs": [
    "0x124484"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9600,7 +9600,7 @@
   "ram": "0x8014ea3c",
   "group": "exe_sdata",
   "jp": "プチ",
-  "en": "",
+  "en": "Petit",
   "max": 7,
   "ptrs": [
    "0x124480",
@@ -9608,7 +9608,7 @@
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9617,14 +9617,14 @@
   "ram": "0x8014ea44",
   "group": "exe_sdata",
   "jp": "メテオ",
-  "en": "",
+  "en": "Meteo",
   "max": 7,
   "ptrs": [
    "0x12447c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9633,14 +9633,14 @@
   "ram": "0x8014ea4c",
   "group": "exe_sdata",
   "jp": "ベル",
-  "en": "",
+  "en": "Bell",
   "max": 7,
   "ptrs": [
    "0x124478"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9649,14 +9649,14 @@
   "ram": "0x8014ea54",
   "group": "exe_sdata",
   "jp": "ペー",
-  "en": "",
+  "en": "Pay",
   "max": 7,
   "ptrs": [
    "0x124474"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9665,14 +9665,14 @@
   "ram": "0x8014ea5c",
   "group": "exe_sdata",
   "jp": "リャン",
-  "en": "",
+  "en": "Lyan",
   "max": 7,
   "ptrs": [
    "0x124470"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9681,14 +9681,14 @@
   "ram": "0x8014ea64",
   "group": "exe_sdata",
   "jp": "イペキ",
-  "en": "",
+  "en": "Ipeki",
   "max": 7,
   "ptrs": [
    "0x12446c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9697,14 +9697,14 @@
   "ram": "0x8014ea6c",
   "group": "exe_sdata",
   "jp": "トイ",
-  "en": "",
+  "en": "Toy",
   "max": 7,
   "ptrs": [
    "0x124468"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9713,14 +9713,14 @@
   "ram": "0x8014ea74",
   "group": "exe_sdata",
   "jp": "チー",
-  "en": "",
+  "en": "Chee",
   "max": 7,
   "ptrs": [
    "0x124464"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9729,14 +9729,14 @@
   "ram": "0x8014ea7c",
   "group": "exe_sdata",
   "jp": "シャン",
-  "en": "",
+  "en": "Shan",
   "max": 7,
   "ptrs": [
    "0x124460"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9745,7 +9745,7 @@
   "ram": "0x8014ea84",
   "group": "exe_sdata",
   "jp": "リン",
-  "en": "",
+  "en": "Lin",
   "max": 7,
   "ptrs": [
    "0x12445c",
@@ -9753,7 +9753,7 @@
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9762,14 +9762,14 @@
   "ram": "0x8014ea8c",
   "group": "exe_sdata",
   "jp": "イッツ",
-  "en": "",
+  "en": "Itz",
   "max": 7,
   "ptrs": [
    "0x124458"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9778,14 +9778,14 @@
   "ram": "0x8014ea94",
   "group": "exe_sdata",
   "jp": "ムソウ",
-  "en": "",
+  "en": "Muso",
   "max": 7,
   "ptrs": [
    "0x124454"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9794,14 +9794,14 @@
   "ram": "0x8014ea9c",
   "group": "exe_sdata",
   "jp": "コクシ",
-  "en": "",
+  "en": "Kokshi",
   "max": 7,
   "ptrs": [
    "0x124450"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9810,14 +9810,14 @@
   "ram": "0x8014eaa4",
   "group": "exe_sdata",
   "jp": "シキ",
-  "en": "",
+  "en": "Siki",
   "max": 7,
   "ptrs": [
    "0x12444c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9826,14 +9826,14 @@
   "ram": "0x8014eaac",
   "group": "exe_sdata",
   "jp": "ヤオ",
-  "en": "",
+  "en": "Yao",
   "max": 7,
   "ptrs": [
    "0x124444"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9842,14 +9842,14 @@
   "ram": "0x8014eab4",
   "group": "exe_sdata",
   "jp": "タン",
-  "en": "",
+  "en": "Tan",
   "max": 7,
   "ptrs": [
    "0x124440"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9858,14 +9858,14 @@
   "ram": "0x8014eabc",
   "group": "exe_sdata",
   "jp": "ピンフ",
-  "en": "",
+  "en": "Pinfu",
   "max": 7,
   "ptrs": [
    "0x12443c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9874,14 +9874,14 @@
   "ram": "0x8014eac4",
   "group": "exe_sdata",
   "jp": "ロン",
-  "en": "",
+  "en": "Ron",
   "max": 7,
   "ptrs": [
    "0x124438"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9890,14 +9890,14 @@
   "ram": "0x8014eacc",
   "group": "exe_sdata",
   "jp": "サラ",
-  "en": "",
+  "en": "Sarah",
   "max": 7,
   "ptrs": [
    "0x124434"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9906,14 +9906,14 @@
   "ram": "0x8014ead4",
   "group": "exe_sdata",
   "jp": "シルフ",
-  "en": "",
+  "en": "Sylph",
   "max": 7,
   "ptrs": [
    "0x124430"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9922,7 +9922,7 @@
   "ram": "0x8014eadc",
   "group": "exe_sdata",
   "jp": "ビワ",
-  "en": "",
+  "en": "Biwa",
   "max": 7,
   "ptrs": [
    "0x12442c",
@@ -9930,7 +9930,7 @@
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9939,14 +9939,14 @@
   "ram": "0x8014eae4",
   "group": "exe_sdata",
   "jp": "イーン",
-  "en": "",
+  "en": "Een",
   "max": 7,
   "ptrs": [
    "0x124428"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9955,14 +9955,14 @@
   "ram": "0x8014eaec",
   "group": "exe_sdata",
   "jp": "クリオ",
-  "en": "",
+  "en": "Clio",
   "max": 7,
   "ptrs": [
    "0x124424"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9971,14 +9971,14 @@
   "ram": "0x8014eaf4",
   "group": "exe_sdata",
   "jp": "マジク",
-  "en": "",
+  "en": "Majik",
   "max": 7,
   "ptrs": [
    "0x124420"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9987,14 +9987,14 @@
   "ram": "0x8014eafc",
   "group": "exe_sdata",
   "jp": "オーフ",
-  "en": "",
+  "en": "Orph",
   "max": 7,
   "ptrs": [
    "0x12441c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10003,14 +10003,14 @@
   "ram": "0x8014eb04",
   "group": "exe_sdata",
   "jp": "ゼル",
-  "en": "",
+  "en": "Zel",
   "max": 7,
   "ptrs": [
    "0x124418"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10019,14 +10019,14 @@
   "ram": "0x8014eb0c",
   "group": "exe_sdata",
   "jp": "アメリ",
-  "en": "",
+  "en": "Ameli",
   "max": 7,
   "ptrs": [
    "0x124414"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10035,14 +10035,14 @@
   "ram": "0x8014eb14",
   "group": "exe_sdata",
   "jp": "ガウリ",
-  "en": "",
+  "en": "Gauri",
   "max": 7,
   "ptrs": [
    "0x124410"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10051,14 +10051,14 @@
   "ram": "0x8014eb1c",
   "group": "exe_sdata",
   "jp": "リナ",
-  "en": "",
+  "en": "Lina",
   "max": 7,
   "ptrs": [
    "0x12440c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10067,14 +10067,14 @@
   "ram": "0x8014eb24",
   "group": "exe_sdata",
   "jp": "レイス",
-  "en": "",
+  "en": "Reiss",
   "max": 7,
   "ptrs": [
    "0x124408"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10083,14 +10083,14 @@
   "ram": "0x8014eb2c",
   "group": "exe_sdata",
   "jp": "バリス",
-  "en": "",
+  "en": "Balis",
   "max": 7,
   "ptrs": [
    "0x124404"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10099,14 +10099,14 @@
   "ram": "0x8014eb34",
   "group": "exe_sdata",
   "jp": "バッケ",
-  "en": "",
+  "en": "Bakke",
   "max": 7,
   "ptrs": [
    "0x124400"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10115,14 +10115,14 @@
   "ram": "0x8014eb3c",
   "group": "exe_sdata",
   "jp": "リーヴ",
-  "en": "",
+  "en": "Leev",
   "max": 7,
   "ptrs": [
    "0x1243fc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10131,7 +10131,7 @@
   "ram": "0x8014eb44",
   "group": "exe_sdata",
   "jp": "サン",
-  "en": "",
+  "en": "San",
   "max": 7,
   "ptrs": [
    "0x1243f8",
@@ -10139,7 +10139,7 @@
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10148,14 +10148,14 @@
   "ram": "0x8014eb4c",
   "group": "exe_sdata",
   "jp": "ドラ",
-  "en": "",
+  "en": "Dora",
   "max": 7,
   "ptrs": [
    "0x1243f4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10164,14 +10164,14 @@
   "ram": "0x8014eb54",
   "group": "exe_sdata",
   "jp": "ゲイル",
-  "en": "",
+  "en": "Gale",
   "max": 7,
   "ptrs": [
    "0x1243f0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10180,14 +10180,14 @@
   "ram": "0x8014eb5c",
   "group": "exe_sdata",
   "jp": "ライト",
-  "en": "",
+  "en": "Light",
   "max": 7,
   "ptrs": [
    "0x1243ec"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10196,14 +10196,14 @@
   "ram": "0x8014eb64",
   "group": "exe_sdata",
   "jp": "ムーン",
-  "en": "",
+  "en": "Moon",
   "max": 7,
   "ptrs": [
    "0x1243e8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10212,14 +10212,14 @@
   "ram": "0x8014eb6c",
   "group": "exe_sdata",
   "jp": "ゲイツ",
-  "en": "",
+  "en": "Gates",
   "max": 7,
   "ptrs": [
    "0x1243e4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10228,14 +10228,14 @@
   "ram": "0x8014eb74",
   "group": "exe_sdata",
   "jp": "ゼロス",
-  "en": "",
+  "en": "Zelos",
   "max": 7,
   "ptrs": [
    "0x1243e0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10244,14 +10244,14 @@
   "ram": "0x8014eb7c",
   "group": "exe_sdata",
   "jp": "レノン",
-  "en": "",
+  "en": "Lenon",
   "max": 7,
   "ptrs": [
    "0x1243dc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10260,14 +10260,14 @@
   "ram": "0x8014eb84",
   "group": "exe_sdata",
   "jp": "ミリア",
-  "en": "",
+  "en": "Milia",
   "max": 7,
   "ptrs": [
    "0x1243d8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10276,14 +10276,14 @@
   "ram": "0x8014eb8c",
   "group": "exe_sdata",
   "jp": "シルス",
-  "en": "",
+  "en": "Sils",
   "max": 7,
   "ptrs": [
    "0x1243d4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10292,14 +10292,14 @@
   "ram": "0x8014eb94",
   "group": "exe_sdata",
   "jp": "サシャ",
-  "en": "",
+  "en": "Sasha",
   "max": 7,
   "ptrs": [
    "0x1243d0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10308,14 +10308,14 @@
   "ram": "0x8014eb9c",
   "group": "exe_sdata",
   "jp": "ユーナ",
-  "en": "",
+  "en": "Yuna",
   "max": 7,
   "ptrs": [
    "0x1243cc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10324,14 +10324,14 @@
   "ram": "0x8014eba4",
   "group": "exe_sdata",
   "jp": "アレン",
-  "en": "",
+  "en": "Allen",
   "max": 7,
   "ptrs": [
    "0x1243c8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10340,14 +10340,14 @@
   "ram": "0x8014ebac",
   "group": "exe_sdata",
   "jp": "セイズ",
-  "en": "",
+  "en": "Seiz",
   "max": 7,
   "ptrs": [
    "0x1243c4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10356,14 +10356,14 @@
   "ram": "0x8014ebb4",
   "group": "exe_sdata",
   "jp": "ライア",
-  "en": "",
+  "en": "Lyra",
   "max": 7,
   "ptrs": [
    "0x1243c0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10372,14 +10372,14 @@
   "ram": "0x8014ebbc",
   "group": "exe_sdata",
   "jp": "ペッツ",
-  "en": "",
+  "en": "Petz",
   "max": 7,
   "ptrs": [
    "0x1243bc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10388,14 +10388,14 @@
   "ram": "0x8014ebc4",
   "group": "exe_sdata",
   "jp": "クロス",
-  "en": "",
+  "en": "Cross",
   "max": 7,
   "ptrs": [
    "0x1243b8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10404,14 +10404,14 @@
   "ram": "0x8014ebcc",
   "group": "exe_sdata",
   "jp": "氷山",
-  "en": "",
+  "en": " Iceberg",
   "max": 7,
   "ptrs": [
    "0x1248ac"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10420,14 +10420,14 @@
   "ram": "0x8014ebd4",
   "group": "exe_sdata",
   "jp": "氷",
-  "en": "",
+  "en": " Ice",
   "max": 3,
   "ptrs": [
    "0x1248a8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10436,14 +10436,14 @@
   "ram": "0x8014ebd8",
   "group": "exe_sdata",
   "jp": "氷原",
-  "en": "",
+  "en": " Icefield",
   "max": 7,
   "ptrs": [
    "0x1248a4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10452,14 +10452,14 @@
   "ram": "0x8014ebe0",
   "group": "exe_sdata",
   "jp": "沼地",
-  "en": "",
+  "en": " Swamp",
   "max": 7,
   "ptrs": [
    "0x12489c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10468,7 +10468,7 @@
   "ram": "0x8014ebe8",
   "group": "exe_sdata",
   "jp": "湿原",
-  "en": "",
+  "en": " Marsh",
   "max": 7,
   "ptrs": [
    "0x124898",
@@ -10476,7 +10476,7 @@
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10485,7 +10485,7 @@
   "ram": "0x8014ebf0",
   "group": "exe_sdata",
   "jp": "遺跡",
-  "en": "",
+  "en": " Ruins",
   "max": 7,
   "ptrs": [
    "0x12488c",
@@ -10494,7 +10494,7 @@
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10503,14 +10503,14 @@
   "ram": "0x8014ebf8",
   "group": "exe_sdata",
   "jp": "洞穴",
-  "en": "",
+  "en": " Cave",
   "max": 7,
   "ptrs": [
    "0x124888"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10519,14 +10519,14 @@
   "ram": "0x8014ec00",
   "group": "exe_sdata",
   "jp": "洞",
-  "en": "",
+  "en": " Grotto",
   "max": 3,
   "ptrs": [
    "0x124884"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10535,14 +10535,14 @@
   "ram": "0x8014ec04",
   "group": "exe_sdata",
   "jp": "洞窟",
-  "en": "",
+  "en": " Cavern",
   "max": 7,
   "ptrs": [
    "0x124880"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10551,14 +10551,14 @@
   "ram": "0x8014ec0c",
   "group": "exe_sdata",
   "jp": "洋",
-  "en": "",
+  "en": " Ocean",
   "max": 3,
   "ptrs": [
    "0x12487c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10567,14 +10567,14 @@
   "ram": "0x8014ec10",
   "group": "exe_sdata",
   "jp": "海",
-  "en": "",
+  "en": " Sea",
   "max": 3,
   "ptrs": [
    "0x124878"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10583,14 +10583,14 @@
   "ram": "0x8014ec14",
   "group": "exe_sdata",
   "jp": "海岸",
-  "en": "",
+  "en": " Coast",
   "max": 7,
   "ptrs": [
    "0x124874"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10599,14 +10599,14 @@
   "ram": "0x8014ec1c",
   "group": "exe_sdata",
   "jp": "林",
-  "en": "",
+  "en": " Grove",
   "max": 3,
   "ptrs": [
    "0x124870"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10615,14 +10615,14 @@
   "ram": "0x8014ec20",
   "group": "exe_sdata",
   "jp": "森林",
-  "en": "",
+  "en": " Woods",
   "max": 7,
   "ptrs": [
    "0x12486c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10631,14 +10631,14 @@
   "ram": "0x8014ec28",
   "group": "exe_sdata",
   "jp": "の森",
-  "en": "",
+  "en": " Forest",
   "max": 7,
   "ptrs": [
    "0x124868"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10647,7 +10647,7 @@
   "ram": "0x8014ec34",
   "group": "exe_sdata",
   "jp": "所持金",
-  "en": "",
+  "en": "Gold",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -10669,7 +10669,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

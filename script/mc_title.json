@@ -6,9 +6,9 @@
   "off": "0x4",
   "group": "mc_title",
   "jp": "モンスターコンプリワールド　　　ダウンロードデータ　　　　　　　",
-  "en": "",
+  "en": "ＭｏｎＣｏｍ　Ｗｏｒｌｄ　Ｄｏｗｎｌｏａｄ　Ｄａｔａ　　　　",
   "max": 64,
-  "status": "todo",
+  "status": "done",
   "notes": "SC\\x11\\x06 PocketStation download title (64-byte SJIS slot)"
  }
 ]
