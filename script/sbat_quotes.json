@@ -1110,7 +1110,7 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "心配するな、苦しむヒマなど無い・・・",
-  "en": "Don't worry, you'll have no time to suffer...",
+  "en": "Fear not, you will have no time to suffer...",
   "max": null,
   "status": "done",
   "notes": "/*2*/"
@@ -1542,7 +1542,7 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "いくでーー",
-  "en": "Here I come, ya hear",
+  "en": "Here I cooome!",
   "max": null,
   "status": "done",
   "notes": "/*2*/"
@@ -3810,7 +3810,7 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ミはみかんのミ、ファはファンタのファ",
-  "en": "Mi is for mikan, Fa is for Fanta",
+  "en": "Mi is for milk, Fa is for Fanta",
   "max": null,
   "status": "done",
   "notes": "/*2*/"
@@ -4254,7 +4254,7 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "たーまやーっ",
-  "en": "Ooooooh, fireworks",
+  "en": "Oooooh, fireworks!",
   "max": null,
   "status": "done",
   "notes": "/*0*/"
@@ -4266,7 +4266,7 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "かーぎやーっ",
-  "en": "Aaaaaah, fireworks",
+  "en": "Aaaaah, fireworks!",
   "max": null,
   "status": "done",
   "notes": "/*1*/"
@@ -4350,7 +4350,7 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ド・・・ラ・・・ゴ・・・ン・・・",
-  "en": "Dra... go... n...",
+  "en": "Dra... gon...",
   "max": null,
   "status": "done",
   "notes": "/*2*/"
@@ -4530,7 +4530,7 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "あらららら、残念もう終わりか・・・",
-  "en": "Oh dear, too bad, over already...",
+  "en": "Oh dear, too bad! Over already...",
   "max": null,
   "status": "done",
   "notes": "/*2*/"
@@ -5214,7 +5214,7 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ンフンフンフンフンフンフ",
-  "en": "Ood ood ood ood ood ood",
+  "en": "OOD OOD OOD OOD OOD OOD",
   "max": null,
   "status": "done",
   "notes": "/*2*/"
@@ -5310,7 +5310,7 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "いぐべぇーー！",
-  "en": "Let's git gooin'!",
+  "en": "Let's git goin'!",
   "max": null,
   "status": "done",
   "notes": "/*1*/"

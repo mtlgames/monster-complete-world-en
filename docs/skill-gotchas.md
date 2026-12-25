@@ -14,3 +14,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/pipeline.md`: a worker of `multiprocessing.Pool` that raises SystemExit (sys.exit, some asserts' wrappers) hangs `imap` forever; raise ValueError.
 - `references/graphics.md`: a font's glyph for an accented or brush letter may be wider than its cell: gate every redrawn label on its rect, and look at each one zoomed.
 - `references/translation.md`: `qa_gate.py verdict` needs the story report's `### Assessment`; a chapter over ~90 KB sent to the review agent in one prompt gets its end skimmed, so send it in parts.
+- `references/pipeline.md`: a text given to one single use of a pooled string needs the same inline-copy unrolling as a moved string, or it is cut at the Japanese length ("Blood Typ").
+- `references/translation.md`: story-pass reviewers flip between synonyms round after round ("Hehe"/"Haha"); add an "Already ruled" list to `story-reviewer-brief.md` after round 1 and re-review only chapters with an `issue`.
+- `references/graphics.md`: after repainting movie subtitles, look at the original's text box just outside each cue's span: fades over bright pictures end the tracking early and leave Japanese on screen.

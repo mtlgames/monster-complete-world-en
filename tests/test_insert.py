@@ -87,6 +87,21 @@ def test_moved_strings_are_reachable(built, table):
     assert n > 400
 
 
+def test_other_uses_are_not_cut(built):
+    """A use with its own text (OTHER_USE) may be an inline copy of the Japanese length: it must become a call."""
+    exe, _, _ = built
+    unrolled = 0
+    for name in ("exe_rodata.json", "exe_sdata.json"):
+        for e in json.loads((ROOT / "script" / name).read_text(encoding="utf-8")):
+            for site, lo in e["lui_refs"]:
+                if insert.OTHER_USE.get(e["id"], {}).get(int(site, 16)) is not None:
+                    c = copies.find(exe.original, int(e["off"], 16), int(lo, 16))
+                    if c is not None:
+                        assert exe.word(c.owned[0]) >> 26 == 3, f"{e['id']} {site}"
+                        unrolled += 1
+    assert unrolled
+
+
 def test_long_names_go_through_the_reference_table(built, table):
     exe, _, _ = built
     assert exe.refs, "the marker build has names longer than their fields"

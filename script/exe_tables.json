@@ -5916,7 +5916,7 @@
   "ram": "0x8012f7d4",
   "group": "tbl_skills",
   "jp": "チャージピアリス",
-  "en": "Charge Pieris",
+  "en": "Charge Peerless",
   "max": 16,
   "status": "done",
   "notes": "stride=0x1c cap=17"
@@ -6658,7 +6658,7 @@
   "ram": "0x8012fe62",
   "group": "tbl_teams_partner",
   "jp": "キャハハ",
-  "en": "Kyahaha",
+  "en": "Kyahaha ",
   "max": 15,
   "status": "done",
   "notes": "stride=0x68 cap=16"
@@ -6714,7 +6714,7 @@
   "ram": "0x8012feca",
   "group": "tbl_teams_partner",
   "jp": "カネカネ",
-  "en": "Moneybags",
+  "en": "Moneybags ",
   "max": 15,
   "status": "done",
   "notes": "stride=0x68 cap=16"
@@ -7274,7 +7274,7 @@
   "ram": "0x801302da",
   "group": "tbl_teams_partner",
   "jp": "サル",
-  "en": "Monkey",
+  "en": "Monkey ",
   "max": 15,
   "status": "done",
   "notes": "stride=0x68 cap=16"

@@ -24,6 +24,16 @@ Read-only: no edits, no git, no subagents, no commands. Your final message is th
 Report only real problems: no praise, no line that is fine, no alternative that is merely different. Suggested lines
 keep the codes and fit: at most two `{nl}`-separated lines of 45 letters in dialogue, no longer than now elsewhere.
 
+## Already ruled (don't report again)
+- 木の実 is the item "Tree Nut", so dialogue says "tree nuts".
+- Axel spells 実力 wrong on purpose: S! K! E! L!
+- `eve_1038` is Cookie (さん, casual, sleepy), not Lato, who says 様.
+- Kuku's ふふっ is "Hehe...".
+- `exe_13e608` keeps its blank (the number is right-aligned); `mc_title_1329` is as wide as the console allows.
+- The teams' `partner` words are never drawn by the game.
+- Glued fragments were checked in the code: `<monster> rebels with <skill> on its own!`, `<hero>: <item> wanted`,
+  `Whoa!! <monster>, a mutation!`, `Today: C, B, A rank tournaments are held`.
+
 ## Report (exactly this form)
 ### Issues
 #### Critical

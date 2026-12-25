@@ -3099,7 +3099,7 @@
   "ram": "0x8014de64",
   "group": "exe_sdata",
   "jp": "は",
-  "en": ":",
+  "en": ": ",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -3134,7 +3134,7 @@
   "ram": "0x8014de70",
   "group": "exe_sdata",
   "jp": "を",
-  "en": ":",
+  "en": ": ",
   "max": 3,
   "ptrs": [
    "0x116a3c"
@@ -4912,7 +4912,7 @@
   "ram": "0x8014e11c",
   "group": "exe_sdata",
   "jp": "Ｐ、",
-  "en": "P, ",
+  "en": "P. ",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5512,7 +5512,7 @@
   "ram": "0x8014e214",
   "group": "exe_sdata",
   "jp": "属性：",
-  "en": "Element:",
+  "en": "Element: ",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -7003,7 +7003,7 @@
   "ram": "0x8014e52c",
   "group": "exe_sdata",
   "jp": "シタニ",
-  "en": "Shitani",
+  "en": "Sitani",
   "max": 7,
   "ptrs": [
    "0x12471c"
@@ -7291,7 +7291,7 @@
   "ram": "0x8014e5bc",
   "group": "exe_sdata",
   "jp": "ホエ",
-  "en": "Hoe",
+  "en": "Hoeh",
   "max": 7,
   "ptrs": [
    "0x1246d4"

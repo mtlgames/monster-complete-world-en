@@ -172,7 +172,7 @@
   "ram": "0x800102d0",
   "group": "exe_rodata",
   "jp": "　　１　　２　　３　　４　　５　　６{nl}　　７　　８　　９　１０　１１　１２",
-  "en": "",
+  "en": "　　１　　２　　３　　４　　５　　６{nl}　　７　　８　　９　　１０　　１１　　１２",
   "max": 79,
   "ptrs": [],
   "lui_refs": [
@@ -182,7 +182,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,7 +229,7 @@
   "ram": "0x80010364",
   "group": "exe_rodata",
   "jp": "　　８　　９　１０　１１　１２　１３　１４",
-  "en": "",
+  "en": "　　８　　９　　１０　　１１　　１２　　１３　　１４",
   "max": 43,
   "ptrs": [],
   "lui_refs": [
@@ -239,7 +239,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "ram": "0x80010390",
   "group": "exe_rodata",
   "jp": "　１５　１６　１７　１８　１９　２０　２１",
-  "en": "",
+  "en": "　　１５　　１６　　１７　　１８　　１９　　２０　　２１",
   "max": 43,
   "ptrs": [],
   "lui_refs": [
@@ -258,7 +258,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,7 +267,7 @@
   "ram": "0x800103bc",
   "group": "exe_rodata",
   "jp": "　２２　２３　２４　２５　２６　２７　２８",
-  "en": "",
+  "en": "　　２２　　２３　　２４　　２５　　２６　　２７　　２８",
   "max": 43,
   "ptrs": [],
   "lui_refs": [
@@ -277,7 +277,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,7 +305,7 @@
   "ram": "0x800103f8",
   "group": "exe_rodata",
   "jp": "　２９　３０　３１",
-  "en": "",
+  "en": "　　２９　　３０　　３１",
   "max": 19,
   "ptrs": [],
   "lui_refs": [
@@ -315,7 +315,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,7 +343,7 @@
   "ram": "0x80010424",
   "group": "exe_rodata",
   "jp": "　　Ａ　　Ｂ　　Ｏ　ＡＢ",
-  "en": "",
+  "en": "　　Ａ　　Ｂ　　Ｏ　　ＡＢ",
   "max": 27,
   "ptrs": [],
   "lui_refs": [
@@ -353,7 +353,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "ram": "0x800104ac",
   "group": "exe_rodata",
   "jp": "{c1}クリア{c0}おめでとうございます{nl}{c1}ダンジョンギルド{c0}で{c1}セーブ{c0}しないと、{nl}{c1}クリアしたことにならない{c0}ので{nl}ご注意下さい",
-  "en": "Congratulations on your {c1}clear{c0}!{nl}{c1}Save{c0} at the {c1}Dungeon Guild{c0},{nl}or it {c1}won't count as cleared{c0}.{nl}Please note.",
+  "en": "Congratulations on your {c1}clear{c0}!{nl}{c1}Save{c0} at the {c1}Dungeon Guild{c0},{nl}or it {c1}won't count as cleared{c0}.{nl}Be careful!",
   "max": 147,
   "ptrs": [],
   "lui_refs": [
@@ -1538,7 +1538,7 @@
   "ram": "0x80012578",
   "group": "exe_rodata",
   "jp": "は強引に{nl}モンスターを捕まえる事にした！",
-  "en": " decides to{nl}catch the monster by force!",
+  "en": " decided to{nl}catch the monster by force!",
   "max": 43,
   "ptrs": [],
   "lui_refs": [
@@ -2060,7 +2060,7 @@
   "ram": "0x80012990",
   "group": "exe_rodata",
   "jp": "を探している",
-  "en": ": searching",
+  "en": " wanted",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -2577,7 +2577,7 @@
   "ram": "0x80012c80",
   "group": "exe_rodata",
   "jp": "は反抗して",
-  "en": " rebels: ",
+  "en": " rebels with ",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -4346,7 +4346,7 @@
   "ram": "0x8001405c",
   "group": "exe_rodata",
   "jp": "こんなダンジョンはどうデスか？",
-  "en": "How would this dungeon suit you?",
+  "en": "How's this dungeon look to ya?",
   "max": 31,
   "ptrs": [],
   "lui_refs": [
@@ -6865,7 +6865,7 @@
   "ram": "0x800150d0",
   "group": "exe_rodata",
   "jp": "{c0}Ｇ必要です",
-  "en": "{c0}G",
+  "en": "{c0}G.",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -7877,7 +7877,7 @@
   "ram": "0x800155fc",
   "group": "exe_rodata",
   "jp": "開催日：",
-  "en": "Held on:",
+  "en": "Held on: ",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -11408,7 +11408,7 @@
   "ram": "0x80018cec",
   "group": "exe_rodata",
   "jp": "{nl}生息地：",
-  "en": "{nl}Habitat:",
+  "en": "{nl}Habitat: ",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -11427,7 +11427,7 @@
   "ram": "0x80018cfc",
   "group": "exe_rodata",
   "jp": "{nl}体長：",
-  "en": "{nl}Length:",
+  "en": "{nl}Length: ",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -11446,7 +11446,7 @@
   "ram": "0x80018d08",
   "group": "exe_rodata",
   "jp": "{nl}体重：",
-  "en": "{nl}Weight:",
+  "en": "{nl}Weight: ",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -11465,7 +11465,7 @@
   "ram": "0x80018d14",
   "group": "exe_rodata",
   "jp": "{nl}好物：",
-  "en": "{nl}Likes:",
+  "en": "{nl}Likes: ",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -11484,7 +11484,7 @@
   "ram": "0x80018d20",
   "group": "exe_rodata",
   "jp": "{nl}性格：",
-  "en": "{nl}Nature:",
+  "en": "{nl}Nature: ",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -12647,7 +12647,7 @@
   "ram": "0x800193dc",
   "group": "exe_rodata",
   "jp": "に突然変異した！",
-  "en": " is a mutation!",
+  "en": ", a mutation!",
   "max": 19,
   "ptrs": [],
   "lui_refs": [
@@ -13115,7 +13115,7 @@
   "ram": "0x8001ac0c",
   "group": "exe_rodata",
   "jp": "メモリーカードの空きブロック数が足りません{nl}４ブロックの空きブロックが必要です{nl}",
-  "en": "The memory card does not have{nl}enough free blocks.{nl}4 free blocks are needed.",
+  "en": "Not enough free memory card blocks.{nl}4 free blocks are needed.{nl}",
   "max": 87,
   "ptrs": [
    "0x1240a4"
@@ -13953,7 +13953,7 @@
   "ram": "0x8001b660",
   "group": "exe_rodata",
   "jp": "をします{nl}メモリーカードにも保存のみできます{nl}○ボタンを押してください{nl}（Ｘボタンでキャンセル）",
-  "en": " will begin.{nl}You can also just save to a memory card.{nl}Press the ○ button{nl}(× button: Cancel)",
+  "en": ":{nl}You can also just save to a memory card.{nl}Press the ○ button{nl}(× button: Cancel)",
   "max": 103,
   "ptrs": [],
   "lui_refs": [

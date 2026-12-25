@@ -97,6 +97,7 @@ enforces them, and each batch's `build/terms_<batch>.txt` lists the ones it uses
 | メモリーカード | memory card | | | |
 | ダウンロード | download | | | |
 | 世界暦の謎 | Mystery of the World Calendar | | the treasure | |
+| ４魔将様 | Four Demon Generals | | a group title takes no -sama: "our lords, the Four Demon Generals" | |
 | ４魔将 | Four Demon Generals | | one of them: "one of the Four Demon Generals" | |
 | 死神王 | Reaper King | | Saturn X | |
 | 砂帝 | Sand Emperor | | Basilisk | |

@@ -316,7 +316,7 @@
   "off": "0x7a",
   "group": "eve_dialogue",
   "jp": "フン・・{nl}どーせ、オラはカエルだよ",
-  "en": "Hmph...{nl}Fine, so I'm a frog. Happy now?",
+  "en": "Hmph...{nl}Yeah, yeah, I'm just a frog anyway...",
   "max": null,
   "status": "done",
   "notes": "speaker=4"
@@ -1352,7 +1352,7 @@
   "off": "0xc8",
   "group": "eve_shop_0",
   "jp": "サンキュゥ！",
-  "en": "Thank youuu!",
+  "en": "Thank you, baby!",
   "max": null,
   "status": "done",
   "notes": "speaker=2"
@@ -3410,7 +3410,7 @@
   "off": "0x5c",
   "group": "eve_dialogue",
   "jp": "そ、それで・・、あ、あの・・{nl}ご、ご迷惑でなければ、わたしと・・",
-  "en": "S-So... um... if it isn't{nl}too much trouble, would you...",
+  "en": "S-So... um... if it isn't{nl}too much trouble...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -3648,7 +3648,7 @@
   "off": "0xa2",
   "group": "eve_dialogue",
   "jp": "やはり、思うか・・",
-  "en": "So ya do reckon so...",
+  "en": "Ya really reckon so...",
   "max": null,
   "status": "done",
   "notes": "speaker=4"
@@ -4824,7 +4824,7 @@
   "off": "0x21",
   "group": "eve_dialogue",
   "jp": "お久しぶりですね・・",
-  "en": "It has been a while...",
+  "en": "It's been a while...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -5384,7 +5384,7 @@
   "off": "0x54",
   "group": "eve_dialogue",
   "jp": "じゃあな・・",
-  "en": "Later...",
+  "en": "Goodbye...",
   "max": null,
   "status": "done",
   "notes": "speaker=11"
@@ -7540,7 +7540,7 @@
   "off": "0xd2",
   "group": "eve_shop_3",
   "jp": "荷物がいっぱいです{nl}また今度の機会ですね",
-  "en": "Your bags are simply full.{nl}Another time, then.",
+  "en": "Your bags are simply overflowing.{nl}Another time, then.",
   "max": null,
   "status": "done",
   "notes": "speaker=14"
@@ -8324,7 +8324,7 @@
   "off": "0x2d",
   "group": "eve_dialogue",
   "jp": "おお、{hero}さん{nl}ちょうどよかったダス",
-  "en": "Oh, {hero}-san!{nl}You're right on time, yessir.",
+  "en": "Oh, {hero}-san!{nl}You're right on time, I do declare.",
   "max": null,
   "status": "done",
   "notes": "speaker=5"
@@ -8702,7 +8702,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "また会ったなぁっ！",
-  "en": "So we meet again!",
+  "en": "Look who it is again!",
   "max": null,
   "status": "done",
   "notes": "speaker=10"
@@ -9570,7 +9570,7 @@
   "off": "0x2d",
   "group": "eve_dialogue",
   "jp": "そして、スカラベを使うダス！",
-  "en": "And now I use a Scarab, yessir!",
+  "en": "And now I'll use a Scarab, I do declare!",
   "max": null,
   "status": "done",
   "notes": "speaker=5"
@@ -9696,7 +9696,7 @@
   "off": "0xa2",
   "group": "eve_dialogue",
   "jp": "{c1}空腹{c0}にも対処できるからネ",
-  "en": "It helps when they're {c1}hungry{c0}{nl}too... hm?",
+  "en": "It helps when they're {c1}hungry{c0}{nl}too, darling.",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -11502,7 +11502,7 @@
   "off": "0x8",
   "group": "eve_dialogue",
   "jp": "なんだ、オマエか",
-  "en": "Oh. It's you.",
+  "en": "What... just you.",
   "max": null,
   "status": "done",
   "notes": "speaker=11"
@@ -12118,7 +12118,7 @@
   "off": "0x3a",
   "group": "eve_dialogue",
   "jp": "いるなら{var_s}で{nl}ゆずってやるが・・",
-  "en": "If you do, I'll let you{nl}have it for {var_s}...",
+  "en": "If you do, I will let you{nl}have it for {var_s}...",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -12132,7 +12132,7 @@
   "off": "0x61",
   "group": "eve_shop_0",
   "jp": "今のうちに言っておくが・・{nl}売るなよ？",
-  "en": "Let me say this while I can...{nl}You are not to sell it, understood?",
+  "en": "I will tell you this now...{nl}Do not sell it.",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -12146,7 +12146,7 @@
   "off": "0x8a",
   "group": "eve_shop_1",
   "jp": "お前ならそう言うと思ってたよ{nl}時間をムダにしちまったぜ・・",
-  "en": "I knew you'd say that.{nl}Went and wasted my time...",
+  "en": "I knew you would say that.{nl}I have wasted my time...",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -12160,7 +12160,7 @@
   "off": "0xc7",
   "group": "eve_shop_2",
   "jp": "お金が足りないな・・{nl}おまえは計算が出来ないのか？",
-  "en": "You're short on money...{nl}Can't you even do math?",
+  "en": "You are short on money...{nl}Can you not even do math?",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -12692,7 +12692,7 @@
   "off": "0x94",
   "group": "eve_dialogue",
   "jp": "仕方がないから{nl}サラバでごぢゃる！",
-  "en": "It cannot be helped,{nl}so farewell, that I say!",
+  "en": "It cannot be helped,{nl}so I bid you farewell, that I do!",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -18432,7 +18432,7 @@
   "off": "0x2f",
   "group": "eve_dialogue",
   "jp": "む？{nl}君は初めて見る顔ダスな",
-  "en": "Hm?{nl}Yours is a new face to me, yessir.",
+  "en": "Hm?{nl}Well now, yours is a new face.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19524,7 +19524,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "また、貴様か・・",
-  "en": "You again...",
+  "en": "You again, is it...?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -21120,7 +21120,7 @@
   "off": "0x4c",
   "group": "eve_dialogue",
   "jp": "さあ、いくダスよっ！",
-  "en": "Now then, here I come, yessir!",
+  "en": "Now then, here I come!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -21624,7 +21624,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "{hero}君か",
-  "en": "Ah, it's {hero}-kun.",
+  "en": "Oh, {hero}-kun...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -23332,7 +23332,7 @@
   "off": "0x8b",
   "group": "eve_dialogue",
   "jp": "勝負だよっ！",
-  "en": "Then let us battle!",
+  "en": "Let's battle!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -26580,7 +26580,7 @@
   "off": "0xa5",
   "group": "eve_dialogue",
   "jp": "リ！",
-  "en": "I!",
+  "en": "E!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -27280,7 +27280,7 @@
   "off": "0xa6",
   "group": "eve_dialogue",
   "jp": "{hero}か・・{nl}かなり複雑な奴だな・・",
-  "en": "{hero}, huh...{nl}You're one complicated cat...",
+  "en": "{hero}, huh...{nl}You're one complicated guy...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -27336,7 +27336,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "拙者はぺージと申す！{nl}以後、お見知りお気を",
-  "en": "This humble ninja is called Page!{nl}Do remember me well!",
+  "en": "I am known as Page!{nl}Do remember me well!",
   "max": null,
   "status": "done",
   "notes": ""

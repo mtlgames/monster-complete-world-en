@@ -434,7 +434,7 @@
   "idx": 43,
   "group": "item_desc",
   "jp": "モンコン技を覚えさせる紋章{nl}紋章には真を表す文字が刻まれてる",
-  "en": "A crest that teaches a MonCom Skill.{nl}Its carved letters stand for truth.",
+  "en": "A crest that teaches a MonCom Skill.{nl}Its carved glyph stands for truth.",
   "max": null,
   "status": "done",
   "notes": ";\t/*043,真の紋章*/"

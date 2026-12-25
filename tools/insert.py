@@ -26,6 +26,9 @@ TOKEN = re.compile(r"\{\w+\}")
 OTHER_USE = {
     "exe_13e580": {0x633EC: None, 0x88764: b"/", 0x8890C: b"/"},  # Monday; calendar heading; "Held on: 1/4" (arena)
     "exe_13e584": {0x88780: b"", 0x88928: b""},  # Sunday; the day after that slash
+    "exe_000c8c": {0x12F28: b"Blood Type"},  # no pad: it lines up with "Team Name" and "Birthday"
+    "exe_13e284": {0x121D0: b""},  # "1/1 (M/D)"; the box that asks for the month alone
+    "exe_13e288": {0x126A8: b""},  # and for the day
     "exe_13e988": {0xBD7B4: b""},  # the slash of a date; "Best month: 5" in the album
     # The shop builds アイテム + 買う, 売っている + アイテム + を + 買えます and so on: the whole line in one piece, the others empty
     "exe_005ac8": {0x116A24: b""},
@@ -180,6 +183,11 @@ class Exe:
             assert pair or site in ptrs, f"{e['id']}: nothing points at it from {site:#x}"
             sites, ptrs = [s for s in sites if s != pair], [p for p in ptrs if p != site]
             if other is not None:
+                c = copies.find(self.original, off, pair[1]) if pair else None
+                if c is not None:
+                    why = copies.check(self.original, c, len(old), self.targets)
+                    assert not why, f"{e['id']}: fixed-length copy at {site:#x}: {why}"
+                    self.unroll(c)
                 self.point(self.alloc(other + b"\0"), [] if pair else [site], [pair] if pair else [])
         if e["id"] in OTHER_USE and not (sites or ptrs or e["gp_refs"]):
             return  # every use has its own text
@@ -200,16 +208,20 @@ class Exe:
             self.data[off:off + len(old)] = raw.ljust(len(old), b"\0")
             return
         for c in found:
-            first, *rest = c.owned
-            self.word(first, jal(self.stub(c.reg, *c.dst)))
-            for o in rest:
-                self.word(o, 0)
+            self.unroll(c)
         if len(raw) <= e["max"]:
             self.data[off:off + e["max"] + 1] = raw.ljust(e["max"] + 1, b"\0")
             return
         if raw not in self.pool:
             self.pool[raw] = self.alloc(raw + b"\0")
         self.point(self.pool[raw], ptrs, sites)
+
+    def unroll(self, c):
+        """A fixed-length inline copy becomes a call that copies up to the NUL."""
+        first, *rest = c.owned
+        self.word(first, jal(self.stub(c.reg, *c.dst)))
+        for o in rest:
+            self.word(o, 0)
 
     def point(self, addr, ptrs, sites):
         for p in ptrs:

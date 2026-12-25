@@ -8,7 +8,7 @@
   "off": "0xc",
   "group": "eve_dialogue",
   "jp": "あっ、こうして会えるのを{nl}心待ちにしておりました！",
-  "en": "Ah, I have so longed{nl}to meet you like this!",
+  "en": "Ah, I have so longed{nl}to see you like this!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -260,7 +260,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "シフォンか！{nl}今日も楽しくなりそうだ！",
-  "en": "Chiffon, is it?{nl}Looks like today will be fun, too!",
+  "en": "Chiffon!{nl}Looks like today will be fun, too!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -918,7 +918,7 @@
   "off": "0x19",
   "group": "eve_dialogue",
   "jp": "待っていたぜ、{nl}この時を・・",
-  "en": "I've been waiting{nl}for this moment...",
+  "en": "I have been waiting{nl}for this moment...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2122,7 +2122,7 @@
   "off": "0x50",
   "group": "eve_dialogue",
   "jp": "・・なめるなよ",
-  "en": "...Don't underestimate me.",
+  "en": "...Do not underestimate me.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -4726,7 +4726,7 @@
   "off": "0x3c",
   "group": "eve_dialogue",
   "jp": "勝負です・・",
-  "en": "Battle me...",
+  "en": "Let's battle...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -4810,7 +4810,7 @@
   "off": "0x64",
   "group": "eve_dialogue",
   "jp": "威勢だけはいいようだな",
-  "en": "All bark, it seems.",
+  "en": "All talk, it seems.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5958,7 +5958,7 @@
   "off": "0x19",
   "group": "eve_dialogue",
   "jp": "なんだ、お前か・・",
-  "en": "Oh. It's you...",
+  "en": "What, just you...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6574,7 +6574,7 @@
   "off": "0x1f",
   "group": "eve_dialogue",
   "jp": "ひっひっひっ、{nl}借り物を返しますぞ・・",
-  "en": "Heh heh heh.{nl}I shall return what I borrowed...",
+  "en": "Heh heh heh.{nl}I shall return what I owe you...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6994,7 +6994,7 @@
   "off": "0x39",
   "group": "eve_dialogue",
   "jp": "来いっ、マユラ！",
-  "en": "Come on, Mayura!",
+  "en": "Come at me, Mayura!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8660,7 +8660,7 @@
   "off": "0x4a",
   "group": "eve_dialogue",
   "jp": "とりあえず{nl}さらばでごぢゃる！",
-  "en": "For now,{nl}farewell, that it is!",
+  "en": "For now, I bid you farewell,{nl}that I do!",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -8814,7 +8814,7 @@
   "off": "0x6b",
   "group": "eve_dialogue",
   "jp": "ぼ、ボクはいそがしいから{nl}もう帰るよ",
-  "en": "A-anyway, I'm a busy man,{nl}so I'm going home now.",
+  "en": "I-I'm a very busy person,{nl}so I'm going home now.",
   "max": null,
   "status": "done",
   "notes": "speaker=6"
@@ -15478,7 +15478,7 @@
   "off": "0x1f",
   "group": "eve_dialogue",
   "jp": "自然にやさしいんだってね",
-  "en": "They say it's kind to nature, you know.",
+  "en": "They say it's kind to nature.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15492,7 +15492,7 @@
   "off": "0x3c",
   "group": "eve_dialogue",
   "jp": "でも、よくわからないね",
-  "en": "I don't really get it, though, you know?",
+  "en": "I don't really get it, though.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15520,7 +15520,7 @@
   "off": "0x2b",
   "group": "eve_dialogue",
   "jp": "ドウムっていう国の{nl}科学が生み出した技なんだけどね",
-  "en": "It's a skill created by the science{nl}of a country called Doum, see.",
+  "en": "It's a skill created by the science{nl}of a country called Doum.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15534,7 +15534,7 @@
   "off": "0x64",
   "group": "eve_dialogue",
   "jp": "モンスターも{nl}覚えられるみたいなんだよね",
-  "en": "And it looks like{nl}monsters can learn it, too, see.",
+  "en": "And it looks like{nl}monsters can learn it, too.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15548,7 +15548,7 @@
   "off": "0x93",
   "group": "eve_dialogue",
   "jp": "アイテムでしか{nl}覚えられないけどね",
-  "en": "They can only learn it{nl}from an item, though, see.",
+  "en": "They can only learn it{nl}from an item, though.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15660,7 +15660,7 @@
   "off": "0x41",
   "group": "eve_dialogue",
   "jp": "モンコンアリーナで戦ってるのを{nl}１回だけ見た事があるけどね",
-  "en": "I've only seen it once, though,{nl}fighting in the MonCom Arena.",
+  "en": "I've only seen it once myself,{nl}fighting in the MonCom Arena.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17802,7 +17802,7 @@
   "off": "0xe0",
   "group": "eve_dialogue",
   "jp": "{c1}魔法技{c0}の影響を受けるのは{nl}{c1}マリョク{c0}の数値の高さなのじゃからな",
-  "en": "It's a high {c1}Magic{c0} number{nl}that affects {c1}magic skills{c0}, you see.",
+  "en": "It's a high {c1}Magic{c0} stat{nl}that boosts {c1}magic skills{c0}, you see.",
   "max": null,
   "status": "done",
   "notes": ""
