@@ -2,15 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build (not started). Last build: setup copy of the dump (2026-12-25).
-- **Done:** phase 2 (`tools/debug/warp.lua` + `scenes.tsv`, 32 scenes, event viewer; `docs/re/debug.md`, incl.
-  screens not reached yet). Phase 1 (`docs/re/`; `tools/check_recon.py`; `tools/mcw.py` reads the archives, `tools/tim.py` renders
-  textures). Unpack -> repack already byte-identical (phase 3 is just the test and build.py). Step 0. Emulator, BIOS, armips, mkpsxiso and xdelta3 are in `tools/`; `emu.py --selfcheck --frames 2700` passes on the original (boot, input, Lua); the guard blocks the in-session canary; `tools/routes/boot.txt` reaches the title menu.
-- **Next:** phase 3: identity test (dumpsxiso -> mkpsxiso byte-identical; `mcw.py` archive repack) and put it in
-  `tools/build.py`. A new game asks name, birth date and blood type before the OP2 movie. Two reissues exist
+- **Phase:** 4. Extract (not started). Last build: identity repack via `dumpsxiso` -> `mkpsxiso`, byte-identical (`a73cb63fe9de1d3d0df85edb5e60b2aa04954d24`), smoke ok (2026-12-25).
+- **Done:** phase 3 (`tools/build.py` unpacks/repacks via `dumpsxiso`/`mkpsxiso` with relative `layout.xml` paths; `tools/mcw.py` adds `unpack`/`pack` preserving both `*.DAT` header tail styles; `tests/test_identity.py` proves byte-identical disc roundtrip, marker propagation from the extracted tree, and roundtrip of all six `*.DAT` archives; `docs/re/disc.md` header layout updated). phase 2 (`tools/debug/warp.lua` + `scenes.tsv`, 32 scenes, event viewer; `docs/re/debug.md`, incl.
+  screens not reached yet). phase 1 (`docs/re/`; `tools/check_recon.py`; `tools/mcw.py` reads the archives, `tools/tim.py` renders
+  textures). Step 0. Emulator, BIOS, armips, mkpsxiso and xdelta3 are in `tools/`; `emu.py --selfcheck --frames 2700` passes on the original (boot, input, Lua); the guard blocks the in-session canary; `tools/routes/boot.txt` reaches the title menu.
+- **Next:** phase 4: extract text to `script/` with `tbl/jp.tbl`, control-code table, roundtrip tests (`encode(decode())`), pointer verification, and full text-range coverage (see `docs/re/text.md`). A new game asks name, birth date and blood type before the OP2 movie. Two reissues exist
   (SLPS-02783 Idea Factory Collection, SLPM-87120 SuperLite 1500), as listed by psxdatacenter.com.
 - **Open bugs:** none.
-- **Shortcuts to replace:** `tools/build.py` only copies the dump until phase 3 puts the mkpsxiso repack there.
+- **Shortcuts to replace:** none.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run, needs window focus; scripted input works). Dump hash not compared with Redump.
 - **Waiting on the user:** nothing blocking. Question: OP2 (voiced, Japanese subtitles burned in), OP3, OP1 and ED
   need re-encoded movie frames for English, so the patch would carry re-encoded game footage (tens to ~200 MB).

@@ -21,9 +21,14 @@ hard-coded LBA seen, not proven).
 
 ## Archives (`*.DAT`)
 
-**Verified** (`python -X utf8 tools/mcw.py`: all six end exactly at end of file): two 20000-byte tables of
-`(u16 id, u16 sectors)`, 0xFFFF = empty (SBAT tables are followed by 0x3F filler); entries are stored from sector 20
-in table order, sector-padded. Textures inside are standard TIMs (`tools/tim.py`).
+**Verified** (`python -X utf8 tools/mcw.py` and `tests/test_identity.py`: all six end exactly at end of file and
+roundtrip byte-identically via `mcw.unpack` / `mcw.pack`): 20-sector (40960-byte) header:
+
+- `0x0000..0x4E20` (20000 B): 5000 `(u16 id, u16 sectors)` entries, unused slots filled with `0xFFFF`.
+- `0x4E20..0x9C40` (20000 B): `0x00` filler in `M_*.DAT`, `0xFF` filler in `SBAT*.DAT`.
+- `0x9C40..0xA000` (960 B): copy of table bytes `0..960` in `M_*.DAT`, `0x3F` (`?`) filler in `SBAT*.DAT`.
+
+Entries are stored from sector 20 in table order, sector-padded. Textures inside are standard TIMs (`tools/tim.py`).
 
 ## Free space
 
