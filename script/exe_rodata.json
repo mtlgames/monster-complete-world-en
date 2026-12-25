@@ -286,7 +286,7 @@
   "ram": "0x800103e8",
   "group": "exe_rodata",
   "jp": "　２９　３０",
-  "en": "",
+  "en": "　　２９　　３０",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -296,7 +296,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

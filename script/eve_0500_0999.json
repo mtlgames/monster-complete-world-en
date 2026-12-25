@@ -2668,7 +2668,7 @@
   "off": "0xe8",
   "group": "eve_dialogue",
   "jp": "後悔するなよ・・",
-  "en": "Don't regret it...",
+  "en": "Don't blame me later...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -4446,7 +4446,7 @@
   "off": "0x78",
   "group": "eve_dialogue",
   "jp": "なんでいきなり蒸発したんだよ・・{nl}母ちゃん泣いてたぞ・・",
-  "en": "Why did you up and vanish on us?{nl}Mom was crying, you know...",
+  "en": "Why did you up and vanish on us?{nl}Mommy was crying, you know...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -10802,7 +10802,7 @@
   "off": "0x33",
   "group": "eve_dialogue",
   "jp": "なんと？！",
-  "en": "What's this?!",
+  "en": "What's this!?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11530,7 +11530,7 @@
   "off": "0x54",
   "group": "eve_dialogue",
   "jp": "平均的だけどね・・",
-  "en": "They're pretty well-rounded, though...",
+  "en": "They're pretty average, though...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -13364,7 +13364,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "{c1}古代ダンジョン{c0}に入ったか？",
-  "en": "Been inside an {c1}ancient dungeon{c0} yet?",
+  "en": "Been inside the {c1}ancient dungeons{c0} yet?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -13378,7 +13378,7 @@
   "off": "0x29",
   "group": "eve_dialogue",
   "jp": "今、あのダンジョン{nl}いろいろと大変だって聞いてるぞ",
-  "en": "I hear there's all kinds of trouble{nl}in that dungeon right now.",
+  "en": "I hear there's all kinds of trouble{nl}in those dungeons right now.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -13392,7 +13392,7 @@
   "off": "0x62",
   "group": "eve_dialogue",
   "jp": "極悪なモンスターたちが{nl}支配しはじめてるとか・・",
-  "en": "Something about vicious monsters{nl}starting to take it over...",
+  "en": "Something about vicious monsters{nl}starting to take them over...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -16262,7 +16262,7 @@
   "off": "0x33",
   "group": "eve_dialogue",
   "jp": "その方が{c1}食べ物をあげて{c0}{nl}モンスターを仲間にしやすいからね",
-  "en": "That makes it easier to {c1}feed{c0} monsters{nl}and get them to join you.",
+  "en": "That makes it easier to {c1}give food{c0} to{nl}monsters and get them to join you.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -16458,7 +16458,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "やっぱりモンコン大会Ａランクの{nl}優勝ってのはひとつの名誉だよ！",
-  "en": "Winning an A-Rank MonCom tournament{nl}is an honor all by itself, you know!",
+  "en": "Winning an A-Rank MonCom Tournament{nl}is an honor all by itself, you know!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17578,7 +17578,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "わしは見たんじゃよっ！{nl}目の前に広がる{c1}砂の大地{c0}を！",
-  "en": "I saw it, I tell ye! A {c1}land of sand{c0}{nl}stretching out before my very eyes!",
+  "en": "I saw it, I tell you! A {c1}land of sand{c0}{nl}stretching out before my very eyes!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17606,7 +17606,7 @@
   "off": "0x4e",
   "group": "eve_dialogue",
   "jp": "ワシャ、まだボケとらん！{nl}馬鹿にするな、若造がっ！",
-  "en": "I ain't gone senile yet!{nl}Don't ye mock me, ye young whelp!",
+  "en": "I haven't gone senile yet!{nl}Don't you mock me, you young whelp!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19580,7 +19580,7 @@
   "off": "0xce",
   "group": "eve_dialogue",
   "jp": "敵に与えるダメージが多くなり{nl}{c1}大ダメージ{c0}もよく出すようになる",
-  "en": "Deals more damage to the enemy{nl}and lands {c1}big damage{c0} more often, too.",
+  "en": "Deals more damage to the enemy{nl}and scores {c1}big damage{c0} more often, too.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -22772,7 +22772,7 @@
   "off": "0x7d",
   "group": "eve_dialogue",
   "jp": "モンコン大会のはじまりです",
-  "en": "And with that, the MonCom tournament begins.",
+  "en": "And with that, the MonCom Tournament begins.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -23864,7 +23864,7 @@
   "off": "0x29b",
   "group": "eve_dialogue",
   "jp": "世界に散らばる謎のアイテム・・{nl}{c1}星石{c0}を集めることで紹介される特別な場所だ",
-  "en": "Special places unlocked by collecting{nl}{c1}star stones{c0}, mystery items found worldwide.",
+  "en": "Special places unlocked by {c1}star stones{c0},{nl}mystery items scattered over the world.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -24830,7 +24830,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "世界に散らばる謎のアイテム・・{nl}{c1}星石{c0}を集めることで紹介される特別な場所",
-  "en": "Special places unlocked by collecting{nl}{c1}star stones{c0}, mystery items found worldwide.",
+  "en": "Special places unlocked by {c1}star stones{c0},{nl}mystery items scattered over the world.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -25404,7 +25404,7 @@
   "off": "0x43",
   "group": "eve_dialogue",
   "jp": "世界とは並列に連なるもの・・",
-  "en": "Worlds, you see,{nl}lie side by side in a row...",
+  "en": "Worlds lie side by side{nl}in a row...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -25516,7 +25516,7 @@
   "off": "0x167",
   "group": "eve_dialogue",
   "jp": "メモリーカードに{nl}このゲームのデータがあると・・",
-  "en": "...when both of those memory cards{nl}hold data for this game...",
+  "en": "When both of those memory cards{nl}hold data for this game...",
   "max": null,
   "status": "done",
   "notes": ""

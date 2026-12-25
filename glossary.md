@@ -88,6 +88,8 @@ enforces them, and each batch's `build/terms_<batch>.txt` lists the ones it uses
 |---|---|---|---|---|
 | モンスターコンプリワールド | Monster Complete World / ＭｏｎＣｏｍ　Ｗｏｒｌｄ | | the game; the second form only as the title of the save on the console's memory card screen (14 full-width letters) | |
 | モンコン | MonCom | | short for Monster Complete; also in every compound | MonCon, Moncon, Moncom |
+| モンコン大会 | MonCom Tournament | | the movies and the lines about it | |
+| カイル | Kyle | | character in the movies and credits | |
 | モンコン技 | MonCom Skill | | | MonCom Move |
 | モンコン玉 | MonCom orb | | the balls that pay for MonCom Skills | |
 | モンコンズカン | MonCom Guide | | PocketStation | |

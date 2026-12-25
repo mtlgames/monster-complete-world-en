@@ -6,6 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 - Build:    `python -X utf8 tools/build.py`        -> `build/monster-complete-world_en.cue` + `.bin` (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Insert:   `python -X utf8 tools/insert_check.py` (phase 7: build, check, lint, no writes outside allowed disc ranges, polish ticked)
 - Smoke:    `python -X utf8 tools/sk.py emu.py build/monster-complete-world_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (cold boot to the title menu)
 - Warp:     `python -X utf8 tools/sk.py emu.py <cue> --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='dojo'" --frames 14000` (names: `tools/debug/scenes.tsv`; `ev_<block>` = any event; `docs/re/debug.md`). All states: `scene_states.py regen` as in `docs/status.json` phase 2. Never ask the user to play to a scene
 - Marker:   `python -X utf8 tools/build.py --marker` -> `build/marker.cue`, every text shows its number (`work/marker.json`: number -> string id). `--set ID=TEXT` tries one line

@@ -4320,7 +4320,7 @@
   "off": "0x19",
   "group": "eve_dialogue",
   "jp": "突然だけど勝負よ！",
-  "en": "I know it's sudden, but let's battleee!",
+  "en": "I know it's sudden, but let's fiiight!",
   "max": null,
   "status": "done",
   "notes": "speaker=13"
@@ -5790,7 +5790,7 @@
   "off": "0xbf",
   "group": "eve_dialogue",
   "jp": "じゃあ、ボクもう行くね",
-  "en": "Well, I'm gonna get going!",
+  "en": "Well, I'm gonna get going.",
   "max": null,
   "status": "done",
   "notes": "speaker=19"
@@ -10172,7 +10172,7 @@
   "off": "0x15",
   "group": "eve_dialogue",
   "jp": "胸くそ悪い・・{nl}俺は帰るぜ",
-  "en": "You make me sick...{nl}I'm going home.",
+  "en": "You make me sick...{nl}I am going back.",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -11180,7 +11180,7 @@
   "off": "0x57",
   "group": "eve_dialogue",
   "jp": "{var_s}で売ったげる！",
-  "en": "...and I'll sell it to ya for {var_s}!",
+  "en": "...and I'll sell it to you for {var_s}!",
   "max": null,
   "status": "done",
   "notes": "speaker=8"
@@ -11376,7 +11376,7 @@
   "off": "0x8",
   "group": "eve_dialogue",
   "jp": "テメェかよ！",
-  "en": "What, it's you?!",
+  "en": "What, it's you!?",
   "max": null,
   "status": "done",
   "notes": "speaker=10"
@@ -19202,7 +19202,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "に、兄ちゃん！{nl}兄ちゃんじゃないか！",
-  "en": "B-big bro!{nl}It's you, big bro!",
+  "en": "B-Big bro!{nl}It's you, big bro!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19538,7 +19538,7 @@
   "off": "0x1b",
   "group": "eve_dialogue",
   "jp": "いくぞ！",
-  "en": "Here I come!",
+  "en": "I'm comin' at ya!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20994,7 +20994,7 @@
   "off": "0x27",
   "group": "eve_dialogue",
   "jp": "さあ、カモン！",
-  "en": "Now, come on!",
+  "en": "Come on, baby!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -25026,7 +25026,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "オーゥ、{hero}か！{nl}ふふふふふふ・・",
-  "en": "Whoa, {hero}!{nl}Heh heh heh heh...",
+  "en": "Yooo, {hero}!{nl}Heh heh heh heh...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -25964,7 +25964,7 @@
   "off": "0x63",
   "group": "eve_dialogue",
   "jp": "ふふ、{nl}楽しくなりそうですね",
-  "en": "Hee hee.{nl}Sounds like this'll be fun!",
+  "en": "Heehee.{nl}Sounds like this'll be fun!",
   "max": null,
   "status": "done",
   "notes": ""

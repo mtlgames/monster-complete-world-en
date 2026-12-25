@@ -2,16 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check (not started). Last build: `build/monster-complete-world_en.cue`, cold-boot smoke ok (2026-12-26), all 32 debug scenes reached and looked at (2026-12-25, before the review fixes).
+- **Phase:** 8. QA in the emulator (not started). Last build: `build/monster-complete-world_en.cue`, cold-boot smoke ok (2026-12-26), all 32 debug scenes reached and looked at (2026-12-25, before the review fixes).
+- **Phase 7 done:** `tools/insert_check.py` (build, tests, lint, no writes outside allowed disc ranges, polish
+  ticked). Polish Minors applied; second-round story Minors waived, one Important overruled (see the verdict).
+  Phase 8 must look at the birthday picker's 29-30 row (`exe_000be8`, not seen in game since the change).
 - **Phase 6 review:** its 4 Important findings are fixed (OP3's subtitle and title times, the label rects that left Japanese pixels, Karasumaru's
   full name); its Minors are in `docs/polish.md`.
 - **Done:** phase 6: all 9,673 entries are in English (26 batch reviews, story pass over 11 chapters), the graphics
   (`gfx/labels.tsv`, `tools/gfx.py`) and the four movies (`gfx/movies.tsv`, `tools/movie.py`) are redrawn and part of
   the build. `tools/translation_done.py` checks all of it; the story verdicts it reads are in `work/` (not in git).
   Phases 0-5: setup, recon, debug warps, identity build, extraction, English text engine.
-- **Next:** phase 7: `romdiff.py`-style check that nothing outside the allowed files and ranges changes (the movies now
-  change too), the 64 Minors in `docs/polish.md` applied or waived (one shows on screen: `exe_000be8`, the 29-30 row of
-  the birthday picker, doesn't line up in 30-day months), then phase 8. A text change re-opens its story chapter:
+- **Next:** phase 8: tour in the emulator, contact sheets, visual-QA verdicts. A text change re-opens its story chapter:
   `batches.py chapters`, `qa_gate.py init`, `tools/review.py story`, `qa_gate.py verdict`.
 - **Open bugs:** none known.
 - **Shortcuts to replace:** `warp.lua` VIEW_TEXT cuts to the length of the original line; `build.py --set ID=TEXT` has no limit.

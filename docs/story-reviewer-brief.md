@@ -34,6 +34,10 @@ keep the codes and fit: at most two `{nl}`-separated lines of 45 letters in dial
 - Glued fragments were checked in the code: `<monster> rebels with <skill> on its own!`, `<hero>: <item> wanted`,
   `Whoa!! <monster>, a mutation!`, `Today: C, B, A rank tournaments are held`.
 
+- `eve_1040`-`eve_1046` are Karasumaru (俺/オレ, ヤツ, おまえ), not Jeda: terse and casual is right.
+- Stammer capitals, laughs (Hehe, Heehee) and drawn-out cries were polished once; report them only if they change
+  the meaning.
+
 ## Report (exactly this form)
 ### Issues
 #### Critical

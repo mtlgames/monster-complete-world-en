@@ -36,7 +36,7 @@
   "off": "0x3d",
   "group": "eve_dialogue",
   "jp": "だが、このネバーランドには・・",
-  "en": "But in this Neverland...",
+  "en": "But in this world of Neverland...",
   "max": null,
   "status": "done",
   "notes": "speaker=16"
@@ -2780,7 +2780,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "なあ・・",
-  "en": "Tell me...",
+  "en": "Hey...",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -2794,7 +2794,7 @@
   "off": "0x13",
   "group": "eve_dialogue",
   "jp": "精霊って{nl}どういった存在なんだろうな・・",
-  "en": "What manner of beings{nl}do you suppose the spirits are...?",
+  "en": "What kind of beings{nl}do you think spirits really are...?",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -2808,7 +2808,7 @@
   "off": "0x42",
   "group": "eve_dialogue",
   "jp": "まっ・・",
-  "en": "Ah, well...",
+  "en": "Well...",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -2822,7 +2822,7 @@
   "off": "0x4f",
   "group": "eve_dialogue",
   "jp": "こんなこと{nl}ここで考えててもしょうがないがな",
-  "en": "I suppose there is little use{nl}in pondering such things here.",
+  "en": "Guess there's no point{nl}thinking about that here.",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -9038,7 +9038,7 @@
   "off": "0x12b",
   "group": "eve_dialogue",
   "jp": "{c1}看病を選べばルーレットが始まる{c0}わ",
-  "en": "{c1}Choose Nurse, and a roulette starts{c0}, darling.",
+  "en": "{c1}Choose Nurse, and a roulette starts{c0}.",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -9080,7 +9080,7 @@
   "off": "0x1b0",
   "group": "eve_dialogue",
   "jp": "{c1}赤色で止まったら逆効果・・{c0}{nl}モンスターの体調はさらに悪くなっちゃうの",
-  "en": "{c1}Stop on red, and it backfires...{c0}{nl}Your monster will feel even worse, darling.",
+  "en": "{c1}Stop on red, and it backfires...{c0}{nl}Your monster will end up feeling even worse.",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -10032,7 +10032,7 @@
   "off": "0x5ec",
   "group": "eve_dialogue",
   "jp": "こんなもんだ！",
-  "en": "That's the lot!",
+  "en": "That's all of 'em!",
   "max": null,
   "status": "done",
   "notes": "speaker=10"
@@ -15128,7 +15128,7 @@
   "off": "0x2e8",
   "group": "eve_dialogue",
   "jp": "モンコンアリーナで会おう！",
-  "en": "See you at the MonCom Arena, baby!",
+  "en": "See you at the MonCom Arena!",
   "max": null,
   "status": "done",
   "notes": "speaker=2"
@@ -15296,7 +15296,7 @@
   "off": "0x1ef",
   "group": "eve_dialogue",
   "jp": "味方モンスターの{nl}レベルをあげる事を考えたほうがいいわ",
-  "en": "You'd do well to think about raising{nl}the levels of your own monsters, darling.",
+  "en": "You'd do well to think about raising{nl}the levels of your own monsters first.",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -15338,7 +15338,7 @@
   "off": "0x26c",
   "group": "eve_dialogue",
   "jp": "いいモンスターを手に入れたら{nl}途中でダンジョンから帰ることも必要よ",
-  "en": "If you get a good monster, sometimes you need{nl}to leave the dungeon partway, darling.",
+  "en": "If you get a good monster, sometimes you need{nl}to leave the dungeon partway, you know.",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -15422,7 +15422,7 @@
   "off": "0x1b",
   "group": "eve_dialogue",
   "jp": "・・あ、あれ？",
-  "en": "...H-Huh?",
+  "en": "...H-huh?",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15436,7 +15436,7 @@
   "off": "0x2e",
   "group": "eve_dialogue",
   "jp": "あ～～っ！{nl}す、スカラベが発動してるぅっ！",
-  "en": "Aaaah!{nl}M-My Scarab is going off!",
+  "en": "Aaaah!{nl}M-my Scarab is going off!",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15464,7 +15464,7 @@
   "off": "0x1b",
   "group": "eve_dialogue",
   "jp": "こ、この辺をホウキが{nl}飛んでいきませんでしたか？",
-  "en": "D-Did you happen to see{nl}a broom fly by around here?",
+  "en": "D-did you happen to see{nl}a broom fly by around here?",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15478,7 +15478,7 @@
   "off": "0x52",
   "group": "eve_dialogue",
   "jp": "ど、どこにいっちゃたのかしら・・",
-  "en": "Wh-Where could it have gone...?",
+  "en": "Wh-where could it have gone...?",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15548,7 +15548,7 @@
   "off": "0x3a",
   "group": "eve_dialogue",
   "jp": "・・しっ、失礼します！",
-  "en": "...P-Please excuse me!",
+  "en": "...P-please excuse me!",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15646,7 +15646,7 @@
   "off": "0x1d",
   "group": "eve_dialogue",
   "jp": "か、カゼ、{nl}ひいちゃったのかしら・・",
-  "en": "D-Did I...{nl}catch a cold, I wonder...?",
+  "en": "D-did I...{nl}catch a cold, I wonder...?",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15660,7 +15660,7 @@
   "off": "0x48",
   "group": "eve_dialogue",
   "jp": "め、目がぼやけて・・",
-  "en": "M-My eyes are going blurry...",
+  "en": "M-my eyes are going blurry...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15702,7 +15702,7 @@
   "off": "0x1b",
   "group": "eve_dialogue",
   "jp": "れ、{c1}レインボウ{c0}っていう技・・{nl}し、知っていますか？",
-  "en": "D-Do you know...{nl}a skill called {c1}Rainbow{c0}?",
+  "en": "D-do you know...{nl}a skill called {c1}Rainbow{c0}?",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15716,7 +15716,7 @@
   "off": "0x5c",
   "group": "eve_dialogue",
   "jp": "こ、この技は無属性以外の属性で{nl}それぞれ６連続攻撃をする技なんです・・",
-  "en": "I-It attacks six times in a row,{nl}once with every element except \"none\"...",
+  "en": "I-it attacks six times in a row,{nl}once with every element except \"none\"...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15730,7 +15730,7 @@
   "off": "0xa9",
   "group": "eve_dialogue",
   "jp": "な、なかなかキレイな技ですし、{nl}い、威力もスゴイですよ・・",
-  "en": "I-It's quite a pretty skill,{nl}and it's awfully powerful, too...",
+  "en": "I-it's quite a pretty skill,{nl}and it's awfully powerful, too...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15744,7 +15744,7 @@
   "off": "0xea",
   "group": "eve_dialogue",
   "jp": "く、{c1}クリネオ{c0}っていうモンスターが{nl}お、覚えるっていう話です・・",
-  "en": "Th-They say a monster called{nl}{c1}Clineo{c0} can learn it...",
+  "en": "Th-they say a monster called{nl}{c1}Clineo{c0} can learn it...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15758,7 +15758,7 @@
   "off": "0x137",
   "group": "eve_dialogue",
   "jp": "で、でもですね・・",
-  "en": "B-But, you see...",
+  "en": "B-but, you see...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15772,7 +15772,7 @@
   "off": "0x14e",
   "group": "eve_dialogue",
   "jp": "く、クリネオは{c1}ピク{c0}っていうモンスターの{nl}{c1}突然変異{c0}でしか手に入らないんです・・",
-  "en": "Y-You can only get Clineo when a{nl}monster called {c1}Piku{c0} happens to {c1}mutate{c0}...",
+  "en": "Y-you can only get Clineo when a{nl}monster called {c1}Piku{c0} happens to {c1}mutate{c0}...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15786,7 +15786,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "な、なんかこのごろ{nl}よく会うような気がしません？",
-  "en": "D-Doesn't it feel like we meet{nl}rather often these days?",
+  "en": "D-doesn't it feel like we meet{nl}rather often these days?",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15800,7 +15800,7 @@
   "off": "0x3d",
   "group": "eve_dialogue",
   "jp": "こ、この赤い糸の{nl}おまじないのおかげかな・・",
-  "en": "M-Maybe it's thanks to{nl}this red thread charm of mine...",
+  "en": "M-maybe it's thanks to{nl}this red thread charm of mine...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15828,7 +15828,7 @@
   "off": "0x1b",
   "group": "eve_dialogue",
   "jp": "・・あ、あれ？",
-  "en": "...H-Huh?",
+  "en": "...H-huh?",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15842,7 +15842,7 @@
   "off": "0x2e",
   "group": "eve_dialogue",
   "jp": "あ～～っ！{nl}す、スカラベが発動してるぅっ！",
-  "en": "Aaaah!{nl}M-My Scarab is going off!",
+  "en": "Aaaah!{nl}M-my Scarab is going off!",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15884,7 +15884,7 @@
   "off": "0x54",
   "group": "eve_shop_0",
   "jp": "あ、ありがとうございます{nl}わたし、感激です・・",
-  "en": "Th-Thank you very much.{nl}I'm so moved...",
+  "en": "Th-thank you very much.{nl}I'm so moved...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15912,7 +15912,7 @@
   "off": "0xb0",
   "group": "eve_shop_2",
   "jp": "お、お金が足りないみたいですね{nl}じゃ、じゃあまた今度の機会に・・",
-  "en": "Y-You seem to be short of money.{nl}Um, some other time, then...",
+  "en": "Y-you seem to be short of money.{nl}Um, some other time, then...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15926,7 +15926,7 @@
   "off": "0xf3",
   "group": "eve_shop_3",
   "jp": "に、荷物がいっぱいみたいですね{nl}じゃ、じゃあまた今度の機会に・・",
-  "en": "Y-Your bag seems to be full.{nl}Um, some other time, then...",
+  "en": "Y-your bag seems to be full.{nl}Um, some other time, then...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15954,7 +15954,7 @@
   "off": "0x1b",
   "group": "eve_dialogue",
   "jp": "わ、わたし、いま{nl}あ、ある魔道士の御方の弟子なんです",
-  "en": "R-Right now, I'm the apprentice{nl}of a certain great sorcerer.",
+  "en": "R-right now, I'm the apprentice{nl}of a certain great sorcerer.",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -25166,7 +25166,7 @@
   "off": "0x11",
   "group": "eve_dialogue",
   "jp": "{c1}古代遺跡{c0}の{nl}{c1}デーモン{c0}をやったのは・・",
-  "en": "The one who did in the {c1}Demon{c0}{nl}of the {c1}Ancient Ruins{c0}...",
+  "en": "The one who struck down the {c1}Demon{c0}{nl}of the {c1}Ancient Ruins{c0}...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -26818,7 +26818,7 @@
   "off": "0x11",
   "group": "eve_dialogue",
   "jp": "{c1}古代遺跡{c0}の{nl}{c1}デーモン{c0}をやったのは・・",
-  "en": "The one who did in the {c1}Demon{c0}{nl}of the {c1}Ancient Ruins{c0}...",
+  "en": "The one who struck down the {c1}Demon{c0}{nl}of the {c1}Ancient Ruins{c0}...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -27084,7 +27084,7 @@
   "off": "0x13",
   "group": "eve_dialogue",
   "jp": "{c1}古代遺跡{c0}の{nl}{c1}デーモン{c0}をやったのは・・",
-  "en": "The one who did in the {c1}Demon{c0}{nl}of the {c1}Ancient Ruins{c0}...",
+  "en": "The one who struck down the {c1}Demon{c0}{nl}of the {c1}Ancient Ruins{c0}...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -27280,7 +27280,7 @@
   "off": "0x11",
   "group": "eve_dialogue",
   "jp": "{c1}古代遺跡{c0}の{nl}{c1}デーモン{c0}をやったのは・・",
-  "en": "The one who did in the {c1}Demon{c0}{nl}of the {c1}Ancient Ruins{c0}...",
+  "en": "The one who struck down the {c1}Demon{c0}{nl}of the {c1}Ancient Ruins{c0}...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -29688,7 +29688,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "私の技がやぶれるとはーーっ！",
-  "en": "My technique has been beateeen!",
+  "en": "My technique has been defeaaated!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -31186,7 +31186,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "フフフ・・",
-  "en": "Haha...",
+  "en": "Hehe...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -32460,7 +32460,7 @@
   "off": "0xe9",
   "group": "eve_dialogue",
   "jp": "そして・・",
-  "en": "And then...",
+  "en": "And...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -32852,7 +32852,7 @@
   "off": "0xe8",
   "group": "eve_dialogue",
   "jp": "{c1}ジゴクノトサカ{c0}の親分に{nl}栄光あれーーーーッ！",
-  "en": "Glory to our big boss,{nl}{c1}Hell's Crest{c0}!",
+  "en": "Gloooory to our big boss,{nl}{c1}Hell's Crest{c0}!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -33188,7 +33188,7 @@
   "off": "0x11a",
   "group": "eve_dialogue",
   "jp": "モンコン大会で・・",
-  "en": "And at MonCom tournaments...",
+  "en": "And at MonCom Tournaments...",
   "max": null,
   "status": "done",
   "notes": ""
