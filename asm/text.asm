@@ -87,8 +87,69 @@ LINE_MAX    equ 272         ; last pen position that still draws
 .org 0x80085620
     jal  join_name
 
+.org 0x80072AC8             ; calendar: its month was one or two digit pictures and 月; now the month's name
+    nop
+.org 0x80072BDC
+    nop
+.org 0x80072C44
+    jal  month_name
+.org 0x80072C80             ; and its box: 64 px wide, 40 before
+    addiu a1,zero,-30
+.org 0x80072C8C
+    ori  a3,zero,64
+
+.org 0x800B5BA0             ; town: the day was one kanji tile and a picture of "ようび"; now three small letters
+    addiu a3,s0,-0x1C
+    jal  draw_weekday
+    lbu  a0,0(a2)
+    b    0x800B5C00
+    nop
+
 ; ---------------------------------------------------------------- code and data in the freed kanji font
 .org FREE
+
+; draw_weekday(a0 = day, 0 = Sunday, a3 = sprite placed at the left of the date's box)
+draw_weekday:
+    ori  v0,zero,8
+    sh   v0,8(a3)           ; the tile's size: 12x12 before
+    sh   v0,0xA(a3)
+    lh   a1,4(a3)
+    lh   a2,6(a3)
+    addiu a1,a1,12          ; 18 px of letters in the box's 42
+    addiu a2,a2,2
+    la   t0,weekday_names
+    sll  t1,a0,2
+    j    small_text
+    addu a0,t0,t1
+weekday_names:
+    .ascii "SUN",0,"MON",0,"TUE",0,"WED",0,"THU",0,"FRI",0,"SAT",0
+.align 4
+
+; month_name: text_open for the calendar's heading, with the name of the month on show
+month_name:
+    lh   t0,0x3CC(gp)       ; 0 = January
+    la   t1,month_names
+    sll  t0,t0,3
+    addu t0,t0,t1
+    lw   a1,0(t0)
+    j    0x80023BDC
+    lw   a3,4(t0)
+month_names:                ; name, x that centres it on the box
+    .word @@m1,-18, @@m2,-21, @@m3,-13, @@m4,-9, @@m5,-8, @@m6,-10
+    .word @@m7,-8, @@m8,-15, @@m9,-25, @@m10,-17, @@m11,-22, @@m12,-22
+@@m1: .asciiz "January"
+@@m2: .asciiz "February"
+@@m3: .asciiz "March"
+@@m4: .asciiz "April"
+@@m5: .asciiz "May"
+@@m6: .asciiz "June"
+@@m7: .asciiz "July"
+@@m8: .asciiz "August"
+@@m9: .asciiz "September"
+@@m10: .asciiz "October"
+@@m11: .asciiz "November"
+@@m12: .asciiz "December"
+.align 4
 
 ; join_name(a0 = first part, a1 = second part): strcat, with the second part's first letter made small
 join_name:

@@ -22,6 +22,23 @@ INK_TABLES = (0x80121090, 0x80121190)
 STRLEN = 0x800EB1FC
 UI_CODE = (0x80020000, 0x800E9D00)  # strlen callers in here lay text out; the ones after are string and memory code
 TOKEN = re.compile(r"\{\w+\}")
+# One Japanese string, two meanings: {id: {pointer's offset or the lui's: English there, None = asm/text.asm does it}}
+OTHER_USE = {
+    "exe_13e580": {0x633EC: None, 0x88764: b"/", 0x8890C: b"/"},  # Monday; calendar heading; "Held on: 1/4" (arena)
+    "exe_13e584": {0x88780: b"", 0x88928: b""},  # Sunday; the day after that slash
+    "exe_13e988": {0xBD7B4: b""},  # the slash of a date; "Best month: 5" in the album
+    # The shop builds アイテム + 買う, 売っている + アイテム + を + 買えます and so on: the whole line in one piece, the others empty
+    "exe_005ac8": {0x116A24: b""},
+    "exe_13e67c": {0x116A28: b"Buy Items"},
+    "exe_13e674": {0x116A2C: b"Sell Items"},
+    "exe_005abc": {0x116A34: b""},
+    "exe_005ab0": {0x116A38: b""},
+    "exe_13e670": {0x116A3C: b""},
+    "exe_005a9c": {0x116A40: b"Buy and sell items"},
+    "exe_005a88": {0x116A44: b"Hear about the items"},
+    "exe_005990": {0x116A84: b"Buy what the shop has"},
+    "exe_005984": {0x116A88: b"Sell what you carry"},
+}
 
 
 def encode(text, table, csv=False):
@@ -157,6 +174,15 @@ class Exe:
         off = int(e["off"], 16)
         old = self.original[off:self.original.index(b"\0", off)]
         sites = [(int(a, 16), int(b, 16)) for a, b in e["lui_refs"]]
+        ptrs = [int(p, 16) for p in e["ptrs"]]
+        for site, other in OTHER_USE.get(e["id"], {}).items():
+            pair = next((s for s in sites if s[0] == site), None)
+            assert pair or site in ptrs, f"{e['id']}: nothing points at it from {site:#x}"
+            sites, ptrs = [s for s in sites if s != pair], [p for p in ptrs if p != site]
+            if other is not None:
+                self.point(self.alloc(other + b"\0"), [] if pair else [site], [pair] if pair else [])
+        if e["id"] in OTHER_USE and not (sites or ptrs or e["gp_refs"]):
+            return  # every use has its own text
         found = []
         fixed = len(old) if e["gp_refs"] else None
         for _, lo in sites:
@@ -167,7 +193,7 @@ class Exe:
                     fixed = len(old)
                 else:
                     found.append(c)
-        if fixed is not None or not (sites or e["ptrs"]):
+        if fixed is not None or not (sites or ptrs):
             if len(raw) > len(old):
                 raise ValueError(f"{e['id']}: {len(raw)} bytes, only {len(old)} fit (string can't move)")
             # the game copies a fixed count: keep the length, NULs after the text
@@ -183,9 +209,11 @@ class Exe:
             return
         if raw not in self.pool:
             self.pool[raw] = self.alloc(raw + b"\0")
-        addr = self.pool[raw]
-        for p in e["ptrs"]:
-            self.word(int(p, 16), addr)
+        self.point(self.pool[raw], ptrs, sites)
+
+    def point(self, addr, ptrs, sites):
+        for p in ptrs:
+            self.word(p, addr)
         for hi, lo in sites:
             ori = dec(self.word(lo))[0] == 0x0D
             high = addr >> 16 if ori else (addr + 0x8000) >> 16

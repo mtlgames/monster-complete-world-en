@@ -64,7 +64,7 @@
   "off": "0xe4",
   "group": "eve_dialogue",
   "jp": "おてやわらかにお願いしまーす！",
-  "en": "Please be gentle with meee!",
+  "en": "Please go easy on meee!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -876,7 +876,7 @@
   "off": "0x63",
   "group": "eve_dialogue",
   "jp": "「サソリ団」第１０２条、第５項目！{nl}欲しがりません、勝つまでは！",
-  "en": "Scorpion Gang Article 102, Clause 5!{nl}\"We want for nothin' till we've won!\"",
+  "en": "Scorpion Gang Article 102, Clause 5!{nl}\"We ask for nothin' till we win!\"",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1772,7 +1772,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "ふぅ、凡人か・・",
-  "en": "Sigh, a commoner...",
+  "en": "*Sigh*... A commoner...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2150,7 +2150,7 @@
   "off": "0x2d",
   "group": "eve_dialogue",
   "jp": "うおおっ！{nl}俺は勝ち続けてやるぜ！",
-  "en": "Uoooh!{nl}I'm going to keep on winning!",
+  "en": "Whoaaah!{nl}I'm going to keep on winning!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2906,7 +2906,7 @@
   "off": "0x8e",
   "group": "eve_dialogue",
   "jp": "後悔という言葉を知らない{nl}エセ忍者が・・・・",
-  "en": "A sham ninja who doesn't know{nl}the word regret......",
+  "en": "A sham ninja who does not know{nl}the word regret...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3102,7 +3102,7 @@
   "off": "0x6d",
   "group": "eve_dialogue",
   "jp": "ふざけた奴だ{nl}着ぐるみを着て出場するとはな・・",
-  "en": "You must be joking.{nl}Entering in an animal costume...",
+  "en": "What a joke.{nl}Entering in an animal costume...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3144,7 +3144,7 @@
   "off": "0x10a",
   "group": "eve_dialogue",
   "jp": "僕のパパは偉いんだよ？{nl}あんたなんか屁でもないぞ！",
-  "en": "My Papa's important, you know?{nl}You're not even worth a fart to us!",
+  "en": "My Papa's important, you know?{nl}You're nothing at all to us!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3214,7 +3214,7 @@
   "off": "0x3e",
   "group": "eve_dialogue",
   "jp": "人魚とはまた{nl}珍しい奴が出てきたな",
-  "en": "A mermaid.{nl}They sent out a strange one.",
+  "en": "A mermaid.{nl}An unusual one stepped up.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3788,7 +3788,7 @@
   "off": "0x8c",
   "group": "eve_dialogue",
   "jp": "俺に宿った炎竜の力を前にして{nl}絶望にうなるがいいぜ、ヘヘッ",
-  "en": "Face the Flame Dragon's power inside me{nl}and groan in despair! Heheh!",
+  "en": "Face the Flame Dragon's power inside me{nl}and howl in despair! Heheh!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3844,7 +3844,7 @@
   "off": "0x4c",
   "group": "eve_dialogue",
   "jp": "あの～、今日はおてやわらかに{nl}お願いしま～す",
-  "en": "Ummm, please be gentle{nl}with me today, okaaay?",
+  "en": "Ummm, please go easy{nl}on me today, okaaay?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3872,7 +3872,7 @@
   "off": "0x9e",
   "group": "eve_dialogue",
   "jp": "・・おいおい{nl}俺と戦うってのはお前なのか？",
-  "en": "...Oh, come on.{nl}You're the one I'm fighting?",
+  "en": "...Give me a break.{nl}You're the one I'm fighting?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3928,7 +3928,7 @@
   "off": "0x31",
   "group": "eve_dialogue",
   "jp": "おいおい・・{nl}こんなお子様まで出てくるとはな",
-  "en": "Oh, come on...{nl}They even let little kids in now.",
+  "en": "Give me a break...{nl}They even let little kids in now.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3942,7 +3942,7 @@
   "off": "0x68",
   "group": "eve_dialogue",
   "jp": "ぶぅ、あなたは{nl}自己紹介も出来ませんの？",
-  "en": "Boo! Can you not even{nl}introduce yourself?",
+  "en": "Honestly! Can you not even{nl}introduce yourself?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3970,7 +3970,7 @@
   "off": "0xba",
   "group": "eve_dialogue",
   "jp": "ぶぅ、行儀の悪い人ね{nl}育ちが悪いのかしら？",
-  "en": "Boo, such dreadful manners!{nl}Were you poorly raised, I wonder?",
+  "en": "Really, such dreadful manners!{nl}Were you poorly raised, I wonder?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -4446,7 +4446,7 @@
   "off": "0x78",
   "group": "eve_dialogue",
   "jp": "なんでいきなり蒸発したんだよ・・{nl}母ちゃん泣いてたぞ・・",
-  "en": "Why'd you up and vanish on us?{nl}Mommy was crying, y'know...",
+  "en": "Why did you up and vanish on us?{nl}Mom was crying, you know...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -4698,7 +4698,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "{hero}さん・・・・",
-  "en": "{hero}-san......",
+  "en": "{hero}-san...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5146,7 +5146,7 @@
   "off": "0x51",
   "group": "eve_dialogue",
   "jp": "まあ、そういうところは{nl}気に入ってるんだけど・・",
-  "en": "Well, I do rather like{nl}that about you, but...",
+  "en": "Well, I do rather like{nl}that about you, though...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -5468,7 +5468,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "ぶぅ、またあなたですの？",
-  "en": "Boo, is it you again?",
+  "en": "Honestly, is it you again?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6084,7 +6084,7 @@
   "off": "0xc9",
   "group": "eve_dialogue",
   "jp": "さあ、ゴォトゥヘル！",
-  "en": "Now, go to hellll!",
+  "en": "Now, gooo to hell!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6406,7 +6406,7 @@
   "off": "0x61",
   "group": "eve_dialogue",
   "jp": "本気でいくケド{nl}悪く思わないでね",
-  "en": "I won't be holding back,{nl}but don't hold it against me, hm?",
+  "en": "I'm going all out,{nl}so don't hold it against me, hm?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6574,7 +6574,7 @@
   "off": "0x1f",
   "group": "eve_dialogue",
   "jp": "ひっひっひっ、{nl}借り物を返しますぞ・・",
-  "en": "Heh heh heh.{nl}I shall pay back what I owe you...",
+  "en": "Heh heh heh.{nl}I shall return what I borrowed...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6798,7 +6798,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "なんだ、嬢ちゃんか",
-  "en": "Oh. The little lady.",
+  "en": "What, just the little lady?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -6812,7 +6812,7 @@
   "off": "0x27",
   "group": "eve_dialogue",
   "jp": "ぶぅ！{nl}なんですの、その態度は！？",
-  "en": "Boo!{nl}What sort of attitude is that!?",
+  "en": "Honestly!{nl}What sort of attitude is that!?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7246,7 +7246,7 @@
   "off": "0x9f",
   "group": "eve_dialogue",
   "jp": "まあいい・・{nl}いくぞっ！",
-  "en": "Whatever...{nl}Here I come!",
+  "en": "No matter...{nl}Here I come!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7960,7 +7960,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "あら？{nl}その後、調子はどうですぅ？",
-  "en": "Oh?{nl}How've you been since thennn?",
+  "en": "Oh?{nl}How've you been since theeen?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7974,7 +7974,7 @@
   "off": "0x33",
   "group": "eve_dialogue",
   "jp": "好調だと思うぜ・・",
-  "en": "In good form, I'd say...",
+  "en": "In top form...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8618,7 +8618,7 @@
   "off": "0x67",
   "group": "eve_dialogue",
   "jp": "それじゃあグッバイ！",
-  "en": "Well then, goodbye!",
+  "en": "Later, then! Goodbye!",
   "max": null,
   "status": "done",
   "notes": "speaker=2"
@@ -8716,7 +8716,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "負けた・・ダス・・",
-  "en": "I lost... yessir...",
+  "en": "I do declare... I lost...",
   "max": null,
   "status": "done",
   "notes": "speaker=5"
@@ -9038,7 +9038,7 @@
   "off": "0x13",
   "group": "eve_dialogue",
   "jp": "やるな・・{nl}少々、見くびっていたようだ・・",
-  "en": "Not bad...{nl}I underestimated you somewhat...",
+  "en": "Not bad...{nl}I underestimated you.",
   "max": null,
   "status": "done",
   "notes": "speaker=11"
@@ -9052,7 +9052,7 @@
   "off": "0x44",
   "group": "eve_dialogue",
   "jp": "今度会ったら{nl}本気でいくからな",
-  "en": "Next time we meet,{nl}I will fight in earnest.",
+  "en": "Next time we meet...{nl}I will not hold back.",
   "max": null,
   "status": "done",
   "notes": "speaker=11"
@@ -9318,7 +9318,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "クッ・・",
-  "en": "Kuh...",
+  "en": "Ngh...",
   "max": null,
   "status": "done",
   "notes": "speaker=17"
@@ -10606,7 +10606,7 @@
   "off": "0x21",
   "group": "eve_dialogue",
   "jp": "なにしろ、将来性がある！",
-  "en": "It has a future ahead of it,{nl}that's what!",
+  "en": "It has a bright future ahead of it,{nl}that's what!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -10732,7 +10732,7 @@
   "off": "0x4e",
   "group": "eve_dialogue",
   "jp": "{c1}アリーナの優勝賞品{c0}なのじゃ！",
-  "en": "They're the {c1}arena's champion prize{c0}!",
+  "en": "They're the {c1}arena's championship prize{c0}!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11138,7 +11138,7 @@
   "off": "0x53",
   "group": "eve_dialogue",
   "jp": "通常は{c1}方向キーでモンコン技を選んで{nl}○ボタンで決定{c0}だが・・",
-  "en": "Normally, you {c1}pick a MonCom Skill with{nl}the D-Pad and confirm with ○{c0}...",
+  "en": "Normally, you {c1}pick a MonCom Skill with{nl}the D-Pad and confirm with the ○ button{c0}...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11208,7 +11208,7 @@
   "off": "0x53",
   "group": "eve_dialogue",
   "jp": "通常は{c1}方向キーでモンコン技を選んで{nl}○ボタンで決定{c0}だが・・",
-  "en": "Normally, you {c1}pick a MonCom Skill with{nl}the D-Pad and confirm with ○{c0}...",
+  "en": "Normally, you {c1}pick a MonCom Skill with{nl}the D-Pad and confirm with the ○ button{c0}...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11376,7 +11376,7 @@
   "off": "0x3f",
   "group": "eve_dialogue",
   "jp": "コイツは{c1}ステータス異常の病気時{c0}に{nl}{c1}進化アイテム{c0}を使うと・・",
-  "en": "If you use an {c1}evolution item{c0} on it{nl}while it has the {c1}status ailment sick{c0}...",
+  "en": "If you use an {c1}evolution item{c0} on it{nl}when it has the {c1}sick status ailment{c0}...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11404,7 +11404,7 @@
   "off": "0xad",
   "group": "eve_dialogue",
   "jp": "もっとも{c1}進化は{nl}レベルが２０なければ出来ない{c0}らしいが・・",
-  "en": "Mind you, they say {c1}it can't evolve{nl}unless it's at level 20{c0}...",
+  "en": "Mind you, they say {c1}it can't evolve{nl}unless it's at least level 20{c0}...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11530,7 +11530,7 @@
   "off": "0x54",
   "group": "eve_dialogue",
   "jp": "平均的だけどね・・",
-  "en": "It's all pretty average, though...",
+  "en": "They're pretty well-rounded, though...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -12790,7 +12790,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "オラオラオラァッ！{nl}テメェら遅えんだよっ！",
-  "en": "ORA ORA ORAAA!{nl}You clowns are too damn SLOW!",
+  "en": "C'MON, C'MON, C'MOOON!{nl}You clowns are too damn SLOW!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -13644,7 +13644,7 @@
   "off": "0x39",
   "group": "eve_dialogue",
   "jp": "あれはもはや職人芸だよ",
-  "en": "At that point, it's a craft.",
+  "en": "At that point, it's an art form.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14022,7 +14022,7 @@
   "off": "0xa3",
   "group": "eve_dialogue",
   "jp": "あくまでウワサだけどぉ・・",
-  "en": "It's only a devil of a rumor, but...",
+  "en": "It's strictly a rumor, buuut...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14232,7 +14232,7 @@
   "off": "0x9c",
   "group": "eve_dialogue",
   "jp": "限られてるけどねぇ・・",
-  "en": "pretty limited, you knowww...",
+  "en": "pretty limited, you knooow...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14568,7 +14568,7 @@
   "off": "0x13",
   "group": "eve_dialogue",
   "jp": "モンコン技を選んで{nl}Ｌ１、Ｒ１ボタンを押すと・・",
-  "en": "if you're picking a MonCom Skill{nl}and press the L1 or R1 Button...",
+  "en": "if you're picking a MonCom Skill{nl}and press the L1 or R1 button...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14610,7 +14610,7 @@
   "off": "0xa4",
   "group": "eve_dialogue",
   "jp": "前衛モンスターを盾にして{nl}後衛モンスターが無傷で技を使えるわ",
-  "en": "and your back row attacks unharmed,{nl}with the front row as a shield.",
+  "en": "and your back row uses skills unharmed,{nl}with the front row as a shield.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14792,7 +14792,7 @@
   "off": "0x13",
   "group": "eve_dialogue",
   "jp": "モンコン技を選んで{nl}Ｌ１、Ｒ１ボタンを押すと・・",
-  "en": "if you're picking a MonCom Skill{nl}and press the L1 or R1 Button...",
+  "en": "if you're picking a MonCom Skill{nl}and press the L1 or R1 button...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14834,7 +14834,7 @@
   "off": "0xa4",
   "group": "eve_dialogue",
   "jp": "前衛モンスターを盾にして{nl}後衛モンスターが無傷で技を使えるわ",
-  "en": "and your back row attacks unharmed,{nl}with the front row as a shield.",
+  "en": "and your back row uses skills unharmed,{nl}with the front row as a shield.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15352,7 +15352,7 @@
   "off": "0x17a",
   "group": "eve_dialogue",
   "jp": "・・の１つ！",
-  "en": "...Or one of them!",
+  "en": "...Well, one of them!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -15786,7 +15786,7 @@
   "off": "0xbc",
   "group": "eve_dialogue",
   "jp": "氷は氷属性が集中してるから{nl}火属性のモンスターを連れていけばいいね",
-  "en": "And ice is full of ice types,{nl}so just take fire monsters along, right?",
+  "en": "And ice dungeons are full of ice types,{nl}so just take fire monsters along, right?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -16402,7 +16402,7 @@
   "off": "0x5c",
   "group": "eve_dialogue",
   "jp": "ハジャセイケンって技があるみたいだけど・・",
-  "en": "There's supposed to be one called Haja Seiken...",
+  "en": "There's supposed to be one{nl}called Evil-Bane Sword...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -16444,7 +16444,7 @@
   "off": "0x8e",
   "group": "eve_dialogue",
   "jp": "ぐんゆうかっきょってカンジ？",
-  "en": "So it's, like, the age of the warring warlords?",
+  "en": "So it's, like, an age of rival warlords?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -16682,7 +16682,7 @@
   "off": "0x38",
   "group": "eve_dialogue",
   "jp": "何がいいかって{nl}それはヒ・ミ・ツ！",
-  "en": "What's so great about it?{nl}That's a se-cr-et!",
+  "en": "What's so great about it?{nl}That's a s-e-c-r-e-t!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17060,7 +17060,7 @@
   "off": "0x35",
   "group": "eve_dialogue",
   "jp": "いくら肉が好物だからって{nl}{c1}食べかけの肉{c0}とかあげても・・",
-  "en": "Even if its favorite is meat,{nl}if you hand it some {c1}half-eaten meat{c0}...",
+  "en": "Even if its favorite is meat,{nl}if you hand it {c1}Half-Eaten Meat{c0}...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17172,7 +17172,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "ルーレットで病気を{nl}治すなんて変かもしれないけど・・",
-  "en": "Curing sickness with a roulette{nl}might be a weird idea, but...",
+  "en": "Curing sickness with a roulette wheel{nl}might be a weird idea, but...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -17536,7 +17536,7 @@
   "off": "0xb1",
   "group": "eve_dialogue",
   "jp": "{c1}ゴブリン{c0}と{c1}コボルト{c0}が{nl}一緒に生息していることはあまりないが・・",
-  "en": "You don't often find {c1}Goblin{c0} and {c1}Kobold{c0}{nl}living in the same place...",
+  "en": "You don't often find a {c1}Goblin{c0} and a {c1}Kobold{c0}{nl}living in the same place...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19440,7 +19440,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "支援効果を使った{nl}{c1}守備陣形{c0}というものがある",
-  "en": "There is a thing called the {c1}Defensive{nl}Formation{c0}, which uses support effects.",
+  "en": "There's a setup called the {c1}Defensive{nl}Formation{c0} that uses support effects.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19524,7 +19524,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "支援効果を使った{nl}{c1}突撃陣形{c0}というものがある",
-  "en": "There is a thing called the {c1}Assault{nl}Formation{c0}, which uses support effects.",
+  "en": "There's a setup called the {c1}Assault{nl}Formation{c0} that uses support effects.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19580,7 +19580,7 @@
   "off": "0xce",
   "group": "eve_dialogue",
   "jp": "敵に与えるダメージが多くなり{nl}{c1}大ダメージ{c0}もよく出すようになる",
-  "en": "You'll deal more damage to the enemy{nl}and land {c1}big damage{c0} more often, too.",
+  "en": "Deals more damage to the enemy{nl}and lands {c1}big damage{c0} more often, too.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19636,7 +19636,7 @@
   "off": "0x39",
   "group": "eve_dialogue",
   "jp": "これは・・",
-  "en": "For this one...",
+  "en": "To do that...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19678,7 +19678,7 @@
   "off": "0xca",
   "group": "eve_dialogue",
   "jp": "敵にダメージを与える確率が高くなり、{nl}モンコン玉が３個入る確率が高くなる",
-  "en": "You're more likely to damage the enemy{nl}and more likely to get 3 MonCom orbs.",
+  "en": "Is more likely to damage the enemy{nl}and more likely to get 3 MonCom orbs.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19818,7 +19818,7 @@
   "off": "0x36",
   "group": "eve_dialogue",
   "jp": "すべての能力がアップするが{nl}特にＨＰ、コウゲキ、シュビ・・",
-  "en": "All of its abilities go up,{nl}but HP, Attack and Defense especially...",
+  "en": "All of its stats go up,{nl}but HP, Attack and Defense especially...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19986,7 +19986,7 @@
   "off": "0x35",
   "group": "eve_dialogue",
   "jp": "あの野郎、やるブヒ！",
-  "en": "That rascal's got some nerve, oink!",
+  "en": "That rascal knows his stuff, oink!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20910,7 +20910,7 @@
   "off": "0x3c",
   "group": "eve_dialogue",
   "jp": "{c1}入れ替え{c0}{nl}方向キー、△ボタン、□ボタンで選択",
-  "en": "{c1}Swap{c0}{nl}Choose with the D-Pad, △ and □",
+  "en": "{c1}Swap{c0}{nl}Choose with D-Pad, △ button and □ button",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20924,7 +20924,7 @@
   "off": "0x77",
   "group": "eve_dialogue",
   "jp": "{c1}防御{c0}{nl}２人対戦ルールにより使用不可",
-  "en": "{c1}Defend{c0}{nl}Not allowed in 2-player battles",
+  "en": "{c1}Defend{c0}{nl}Not allowed under 2-player battle rules",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20938,7 +20938,7 @@
   "off": "0xa8",
   "group": "eve_dialogue",
   "jp": "{c1}仲間にする{c0}{nl}２人対戦ルールにより使用不可",
-  "en": "{c1}Befriend{c0}{nl}Not allowed in 2-player battles",
+  "en": "{c1}Befriend{c0}{nl}Not allowed under 2-player battle rules",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20952,7 +20952,7 @@
   "off": "0xdf",
   "group": "eve_dialogue",
   "jp": "{c1}アイテム{c0}{nl}２人対戦ルールにより使用不可",
-  "en": "{c1}Items{c0}{nl}Not allowed in 2-player battles",
+  "en": "{c1}Items{c0}{nl}Not allowed under 2-player battle rules",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20966,7 +20966,7 @@
   "off": "0x114",
   "group": "eve_dialogue",
   "jp": "{c1}逃げる{c0}{nl}２人対戦ルールにより使用不可",
-  "en": "{c1}Run{c0}{nl}Not allowed in 2-player battles",
+  "en": "{c1}Run{c0}{nl}Not allowed under 2-player battle rules",
   "max": null,
   "status": "done",
   "notes": ""
@@ -23850,7 +23850,7 @@
   "off": "0x27c",
   "group": "eve_dialogue",
   "jp": "{c1}古代ダンジョン紹介{c0}",
-  "en": "{c1}Ancient Dungeon Introductions{c0}",
+  "en": "{c1}Ancient Dungeons{c0}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -23864,7 +23864,7 @@
   "off": "0x29b",
   "group": "eve_dialogue",
   "jp": "世界に散らばる謎のアイテム・・{nl}{c1}星石{c0}を集めることで紹介される特別な場所だ",
-  "en": "Mysterious items scattered over the world...{nl}Collect {c1}star stones{c0} to see these special places.",
+  "en": "Special places unlocked by collecting{nl}{c1}star stones{c0}, mystery items found worldwide.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -24354,7 +24354,7 @@
   "off": "0x209",
   "group": "eve_dialogue",
   "jp": "１発くらっただけで{nl}気持ちよ～くしてくれるぜ",
-  "en": "Just one hit from them{nl}will have you feeling reeeal nice.",
+  "en": "Just one hit from them{nl}will knock you out reeeal nice.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -24830,7 +24830,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "世界に散らばる謎のアイテム・・{nl}{c1}星石{c0}を集めることで紹介される特別な場所",
-  "en": "Mysterious items scattered over the world...{nl}Special places you see by collecting {c1}star stones{c0}.",
+  "en": "Special places unlocked by collecting{nl}{c1}star stones{c0}, mystery items found worldwide.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -25502,7 +25502,7 @@
   "off": "0x11e",
   "group": "eve_dialogue",
   "jp": "メモリーカード差込口１と{nl}メモリーカード差込口２にささっている・・",
-  "en": "When the memory cards inserted{nl}in memory card slot 1 and slot 2...",
+  "en": "Take the memory cards inserted in{nl}memory card slot 1 and slot 2...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -25516,7 +25516,7 @@
   "off": "0x167",
   "group": "eve_dialogue",
   "jp": "メモリーカードに{nl}このゲームのデータがあると・・",
-  "en": "...and both of those memory cards{nl}hold data for this game...",
+  "en": "...when both of those memory cards{nl}hold data for this game...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -25586,7 +25586,7 @@
   "off": "0x226",
   "group": "eve_dialogue",
   "jp": "メモリーカード差込口１と{nl}メモリーカード差込口２に・・",
-  "en": "Into memory card slot 1{nl}and memory card slot 2...",
+  "en": "In memory card slot 1{nl}and memory card slot 2...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -25754,7 +25754,7 @@
   "off": "0xac",
   "group": "eve_dialogue",
   "jp": "メモリーカード差込口１と{nl}メモリーカード差込口２にささっている・・",
-  "en": "When the memory cards inserted{nl}in memory card slot 1 and slot 2...",
+  "en": "Take the memory cards inserted{nl}in memory card slot 1 and slot 2...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -26314,7 +26314,7 @@
   "off": "0x1cc",
   "group": "eve_dialogue",
   "jp": "{c1}モンスターを{c0}オレに{c1}預けたら{c0}{nl}{c1}ダンジョンギルド{c0}へ{c1}セーブ{c0}をしに行くんだ",
-  "en": "Once you've {c1}left a monster{c0} with {c1}me{c0},{nl}go to the {c1}Dungeon Guild{c0} and {c1}save{c0}.",
+  "en": "Once you've {c1}left{c0} a {c1}monster{c0} with me,{nl}go to the {c1}Dungeon Guild{c0} and {c1}save{c0}.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -26384,7 +26384,7 @@
   "off": "0x2eb",
   "group": "eve_dialogue",
   "jp": "上書きセーブをすると預けて育てたデータが{nl}ムダになるから気をつけろよ",
-  "en": "...saving over the data wipes out{nl}all that raising, so be careful.",
+  "en": "...saving over the data wipes out{nl}all your work raising it, so be careful.",
   "max": null,
   "status": "done",
   "notes": ""

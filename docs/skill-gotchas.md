@@ -8,3 +8,9 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/platform-ps1.md`: an outline font style may pick ink by column (a 16-entry table per row): glyphs wider than the original lose their edge until the table is flattened.
 - `references/emulator-qa.md`: `emu.py --var OUT=...` clashes with the driver's own global and is refused; prefix script variables.
 - `references/graphics.md`: `ocr_jp.py` writes its tsv only at the end and prints nothing before; ~1800 PS1 textures took over 25 minutes.
+- `references/platform-ps1.md`: burned-in movie subtitles can be repainted without a video encoder: decode "BS" v3 frames, change only the macroblocks under the letters, keep the other coefficients, and fit the old sectors by raising the dead zone of the touched blocks (`tools/bs3.py`, `tools/movie.py` here).
+- `references/platform-ps1.md`: `dumpsxiso` unpacks STR files as 2336-byte sectors (sub-header included), and `mkpsxiso` writes their EDC again.
+- `references/pipeline.md`: compilers pool equal strings, so 月 can be "Monday" in a table and "month" in a date; list every pointer and lui of short strings before translating them.
+- `references/pipeline.md`: a worker of `multiprocessing.Pool` that raises SystemExit (sys.exit, some asserts' wrappers) hangs `imap` forever; raise ValueError.
+- `references/graphics.md`: a font's glyph for an accented or brush letter may be wider than its cell: gate every redrawn label on its rect, and look at each one zoomed.
+- `references/translation.md`: `qa_gate.py verdict` needs the story report's `### Assessment`; a chapter over ~90 KB sent to the review agent in one prompt gets its end skimmed, so send it in parts.

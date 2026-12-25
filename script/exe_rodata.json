@@ -191,7 +191,7 @@
   "ram": "0x80010320",
   "group": "exe_rodata",
   "jp": "誕生日を入れてください",
-  "en": "Enter your birthday",
+  "en": "Enter your birth day",
   "max": 23,
   "ptrs": [],
   "lui_refs": [
@@ -476,7 +476,7 @@
   "ram": "0x800104ac",
   "group": "exe_rodata",
   "jp": "{c1}クリア{c0}おめでとうございます{nl}{c1}ダンジョンギルド{c0}で{c1}セーブ{c0}しないと、{nl}{c1}クリアしたことにならない{c0}ので{nl}ご注意下さい",
-  "en": "Dungeon {c1}cleared{c0}! Well done!{nl}Please {c1}save{c0} at the {c1}Dungeon Guild{c0},{nl}or the dungeon {c1}will not count{nl}as cleared{c0}.",
+  "en": "Congratulations on your {c1}clear{c0}!{nl}{c1}Save{c0} at the {c1}Dungeon Guild{c0},{nl}or it {c1}won't count as cleared{c0}.{nl}Please note.",
   "max": 147,
   "ptrs": [],
   "lui_refs": [
@@ -1176,7 +1176,7 @@
   "ram": "0x80011df4",
   "group": "exe_rodata",
   "jp": "眠りから覚める",
-  "en": "Wakes a sleeper",
+  "en": "Cures sleep",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -1214,7 +1214,7 @@
   "ram": "0x80011e14",
   "group": "exe_rodata",
   "jp": "全異常を治す",
-  "en": "Cures any ailment",
+  "en": "Cures all ailments",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -1557,7 +1557,7 @@
   "ram": "0x800125a4",
   "group": "exe_rodata",
   "jp": "捕まえたと思ったが{nl}",
-  "en": "It looked caught, but{nl}",
+  "en": "It looked caught...{nl}",
   "max": 23,
   "ptrs": [],
   "lui_refs": [
@@ -1576,7 +1576,7 @@
   "ram": "0x800125bc",
   "group": "exe_rodata",
   "jp": "壷から出てしまった！",
-  "en": "it got out of the jar!",
+  "en": "Got out of the jar!",
   "max": 23,
   "ptrs": [],
   "lui_refs": [
@@ -1614,7 +1614,7 @@
   "ram": "0x800125ec",
   "group": "exe_rodata",
   "jp": "簡単に{nl}",
-  "en": "Easily{nl}",
+  "en": "Easy!{nl}",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -1633,7 +1633,7 @@
   "ram": "0x800125f8",
   "group": "exe_rodata",
   "jp": "捕まえる事ができた！",
-  "en": "caught the monster!",
+  "en": "Caught!",
   "max": 23,
   "ptrs": [],
   "lui_refs": [
@@ -2577,7 +2577,7 @@
   "ram": "0x80012c80",
   "group": "exe_rodata",
   "jp": "は反抗して",
-  "en": " rebels with",
+  "en": " rebels: ",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -3342,7 +3342,7 @@
   "ram": "0x80013ad0",
   "group": "exe_rodata",
   "jp": "先頭はカラには　できません",
-  "en": "The first place can't be empty",
+  "en": "The first slot can't be empty",
   "max": 27,
   "ptrs": [],
   "lui_refs": [
@@ -3479,7 +3479,7 @@
   "ram": "0x80013b6c",
   "group": "exe_rodata",
   "jp": "どちらを整理しますか？",
-  "en": "Arrange which one?",
+  "en": "Sort which one?",
   "max": 23,
   "ptrs": [],
   "lui_refs": [
@@ -4163,7 +4163,7 @@
   "ram": "0x80013fac",
   "group": "exe_rodata",
   "jp": "日にちを{c1}",
-  "en": "Move on to day{c1}",
+  "en": "Advance to {c1}",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -4708,7 +4708,7 @@
   "ram": "0x800143b8",
   "group": "exe_rodata",
   "jp": "ダンジョン",
-  "en": "The dungeon",
+  "en": "Dungeon",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -5827,7 +5827,7 @@
   "ram": "0x80014ae0",
   "group": "exe_rodata",
   "jp": "やめるのかい？",
-  "en": "Stopping?",
+  "en": "Quitting?",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -6233,7 +6233,7 @@
   "ram": "0x80014d1c",
   "group": "exe_rodata",
   "jp": "かわいがっとくぜっ！！",
-  "en": "I'll take good care of it!!",
+  "en": "I'll look after 'em good!!",
   "max": 23,
   "ptrs": [],
   "lui_refs": [
@@ -6271,7 +6271,7 @@
   "ram": "0x80014df4",
   "group": "exe_rodata",
   "jp": "預けるのをやめます",
-  "en": "Stop leaving a monster",
+  "en": "Don't leave a monster",
   "max": 19,
   "ptrs": [],
   "lui_refs": [
@@ -6713,7 +6713,7 @@
   "ram": "0x80015050",
   "group": "exe_rodata",
   "jp": "治療をやめます",
-  "en": "Stop the treatment",
+  "en": "Cancel treatment",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -6922,7 +6922,7 @@
   "ram": "0x8001510c",
   "group": "exe_rodata",
   "jp": "{nl}元気になりました！",
-  "en": "{nl}is healthy again!",
+  "en": "{nl}Healthy again!",
   "max": 23,
   "ptrs": [],
   "lui_refs": [
@@ -7040,7 +7040,7 @@
   "ram": "0x8001519c",
   "group": "exe_rodata",
   "jp": "Ｇで売る？",
-  "en": "G: sell it?",
+  "en": "G. Sell it?",
   "max": 11,
   "ptrs": [
    "0x116a80"
@@ -7072,7 +7072,7 @@
   "ram": "0x800151b4",
   "group": "exe_rodata",
   "jp": "そこには何も入っていないようじゃ",
-  "en": "Looks like there's nothing in there",
+  "en": "Ain't nothing in there, looks like",
   "max": 35,
   "ptrs": [
    "0x116a78"
@@ -7104,7 +7104,7 @@
   "ram": "0x800151e4",
   "group": "exe_rodata",
   "jp": "Ｇで買う？",
-  "en": "G: buy it?",
+  "en": "G. Buy it?",
   "max": 11,
   "ptrs": [
    "0x116a70"
@@ -7120,7 +7120,7 @@
   "ram": "0x800151f0",
   "group": "exe_rodata",
   "jp": "まいどありっ！",
-  "en": "Thank you!",
+  "en": "Much obliged!",
   "max": 15,
   "ptrs": [
    "0x116a6c"
@@ -7500,7 +7500,7 @@
   "ram": "0x80015430",
   "group": "exe_rodata",
   "jp": "大会の優勝者は",
-  "en": "The winner is",
+  "en": "The winner is ",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -7706,7 +7706,7 @@
   "ram": "0x800154e8",
   "group": "exe_rodata",
   "jp": "優勝賞品の星石{c1}",
-  "en": "Prize star stones: {c1}",
+  "en": "Star stone prize: {c1}",
   "max": 19,
   "ptrs": [],
   "lui_refs": [
@@ -7725,7 +7725,7 @@
   "ram": "0x800154fc",
   "group": "exe_rodata",
   "jp": "{c0}個もらいました！",
-  "en": "{c0} received!",
+  "en": "{c0}!",
   "max": 23,
   "ptrs": [],
   "lui_refs": [
@@ -7744,7 +7744,7 @@
   "ram": "0x80015514",
   "group": "exe_rodata",
   "jp": "今回の大会の結果で変化したリーダーの{nl}ポイントはこんな感じでごじゃいます",
-  "en": "And here is how each leader's points{nl}have changed, if I may shay sho",
+  "en": "Here is how each leader's points{nl}changed after the tournament",
   "max": 75,
   "ptrs": [],
   "lui_refs": [
@@ -7900,7 +7900,7 @@
   "ram": "0x80015614",
   "group": "exe_rodata",
   "jp": "年間総合ポイントの順位はこんな感じです",
-  "en": "Here are the yearly total points",
+  "en": "Yearly total points standings",
   "max": 39,
   "ptrs": [],
   "lui_refs": [
@@ -8016,7 +8016,7 @@
   "ram": "0x800156c0",
   "group": "exe_rodata",
   "jp": "{c1}Ｃ{c0}",
-  "en": "",
+  "en": "{c1}C{c0}",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -8026,7 +8026,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9022,7 +9022,7 @@
   "ram": "0x80015d28",
   "group": "exe_rodata",
   "jp": "モンコンパークを出ますか？",
-  "en": "Leave the MonCom Park?",
+  "en": "Leave MonCom Park?",
   "max": 27,
   "ptrs": [],
   "lui_refs": [
@@ -9911,7 +9911,7 @@
   "ram": "0x8001801c",
   "group": "exe_rodata",
   "jp": "小さく蹴る{nl}大きく蹴る{nl}適当に蹴る",
-  "en": "Small Kick{nl}Big Kick{nl}Any Kick",
+  "en": "Small Kick{nl}Big Kick{nl}Casual Kick",
   "max": 39,
   "ptrs": [],
   "lui_refs": [
@@ -10115,7 +10115,7 @@
   "ram": "0x80018154",
   "group": "exe_rodata",
   "jp": "食事をあげて　空腹を癒します",
-  "en": "Feed it, so it won't be hungry",
+  "en": "Feed it to ease its hunger",
   "max": 31,
   "ptrs": [],
   "lui_refs": [
@@ -10902,7 +10902,7 @@
   "ram": "0x80018a74",
   "group": "exe_rodata",
   "jp": "前衛にモンスターがいないと{nl}１番前にいるモンスターが前衛になります",
-  "en": "If there is no monster in the front{nl}row, the foremost one moves up to it",
+  "en": "With no monster in the front row,{nl}the first one moves to the front",
   "max": 71,
   "ptrs": [],
   "lui_refs": [
@@ -10990,7 +10990,7 @@
   "ram": "0x80018b20",
   "group": "exe_rodata",
   "jp": "{nl}ランク：",
-  "en": "{nl}Rank:",
+  "en": "{nl}Rank: ",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -11047,7 +11047,7 @@
   "ram": "0x80018b6c",
   "group": "exe_rodata",
   "jp": "支援効果：",
-  "en": "Support:",
+  "en": "Support: ",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -11598,7 +11598,7 @@
   "ram": "0x80018d70",
   "group": "exe_rodata",
   "jp": "{nl}支援効果：",
-  "en": "{nl}Support:",
+  "en": "{nl}Support: ",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -11940,7 +11940,7 @@
   "ram": "0x80019030",
   "group": "exe_rodata",
   "jp": "を封印して、{nl}",
-  "en": " is sealed.{nl}",
+  "en": ": seal it,{nl}",
   "max": 19,
   "ptrs": [],
   "lui_refs": [
@@ -12267,7 +12267,7 @@
   "ram": "0x8001920c",
   "group": "exe_rodata",
   "jp": "のＨＰが{nl}",
-  "en": "'s HP{nl}",
+  "en": " got{nl}",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -12286,7 +12286,7 @@
   "ram": "0x8001921c",
   "group": "exe_rodata",
   "jp": "回復した。",
-  "en": " restored.",
+  "en": " HP back.",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -12343,7 +12343,7 @@
   "ram": "0x8001925c",
   "group": "exe_rodata",
   "jp": "の石化が治った",
-  "en": "'s stone is gone",
+  "en": " is stone no more",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -12571,7 +12571,7 @@
   "ram": "0x80019368",
   "group": "exe_rodata",
   "jp": "光り輝く星石を手に入れた！{nl}古代ダンジョンヘの道が広がった！",
-  "en": "You obtained a shining star stone!{nl}The way to ancient dungeons grew!",
+  "en": "You obtained a shining star stone!{nl}Paths to ancient dungeons opened!",
   "max": 63,
   "ptrs": [],
   "lui_refs": [
@@ -12647,7 +12647,7 @@
   "ram": "0x800193dc",
   "group": "exe_rodata",
   "jp": "に突然変異した！",
-  "en": " by mutation!",
+  "en": " is a mutation!",
   "max": 19,
   "ptrs": [],
   "lui_refs": [
@@ -13865,7 +13865,7 @@
   "ram": "0x8001b59c",
   "group": "exe_rodata",
   "jp": "{nl}をおこないます{nl}○ボタンを押してください{nl}（Ｘボタンでキャンセル）",
-  "en": "{nl}will begin.{nl}Press the ○ button{nl}(× button: Cancel)",
+  "en": "{nl}Proceed?{nl}Press the ○ button{nl}(× button: Cancel)",
   "max": 75,
   "ptrs": [],
   "lui_refs": [

@@ -484,7 +484,7 @@
   "idx": 48,
   "group": "item_desc",
   "jp": "性別を変えるといわれる木の実{nl}レベルが２０以上ないと使えない",
-  "en": "A nut said to change a monster's sex.{nl}It only works at level 20 or higher.",
+  "en": "Fruit said to change a monster's sex.{nl}It only works at level 20 or higher.",
   "max": null,
   "status": "done",
   "notes": ";\t\t\t/*048,禁断の実*/"

@@ -82,7 +82,7 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "ぽるるの森",
-  "en": "Pororu Forest",
+  "en": "Poruru Forest",
   "max": 13,
   "status": "done",
   "notes": "orig_len=10"
@@ -1864,7 +1864,7 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "カクザ塔",
-  "en": "Kakuza Tower",
+  "en": "Sugar Tower",
   "max": 12,
   "status": "done",
   "notes": "orig_len=8"
@@ -2117,7 +2117,7 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "悶魂の森",
-  "en": "Anguished Soul Wood",
+  "en": "MonCom Soul Forest",
   "max": 12,
   "status": "done",
   "notes": "orig_len=8"
@@ -3569,9 +3569,9 @@
   "off": "0x4",
   "group": "map_name",
   "jp": "Ｇ－ＩＣＥ",
-  "en": "",
+  "en": "G-ICE",
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "orig_len=10"
  },
  {

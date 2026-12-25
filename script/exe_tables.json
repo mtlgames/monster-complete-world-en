@@ -4950,7 +4950,7 @@
   "ram": "0x8012f048",
   "group": "tbl_skills",
   "jp": "死天滅殺",
-  "en": "Death Annihilation",
+  "en": "Death from On High",
   "max": 16,
   "status": "done",
   "notes": "stride=0x1c cap=17"
@@ -5174,7 +5174,7 @@
   "ram": "0x8012f208",
   "group": "tbl_skills",
   "jp": "七孔噴血",
-  "en": "Seven-Hole Bleed",
+  "en": "Seven Holes Bleed",
   "max": 16,
   "status": "done",
   "notes": "stride=0x1c cap=17"
@@ -6322,7 +6322,7 @@
   "ram": "0x8012fbf2",
   "group": "tbl_teams_partner",
   "jp": "ブリリアント",
-  "en": "Brilliant",
+  "en": "Brilliant ",
   "max": 15,
   "status": "done",
   "notes": "stride=0x68 cap=16"
@@ -6378,7 +6378,7 @@
   "ram": "0x8012fc5a",
   "group": "tbl_teams_partner",
   "jp": "タロウ",
-  "en": "Taro",
+  "en": "-taro",
   "max": 15,
   "status": "done",
   "notes": "stride=0x68 cap=16"
@@ -6546,7 +6546,7 @@
   "ram": "0x8012fd92",
   "group": "tbl_teams_partner",
   "jp": "オウ",
-  "en": "King",
+  "en": " King",
   "max": 15,
   "status": "done",
   "notes": "stride=0x68 cap=16"
@@ -6770,7 +6770,7 @@
   "ram": "0x8012ff32",
   "group": "tbl_teams_partner",
   "jp": "ゴウ",
-  "en": "Go",
+  "en": "-go",
   "max": 15,
   "status": "done",
   "notes": "stride=0x68 cap=16"
@@ -6882,7 +6882,7 @@
   "ram": "0x80130002",
   "group": "tbl_teams_partner",
   "jp": "ホノオノ",
-  "en": "Blazing",
+  "en": "Blazing ",
   "max": 15,
   "status": "done",
   "notes": "stride=0x68 cap=16"
@@ -6994,7 +6994,7 @@
   "ram": "0x801300d2",
   "group": "tbl_teams_partner",
   "jp": "デリシャース",
-  "en": "Delish",
+  "en": "Delish ",
   "max": 15,
   "status": "done",
   "notes": "stride=0x68 cap=16"
@@ -7106,7 +7106,7 @@
   "ram": "0x801301a2",
   "group": "tbl_teams_partner",
   "jp": "……",
-  "en": "......",
+  "en": "...",
   "max": 15,
   "status": "done",
   "notes": "stride=0x68 cap=16"
@@ -7218,7 +7218,7 @@
   "ram": "0x80130272",
   "group": "tbl_teams_partner",
   "jp": "ヒショウ",
-  "en": "Soaring",
+  "en": "Soaring ",
   "max": 15,
   "status": "done",
   "notes": "stride=0x68 cap=16"
@@ -7414,7 +7414,7 @@
   "ram": "0x801307d9",
   "group": "tbl_announcer",
   "jp": "さすが今回の優勝候補っ！",
-  "en": "That's this year's favorite for you!",
+  "en": "That's the title favorite for you!",
   "max": 39,
   "status": "done",
   "notes": "stride=0x29 cap=40"
@@ -7848,7 +7848,7 @@
   "ram": "0x80130cd0",
   "group": "tbl_announcer",
   "jp": "神業としか言いようがないーーーーっ！",
-  "en": "It can only be the work of a gooood!",
+  "en": "It can only be called diviiine!",
   "max": 39,
   "status": "done",
   "notes": "stride=0x29 cap=40"

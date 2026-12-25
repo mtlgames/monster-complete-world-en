@@ -106,7 +106,7 @@
   "off": "0x54",
   "group": "eve_dialogue",
   "jp": "せっかく、探し出したのに{nl}何もできぬでごぢゃった",
-  "en": "I tracked it down at last,{nl}yet I could do nothing, that I could not...",
+  "en": "I tracked it down, yet I could not{nl}do a thing, that I could not.",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -176,7 +176,7 @@
   "off": "0x103",
   "group": "eve_dialogue",
   "jp": "あんな怖いモンスターは{nl}もうコリゴリでごぢゃるな・・",
-  "en": "This humble ninja has had quite enough{nl}of scary monsters like that, that I have...",
+  "en": "I have had quite enough{nl}of scary monsters like that, that I have...",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -204,7 +204,7 @@
   "off": "0x13",
   "group": "eve_dialogue",
   "jp": "キミは{nl}この世界のことを詳しく説明できるかい？",
-  "en": "Hey, could you explain{nl}all about this world to me, baby?",
+  "en": "Hey, can you explain{nl}all about this world, baby?",
   "max": null,
   "status": "done",
   "notes": "speaker=2"
@@ -232,7 +232,7 @@
   "off": "0x65",
   "group": "eve_dialogue",
   "jp": "そうか・・{nl}知っていたか・・",
-  "en": "I see...{nl}So you knew already...",
+  "en": "Right...{nl}Guess you already knew...",
   "max": null,
   "status": "done",
   "notes": "speaker=2"
@@ -316,7 +316,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "早くしないと{nl}手遅れになってしまうわ・・",
-  "en": "If we don't hurry,{nl}it will be too late...",
+  "en": "If I don't hurry,{nl}it will be too late...",
   "max": null,
   "status": "done",
   "notes": "speaker=20"
@@ -680,7 +680,7 @@
   "off": "0x19",
   "group": "eve_dialogue",
   "jp": "フゥ・・",
-  "en": "Phew...",
+  "en": "*Sigh*...",
   "max": null,
   "status": "done",
   "notes": "speaker=2"
@@ -1170,7 +1170,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "おやっ？",
-  "en": "Oh my?",
+  "en": "Ooh?",
   "max": null,
   "status": "done",
   "notes": "speaker=13"
@@ -1898,7 +1898,7 @@
   "off": "0x8b",
   "group": "eve_dialogue",
   "jp": "オマエには{nl}ここで消えてもらうぜっ！",
-  "en": "You disappear. Right here!",
+  "en": "I will erase you. Right here!",
   "max": null,
   "status": "done",
   "notes": "speaker=11"
@@ -2136,7 +2136,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "{hero}か・・",
-  "en": "Yo, {hero}...",
+  "en": "It's you, {hero}...",
   "max": null,
   "status": "done",
   "notes": "speaker=17"
@@ -2234,7 +2234,7 @@
   "off": "0x7f",
   "group": "eve_dialogue",
   "jp": "いえ・・",
-  "en": "Oh, no...",
+  "en": "No, it's just...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -3004,7 +3004,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "{hero}か・・",
-  "en": "Yo, {hero}...",
+  "en": "It is you, {hero}...",
   "max": null,
   "status": "done",
   "notes": "speaker=11"
@@ -3200,7 +3200,7 @@
   "off": "0x58",
   "group": "eve_dialogue",
   "jp": "ふざけるな！",
-  "en": "Do not mock me!",
+  "en": "Like hell!",
   "max": null,
   "status": "done",
   "notes": "speaker=11"
@@ -3270,7 +3270,7 @@
   "off": "0x115",
   "group": "eve_dialogue",
   "jp": "うおおっ！",
-  "en": "Uoooh!",
+  "en": "Raaaagh!",
   "max": null,
   "status": "done",
   "notes": "speaker=11"
@@ -3340,7 +3340,7 @@
   "off": "0x48",
   "group": "eve_dialogue",
   "jp": "なぜオレ達が負けてしまうんだ",
-  "en": "Why do we lose?",
+  "en": "Why do we keep losing?",
   "max": null,
   "status": "done",
   "notes": "speaker=11"
@@ -3550,7 +3550,7 @@
   "off": "0x1d",
   "group": "eve_dialogue",
   "jp": "まさかこんなところに{nl}{c1}世界暦の謎{c0}があるとは思わなかった",
-  "en": "Never thought I'd find the {c1}Mystery{nl}of the World Calendar{c0} in a place like this.",
+  "en": "Never thought the {c1}Mystery of the{nl}World Calendar{c0} was in a place like this.",
   "max": null,
   "status": "done",
   "notes": "speaker=17"
@@ -3634,7 +3634,7 @@
   "off": "0x145",
   "group": "eve_dialogue",
   "jp": "今の{nl}オレ達の実力ではここまでが限界",
-  "en": "But as strong as we are now,{nl}this is as far as we go.",
+  "en": "With the strength we have now,{nl}this is as far as we go.",
   "max": null,
   "status": "done",
   "notes": "speaker=17"
@@ -3844,7 +3844,7 @@
   "off": "0x51",
   "group": "eve_dialogue",
   "jp": "えっ？",
-  "en": "Huh?",
+  "en": "Hm?",
   "max": null,
   "status": "done",
   "notes": "speaker=16"
@@ -4026,7 +4026,7 @@
   "off": "0x21",
   "group": "eve_dialogue",
   "jp": "{c1}世界暦の謎{c0}に・・",
-  "en": "In the {c1}Mystery of the World Calendar{c0}...",
+  "en": "The {c1}Mystery of the World Calendar{c0}, and...",
   "max": null,
   "status": "done",
   "notes": "speaker=14"
@@ -4180,7 +4180,7 @@
   "off": "0x4e",
   "group": "eve_dialogue",
   "jp": "え？",
-  "en": "Huh?",
+  "en": "Pardon?",
   "max": null,
   "status": "done",
   "notes": "speaker=14"
@@ -4376,7 +4376,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "{hero}か・・",
-  "en": "Yo, {hero}...",
+  "en": "Ah, {hero}...",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -4474,7 +4474,7 @@
   "off": "0x82",
   "group": "eve_dialogue",
   "jp": "伝説の竜・・{nl}{c1}ダブルエックス{c0}に会えるかもしれませんね",
-  "en": "...we may simply get to meet {c1}Double X{c0}...{nl}the dragon of legend!",
+  "en": "...we might even meet {c1}Double X{c0},{nl}the dragon of legend!",
   "max": null,
   "status": "done",
   "notes": "speaker=14"
@@ -4726,7 +4726,7 @@
   "off": "0x6e",
   "group": "eve_dialogue",
   "jp": "どうやら、このダンジョン・・{nl}ちょっと私には早すぎたようです",
-  "en": "It would seem this dungeon...{nl}was simply a bit too soon for me.",
+  "en": "It would seem I am simply{nl}not ready for this dungeon yet.",
   "max": null,
   "status": "done",
   "notes": "speaker=14"
@@ -4922,7 +4922,7 @@
   "off": "0x19",
   "group": "eve_dialogue",
   "jp": "はぁ・・",
-  "en": "Haah...",
+  "en": "*Sigh*...",
   "max": null,
   "status": "done",
   "notes": "speaker=0"
@@ -5020,7 +5020,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "{hero}か・・",
-  "en": "Yo, {hero}...",
+  "en": "Ah, {hero}...",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -5202,7 +5202,7 @@
   "off": "0x137",
   "group": "eve_dialogue",
   "jp": "長い付き合いになるんだからな・・",
-  "en": "We shall be acquainted{nl}for a long time to come, after all...",
+  "en": "We shall be dealing with each other{nl}for a long time to come, after all...",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -5986,7 +5986,7 @@
   "off": "0x90",
   "group": "eve_dialogue",
   "jp": "あっ、そうそう・・",
-  "en": "Oh yeah, that's right...",
+  "en": "Oh, that reminds me...",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -6112,7 +6112,7 @@
   "off": "0xe6",
   "group": "eve_dialogue",
   "jp": "あっ、そうそう・・",
-  "en": "Oh yeah, that's right...",
+  "en": "Ah, that reminds me...",
   "max": null,
   "status": "done",
   "notes": "speaker=16"
@@ -6280,7 +6280,7 @@
   "off": "0x141",
   "group": "eve_dialogue",
   "jp": "これはあくまでオマケなんだからね！",
-  "en": "This is only a bonus, okaaay?",
+  "en": "This is oooonly a bonus, got it!",
   "max": null,
   "status": "done",
   "notes": "speaker=8"
@@ -6546,7 +6546,7 @@
   "off": "0x18a",
   "group": "eve_dialogue",
   "jp": "あっ、そうそう・・",
-  "en": "Oh yeah, that's right...",
+  "en": "Oh, that reminds me...",
   "max": null,
   "status": "done",
   "notes": "speaker=20"
@@ -7652,7 +7652,7 @@
   "off": "0x9d",
   "group": "eve_dialogue",
   "jp": "もう１回言うよ？",
-  "en": "Want me to say it one more time?",
+  "en": "I'll say it one more time, okay?",
   "max": null,
   "status": "done",
   "notes": "speaker=19"
@@ -7792,7 +7792,7 @@
   "off": "0x2a7",
   "group": "eve_dialogue",
   "jp": "それが突然変異なのかもしれないね",
-  "en": "Maybe that's what it is to mutate.",
+  "en": "Maybe that's what mutation really is.",
   "max": null,
   "status": "done",
   "notes": "speaker=19"
@@ -7820,7 +7820,7 @@
   "off": "0x317",
   "group": "eve_dialogue",
   "jp": "セーブをこまめに行うといいよ",
-  "en": "...you should save a whole lot!",
+  "en": "...you should save often!",
   "max": null,
   "status": "done",
   "notes": "speaker=19"
@@ -8086,7 +8086,7 @@
   "off": "0x1bb",
   "group": "eve_dialogue",
   "jp": "もちろん{c1}得意月は戦闘に大きく影響する{c0}ダス",
-  "en": "And of course, {c1}the best month{nl}makes a big difference in battle{c0}, yessir.",
+  "en": "Of course, {c1}the best month{nl}makes a big difference in battle{c0}, yessir.",
   "max": null,
   "status": "done",
   "notes": "speaker=5"
@@ -8254,7 +8254,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "拙者はモンスターとの{c1}コミュニケーション{c0}を{nl}説明するでごぢゃる",
-  "en": "This humble ninja shall explain how to{nl}{c1}communicate{c0} with monsters, that I shall!",
+  "en": "This humble ninja shall explain how to{nl}{c1}communicate{c0} with monsters, that he shall!",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -8366,7 +8366,7 @@
   "off": "0x1c8",
   "group": "eve_dialogue",
   "jp": "相手を選んで○ボタンを押せば{nl}{c1}コミュニケーション{c0}の始まりでごぢゃる",
-  "en": "Then pick one and press the ○ button to{nl}begin to {c1}communicate{c0}, that you will!",
+  "en": "Pick one and press the ○ button, and{nl}{c1}communication{c0} begins, that it does!",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -8408,7 +8408,7 @@
   "off": "0x25b",
   "group": "eve_dialogue",
   "jp": "コミュニケーション画面では{nl}{c1}右下にある表に注目{c0}するでごぢゃる",
-  "en": "On the Communicate screen, {c1}look closely{nl}at the chart in the bottom right{c0}, that you must!",
+  "en": "On the Communicate screen, you must {c1}look at{nl}the bottom-right chart{c0}, that you must!",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -8422,7 +8422,7 @@
   "off": "0x2a6",
   "group": "eve_dialogue",
   "jp": "{c1}空腹{c0}、{c1}病気{c0}、{c1}反抗{c0}の今の状態が{nl}それぞれ{c1}色によって表されている{c0}でごぢゃる",
-  "en": "The present state of {c1}hunger{c0}, {c1}sickness{c0} and{nl}{c1}rebellion{c0} is each {c1}shown by a color{c0}, that it is.",
+  "en": "Current {c1}hunger{c0}, {c1}sickness{c0} and {c1}rebellion{c0} are{nl}each {c1}shown by a color{c0}, that they are.",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -8576,7 +8576,7 @@
   "off": "0x52d",
   "group": "eve_dialogue",
   "jp": "聞いてみてはどうでごぢゃるか？",
-  "en": "Why not go and ask, hm?{nl}A fine plan, that it is!",
+  "en": "Why not go and ask?{nl}A fine plan, that it is!",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -9010,7 +9010,7 @@
   "off": "0xa7",
   "group": "eve_dialogue",
   "jp": "モンスターの{c1}病気は看病することで治せる{c0}の",
-  "en": "{c1}You can cure a monster's sickness{nl}by nursing it{c0}, you see.",
+  "en": "{c1}You can cure a monster's sickness{nl}by nursing it{c0}, mm-hm.",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -9136,7 +9136,7 @@
   "off": "0x264",
   "group": "eve_dialogue",
   "jp": "そう・・",
-  "en": "Yes...",
+  "en": "Oh, I see...",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -10690,7 +10690,7 @@
   "off": "0x23d",
   "group": "eve_dialogue",
   "jp": "モンスターはストレスがたまると{nl}病気や反抗のステータス異常になっちまう",
-  "en": "When stress builds up, a monster ends up{nl}with a status ailment: sick or rebellious.",
+  "en": "When stress builds up, a monster gets a{nl}status ailment: sickness or rebellion.",
   "max": null,
   "status": "done",
   "notes": "speaker=4"
@@ -10788,7 +10788,7 @@
   "off": "0x27",
   "group": "eve_dialogue",
   "jp": "私は{c1}モンスターの能力{c0}ぅ！{nl}各パラメーターについて説明するよぉ",
-  "en": "I'm gonna explain {c1}what monsters can dooo{c0}!{nl}Every single parameter, okaaay?",
+  "en": "I'm gonna explain {c1}monster abiliiities{c0}!{nl}Every single parameter, okaaay?",
   "max": null,
   "status": "done",
   "notes": "speaker=8"
@@ -11390,7 +11390,7 @@
   "off": "0x1df",
   "group": "eve_dialogue",
   "jp": "どんどんステージを進んでいくと{nl}いつかは右下の数字が赤く表示される",
-  "en": "Keep going and going through the stages, and{nl}someday that number's gonna show up in red!",
+  "en": "Keep going through the stages, and eventually{nl}that number's gonna show up in red!",
   "max": null,
   "status": "done",
   "notes": "speaker=19"
@@ -11684,7 +11684,7 @@
   "off": "0x2e0",
   "group": "eve_dialogue",
   "jp": "あとはやっていくうちに{nl}わかっていくと思うダス",
-  "en": "As for the rest, I reckon{nl}you'll pick it up as you go along.",
+  "en": "As for the rest, I imagine{nl}you'll pick it up as you go along.",
   "max": null,
   "status": "done",
   "notes": "speaker=5"
@@ -13910,7 +13910,7 @@
   "off": "0x27",
   "group": "eve_dialogue",
   "jp": "もう１回説明するダス",
-  "en": "I'll explain it one more time, yessir.",
+  "en": "I'll explain it one more time, I will.",
   "max": null,
   "status": "done",
   "notes": "speaker=5"
@@ -13924,7 +13924,7 @@
   "off": "0x40",
   "group": "eve_dialogue",
   "jp": "ここのダンジョンをクリアすれば{nl}次の{c1}旅立ちの遺跡{c0}に行けるダスよ",
-  "en": "Clear this dungeon here, and you can go on{nl}to the {c1}Ruins of Departure{c0} next, yessir.",
+  "en": "I do declare, clear this dungeon and you can{nl}go on to the {c1}Ruins of Departure{c0} next.",
   "max": null,
   "status": "done",
   "notes": "speaker=5"
@@ -14190,7 +14190,7 @@
   "off": "0x66",
   "group": "eve_dialogue",
   "jp": "つまりぃ！",
-  "en": "I meeean!",
+  "en": "That meeeans!",
   "max": null,
   "status": "done",
   "notes": "speaker=8"
@@ -14260,7 +14260,7 @@
   "off": "0x12b",
   "group": "eve_dialogue",
   "jp": "{c1}△ボタンでコマンド{c0}を開いてぇ・・{nl}{c1}フォーメーション{c0}を選ぶの！",
-  "en": "You open the {c1}commands with the △ button{c0}{nl}and choose {c1}Formation{c0}, okaaay?",
+  "en": "Open the {c1}commands with the △ button{c0}{nl}and choooose {c1}Formation{c0}!",
   "max": null,
   "status": "done",
   "notes": "speaker=8"
@@ -14666,7 +14666,7 @@
   "off": "0x17",
   "group": "eve_dialogue",
   "jp": "じ、自分の今の状態を知っていますか？",
-  "en": "D-do you know what condition you're in now?",
+  "en": "D-do you know your current status?",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -14680,7 +14680,7 @@
   "off": "0x40",
   "group": "eve_dialogue",
   "jp": "自分の今の状態は{nl}{c1}△ボタンでコマンドを開いて{c0}・・",
-  "en": "You can see your own condition{nl}if you {c1}open the commands with △{c0}...",
+  "en": "You can see your own status if you{nl}{c1}open the commands with the △ button{c0}...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -14918,7 +14918,7 @@
   "off": "0x18b",
   "group": "eve_dialogue",
   "jp": "それじゃ、モンコンアリーナで会おう",
-  "en": "Well, I'll see you at the MonCom Arena, peasant.",
+  "en": "See you at the MonCom Arena, then.",
   "max": null,
   "status": "done",
   "notes": "speaker=6"
@@ -14988,7 +14988,7 @@
   "off": "0x118",
   "group": "eve_dialogue",
   "jp": "一度{c1}マイホームに戻って{c0}{nl}{c1}モンスター編成{c0}でメンバーを入れ替えてくれ",
-  "en": "{c1}Head back to My Home{c0} and swap your members{nl}with {c1}Arrange Monsters{c0}, yeah?",
+  "en": "{c1}Head back to My Home{c0} and swap your members{nl}in {c1}Arrange Monsters{c0}, yeah?",
   "max": null,
   "status": "done",
   "notes": "speaker=2"
@@ -15254,7 +15254,7 @@
   "off": "0x136",
   "group": "eve_dialogue",
   "jp": "各ダンジョンには{nl}目安となる{c1}レベル{c0}が設定されているから・・",
-  "en": "Each dungeon has a {c1}level{c0} set for it{nl}as a guide, you see...",
+  "en": "Each dungeon has a {c1}level{c0} set for it{nl}as a guide...",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -15506,7 +15506,7 @@
   "off": "0x17",
   "group": "eve_dialogue",
   "jp": "ほえ・・",
-  "en": "Hweh...",
+  "en": "Uhh...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15562,7 +15562,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "ＺＺＺ・・",
-  "en": "ＺＺＺ...",
+  "en": "...zzz...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15576,7 +15576,7 @@
   "off": "0x15",
   "group": "eve_dialogue",
   "jp": "ＺＺＺＺ・・",
-  "en": "ＺＺＺＺ...",
+  "en": "...zzzz...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15590,7 +15590,7 @@
   "off": "0x26",
   "group": "eve_dialogue",
   "jp": "ＺＺＺＺＺ・・",
-  "en": "ＺＺＺＺＺ...",
+  "en": "...zzzzz...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -15716,7 +15716,7 @@
   "off": "0x5c",
   "group": "eve_dialogue",
   "jp": "こ、この技は無属性以外の属性で{nl}それぞれ６連続攻撃をする技なんです・・",
-  "en": "I-It attacks six times in a row,{nl}once with every element but none...",
+  "en": "I-It attacks six times in a row,{nl}once with every element except \"none\"...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -16024,7 +16024,7 @@
   "off": "0x6f",
   "group": "eve_dialogue",
   "jp": "オレは早くあいつを{nl}起こしてやらなきゃいけないのさ",
-  "en": "I've gotta hurry up{nl}and wake that girl, baby.",
+  "en": "I've gotta hurry up{nl}and wake her up, baby.",
   "max": null,
   "status": "done",
   "notes": "speaker=2"
@@ -16178,7 +16178,7 @@
   "off": "0x74",
   "group": "eve_dialogue",
   "jp": "防御力の高そうな相手に{nl}使うといいかもな",
-  "en": "Try 'em on any cat{nl}who looks tough to hurt.",
+  "en": "Try 'em on any foe{nl}with high Defense, baby.",
   "max": null,
   "status": "done",
   "notes": "speaker=2"
@@ -16444,7 +16444,7 @@
   "off": "0x25",
   "group": "eve_dialogue",
   "jp": "最近は{nl}塩しかなめてないでごぢゃるよ・・",
-  "en": "Of late I have had nothing{nl}but salt to lick, that I have not...",
+  "en": "Of late I have not had a thing{nl}but salt to lick, that I have not...",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -16486,7 +16486,7 @@
   "off": "0xf",
   "group": "eve_dialogue",
   "jp": "せ、拙者は{nl}なにも拾ってないでごぢゃるよ・・",
-  "en": "Th-This humble ninja{nl}has picked up nothing, that I have not...",
+  "en": "I-I have not picked up a thing,{nl}that I have not...",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -16542,7 +16542,7 @@
   "off": "0x8a",
   "group": "eve_dialogue",
   "jp": "どこへ隠れたのでごぢゃるか？{nl}隠すとタメにならないでごぢゃるよ！",
-  "en": "Where has he hidden? It will do you{nl}no good to cover for him, that it won't!",
+  "en": "Where is he hiding? Covering for him{nl}will not end well, that it will not!",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -16654,7 +16654,7 @@
   "off": "0x3e",
   "group": "eve_dialogue",
   "jp": "拙者はあの{nl}脳の中にゴミがつまったような男に！",
-  "en": "For that fellow whose brain{nl}is stuffed with garbage...!",
+  "en": "That fellow whose brain{nl}is stuffed with garbage...!",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -16696,7 +16696,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "今日は、あまりお金が{nl}落ちてないでごぢゃるな・・",
-  "en": "Not much money is lying{nl}about today, that there is not...",
+  "en": "There is not much money lying{nl}about today, that there is not...",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -16878,7 +16878,7 @@
   "off": "0x29",
   "group": "eve_dialogue",
   "jp": "拙者は厚さ０．５ミリで、直径３センチの{nl}ステーキなら食べたことがあるでごぢゃる",
-  "en": "I did once eat a steak 0.5 mm thick{nl}and 3 cm across, that I did.",
+  "en": "I once ate a steak half a millimeter thick{nl}and three centimeters wide, that I did.",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -16920,7 +16920,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "オラは{nl}バジリスクっていうモンスターは苦手だ",
-  "en": "Them monsters called Basilisk...{nl}I can't abide 'em.",
+  "en": "Them monsters called Basilisk...{nl}I just can't handle 'em.",
   "max": null,
   "status": "done",
   "notes": "speaker=4"
@@ -17606,7 +17606,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "注意するダス！",
-  "en": "Take care now, yessir!",
+  "en": "Be careful now, yessir!",
   "max": null,
   "status": "done",
   "notes": "speaker=5"
@@ -18502,7 +18502,7 @@
   "off": "0x21",
   "group": "eve_dialogue",
   "jp": "１日、８時間は寝ないとネ！",
-  "en": "One simply must sleep{nl}eight hours a day, hm?",
+  "en": "You've got to get eight hours{nl}of sleep a day, hm?",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -19006,7 +19006,7 @@
   "off": "0x6d",
   "group": "eve_shop_1",
   "jp": "今夜の２時ごろが楽しみですなぁ・・",
-  "en": "I look forward to about 2 o'clock tonight...",
+  "en": "I look forward to about 2 AM tonight...",
   "max": null,
   "status": "done",
   "notes": "speaker=9"
@@ -19230,7 +19230,7 @@
   "off": "0x38",
   "group": "eve_shop_1",
   "jp": "今夜の２時ごろが楽しみですなぁ・・",
-  "en": "I look forward to about 2 o'clock tonight...",
+  "en": "I look forward to about 2 AM tonight...",
   "max": null,
   "status": "done",
   "notes": "speaker=9"
@@ -19566,7 +19566,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "うぎゃあああああああああああああああ！？",
-  "en": "Ugyaaaaaaaaaaaaaaaaaaaaah!?",
+  "en": "Gyaaaaaaaaaaaaaaaaaaaaaah!?",
   "max": null,
   "status": "done",
   "notes": "speaker=10"
@@ -20378,7 +20378,7 @@
   "off": "0x27",
   "group": "eve_dialogue",
   "jp": "あなたは私に出会ってしまった・・",
-  "en": "You have gone and met me...",
+  "en": "And you have crossed paths with me...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20658,7 +20658,7 @@
   "off": "0x1b",
   "group": "eve_dialogue",
   "jp": "えぇい！{nl}皆のもの、であえ、であえ！",
-  "en": "Eeei!{nl}To arms, my men, to arms!",
+  "en": "Blast it!{nl}To arms, my men, to arms!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20798,7 +20798,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "オリがここのボスやっ！",
-  "en": "Oi'm the boss 'round 'ere!",
+  "en": "I'm the boss 'round here!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20812,7 +20812,7 @@
   "off": "0x1d",
   "group": "eve_dialogue",
   "jp": "いじめてやるでー！",
-  "en": "Oi'm gonna pick on ya good!",
+  "en": "I'm gonna pick on ya good!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -21302,7 +21302,7 @@
   "off": "0x68",
   "group": "eve_dialogue",
   "jp": "耳を澄まし声を聞け！",
-  "en": "Prick up your ears and heed its voice!",
+  "en": "Listen closely and heed its voice!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -21540,7 +21540,7 @@
   "off": "0x68",
   "group": "eve_dialogue",
   "jp": "耳を澄まし声を聞け！",
-  "en": "Prick up your ears and heed its voice!",
+  "en": "Listen closely and heed its voice!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -21722,7 +21722,7 @@
   "off": "0x27",
   "group": "eve_dialogue",
   "jp": "あなたは私に出会ってしまった・・",
-  "en": "You have gone and met me...",
+  "en": "And you have crossed paths with me...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -21974,7 +21974,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "カッター！",
-  "en": "Cutter!",
+  "en": "I woooon!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -22380,7 +22380,7 @@
   "off": "0x47",
   "group": "eve_dialogue",
   "jp": "私は他のザコ共とは違う・・",
-  "en": "I am not like the other small fry...",
+  "en": "I am nothing like those small fry...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -22464,7 +22464,7 @@
   "off": "0x49",
   "group": "eve_dialogue",
   "jp": "おまえ達がここで終わることもな・・",
-  "en": "And I know you will end here, too...",
+  "en": "I knew you would end here, too...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -22562,7 +22562,7 @@
   "off": "0x47",
   "group": "eve_dialogue",
   "jp": "次は{nl}オレをほめてはくれないか？",
-  "en": "Now, won't you{nl}praise me next?",
+  "en": "Won't you{nl}praise me next?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -22968,7 +22968,7 @@
   "off": "0x51",
   "group": "eve_dialogue",
   "jp": "うおおりゃっ！",
-  "en": "Uoooryah!",
+  "en": "Hyaaaah!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -24690,7 +24690,7 @@
   "off": "0x16a",
   "group": "eve_dialogue",
   "jp": "私を倒し{nl}わずかな希望を手に入れなさい",
-  "en": "Defeat me,{nl}and win yourselves a sliver of hope.",
+  "en": "Defeat me,{nl}and win yourself a sliver of hope.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -25124,7 +25124,7 @@
   "off": "0x2e",
   "group": "eve_dialogue",
   "jp": "ここで私と出会ってしまったことを{nl}死ぬほど後悔しながら・・",
-  "en": "Regretting to the death{nl}that you ever met me here...",
+  "en": "Regretting with your dying breath{nl}that you ever met me here...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -26034,7 +26034,7 @@
   "off": "0x69",
   "group": "eve_dialogue",
   "jp": "{c1}竜の祭壇{c0}のボス・・{nl}キサマに倒された{c1}ドラゴン{c0}だ・・",
-  "en": "The boss of the {c1}Dragon Altar{c0}...{nl}I am the {c1}Dragon{c0} you defeated...",
+  "en": "The boss of the {c1}Dragon Altar{c0}...{nl}The {c1}Dragon{c0} you defeated...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -26230,7 +26230,7 @@
   "off": "0xdb",
   "group": "eve_dialogue",
   "jp": "そのか弱き体に{nl}私の牙を刻みこむがよい！",
-  "en": "Let my fangs be carved{nl}into that frail body of yours!",
+  "en": "Let my fangs sink deep{nl}into that frail body of yours!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -26342,7 +26342,7 @@
   "off": "0xc9",
   "group": "eve_dialogue",
   "jp": "いま、悲しみに満ちた存在達が{nl}古代ダンジョンの隠されし財宝を使い・・",
-  "en": "Even now, beings filled with sorrow use{nl}the hidden treasure of the ancient dungeon...",
+  "en": "Even now, sorrowful beings are using{nl}the hidden treasure of the ancient dungeon...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -26384,7 +26384,7 @@
   "off": "0x15a",
   "group": "eve_dialogue",
   "jp": "彼等の悲しみを{nl}受け止められるのは・・",
-  "en": "The only one who can{nl}take in their sorrow...",
+  "en": "The only one who can{nl}embrace their sorrow...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -26524,7 +26524,7 @@
   "off": "0x2e",
   "group": "eve_dialogue",
   "jp": "にくたらしい顔してやがるぜ！",
-  "en": "That sure is one ugly mug you've got!",
+  "en": "What a punchable mug you've got!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -26622,7 +26622,7 @@
   "off": "0x15f",
   "group": "eve_dialogue",
   "jp": "来いよ！{nl}オラァ！！！！",
-  "en": "Bring it on!{nl}Oraaaaa!!!!",
+  "en": "Bring it on!{nl}Raaaaaah!!!!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -26916,7 +26916,7 @@
   "off": "0x9a",
   "group": "eve_dialogue",
   "jp": "だが、オレは他の{c1}４魔将{c0}とは違う！",
-  "en": "But I am not like the other{nl}{c1}Four Demon Generals{c0}!",
+  "en": "But I am not like the rest of{nl}the {c1}Four Demon Generals{c0}!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -27560,7 +27560,7 @@
   "off": "0x71",
   "group": "eve_dialogue",
   "jp": "ふふっ、{nl}{c1}ダブルエックス{c0}よ",
-  "en": "Heheh,{nl}oh, {c1}Double X{c0}...",
+  "en": "Heheh,{nl}O {c1}Double X{c0}...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -27798,7 +27798,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "む・・",
-  "en": "Mm...",
+  "en": "Ngh...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -27910,7 +27910,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "未熟者は・・{nl}私の方でしたか・・",
-  "en": "So the inexperienced one...{nl}was me all along...",
+  "en": "So the novice...{nl}was me all along...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -27994,7 +27994,7 @@
   "off": "0x13",
   "group": "eve_dialogue",
   "jp": "やっぱり？",
-  "en": "I knew it?",
+  "en": "It really is?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -28022,7 +28022,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "オレサマ、２バンメ",
-  "en": "Me number two.",
+  "en": "ME, NUMBER TWO.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -28036,7 +28036,7 @@
   "off": "0x19",
   "group": "eve_dialogue",
   "jp": "トテモ　クヤシイ",
-  "en": "Me very mad.",
+  "en": "ME VERY FRUSTRATED.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -28344,7 +28344,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "そうか・・",
-  "en": "I see, baby...",
+  "en": "I see...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -28834,7 +28834,7 @@
   "off": "0x2a",
   "group": "eve_dialogue",
   "jp": "この・・わ、私がっ！",
-  "en": "That I... th-that I, of all...!",
+  "en": "That I... th-that even I...!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -28918,7 +28918,7 @@
   "off": "0x45",
   "group": "eve_dialogue",
   "jp": "キサマにそれが果たせるかな・・",
-  "en": "I wonder if you can live up to it...",
+  "en": "I wonder if you can shoulder it...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -29100,7 +29100,7 @@
   "off": "0x45",
   "group": "eve_dialogue",
   "jp": "キサマにそれが果たせるかな・・",
-  "en": "I wonder if you can live up to it...",
+  "en": "I wonder if you can shoulder it...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -29156,7 +29156,7 @@
   "off": "0x2a",
   "group": "eve_dialogue",
   "jp": "この・・わ、私がっ！",
-  "en": "That I... th-that I, of all...!",
+  "en": "That I... th-that even I...!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -29492,7 +29492,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "そうか・・",
-  "en": "I see, baby...",
+  "en": "I see...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -29534,7 +29534,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "マケター！",
-  "en": "I'm cut dooown!",
+  "en": "I looooost!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -29716,7 +29716,7 @@
   "off": "0x3e",
   "group": "eve_dialogue",
   "jp": "こんなことがーーっ！",
-  "en": "How could thiiis!",
+  "en": "How could this beeee!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -30444,7 +30444,7 @@
   "off": "0x13",
   "group": "eve_dialogue",
   "jp": "はて？",
-  "en": "Now, then?",
+  "en": "Hmm?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -30458,7 +30458,7 @@
   "off": "0x1e",
   "group": "eve_dialogue",
   "jp": "ワシャ、今まで{nl}なにをしてたんじゃったろか？",
-  "en": "What was it I've been doing{nl}all this time, I wonder?",
+  "en": "Just what was I doing{nl}all this time, eh?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -30584,7 +30584,7 @@
   "off": "0xba",
   "group": "eve_dialogue",
   "jp": "ああ・・",
-  "en": "Aaah...",
+  "en": "Yeah...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -30710,7 +30710,7 @@
   "off": "0x2c",
   "group": "eve_dialogue",
   "jp": "ヒドイぞ！",
-  "en": "You'll be sorry!",
+  "en": "That's mean!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -31298,7 +31298,7 @@
   "off": "0x38",
   "group": "eve_dialogue",
   "jp": "認めん！{nl}断じて認めん！",
-  "en": "I will not allow it!{nl}I will never allow it!",
+  "en": "I will not accept it!{nl}I will never accept it!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -31690,7 +31690,7 @@
   "off": "0x26",
   "group": "eve_dialogue",
   "jp": "まさかこのオレが負けるとはなっ！",
-  "en": "To think that I, of all, would lose!",
+  "en": "To think that I myself would lose!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -31746,7 +31746,7 @@
   "off": "0xc0",
   "group": "eve_dialogue",
   "jp": "必ず成し遂げてくれるはずだ！",
-  "en": "And is sure to see it through!",
+  "en": "Is sure to see it through!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -31788,7 +31788,7 @@
   "off": "0x109",
   "group": "eve_dialogue",
   "jp": "生まれかわる・・",
-  "en": "And be reborn...",
+  "en": "It will be reborn...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -32376,7 +32376,7 @@
   "off": "0xf",
   "group": "eve_dialogue",
   "jp": "私は・・",
-  "en": "I am...",
+  "en": "I...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -32768,7 +32768,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "うごおおおっ！",
-  "en": "Ugoooooh!",
+  "en": "Gwaaaaah!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -33076,7 +33076,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "ウポォギャミィレヒュハーーッ！",
-  "en": "Upogyamyirehyuhaaaagh!",
+  "en": "Gwaaa-blargh-gyeeehaaagh!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -33160,7 +33160,7 @@
   "off": "0xd8",
   "group": "eve_dialogue",
   "jp": "その扉を開く鍵は{c1}星石{c0}にある・・・",
-  "en": "The key to its door is the {c1}star stone{c0}...",
+  "en": "The key to its door lies in {c1}star stones{c0}...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -33216,7 +33216,7 @@
   "off": "0x140",
   "group": "eve_dialogue",
   "jp": "手にはいるのだ・・",
-  "en": "Can be won...",
+  "en": "Can be found...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -33384,7 +33384,7 @@
   "off": "0x133",
   "group": "eve_dialogue",
   "jp": "そう・・",
-  "en": "Yes...",
+  "en": "See...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -33496,7 +33496,7 @@
   "off": "0x26d",
   "group": "eve_dialogue",
   "jp": "防御のことを忘れるなよ・・",
-  "en": "Don't you forget about defending...",
+  "en": "Don't you forget about Defend...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -33608,7 +33608,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "ウゴッ・・",
-  "en": "Ugoh...",
+  "en": "Urgh...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -33706,7 +33706,7 @@
   "off": "0xdb",
   "group": "eve_dialogue",
   "jp": "ガハッ！",
-  "en": "Gahah!",
+  "en": "Gah!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -33944,7 +33944,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "ウゴッ・・",
-  "en": "Ugoh...",
+  "en": "Urgh...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -34042,7 +34042,7 @@
   "off": "0xdb",
   "group": "eve_dialogue",
   "jp": "ガハッ！",
-  "en": "Gahah!",
+  "en": "Gah!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -34140,7 +34140,7 @@
   "off": "0xac",
   "group": "eve_dialogue",
   "jp": "そして・・",
-  "en": "And then...",
+  "en": "And now...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -34168,7 +34168,7 @@
   "off": "0xcc",
   "group": "eve_dialogue",
   "jp": "我らに残る希望は１人・・",
-  "en": "But one hope remains to us...",
+  "en": "Only one hope remains to us...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -34350,7 +34350,7 @@
   "off": "0x85",
   "group": "eve_dialogue",
   "jp": "恐怖で支配された者が{nl}はたしてどこまでキサマに従うかな？",
-  "en": "But how far will those ruled by terror{nl}truly follow you, I wonder?",
+  "en": "How far will those ruled by terror{nl}truly follow you, I wonder?",
   "max": null,
   "status": "done",
   "notes": ""

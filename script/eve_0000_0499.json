@@ -176,7 +176,7 @@
   "off": "0xe7",
   "group": "eve_dialogue",
   "jp": "そういうことだ{nl}それじゃあ、さらばっ！",
-  "en": "That's how it is.{nl}So, farewell!",
+  "en": "That's how it is.{nl}So long, baby!",
   "max": null,
   "status": "done",
   "notes": "speaker=2"
@@ -232,7 +232,7 @@
   "off": "0x6b",
   "group": "eve_dialogue",
   "jp": "免許皆伝の試験を受けるお金が{nl}貯まらないとやめられないでごぢゃる",
-  "en": "I cannot stop till I have saved the fee for{nl}the true master's exam, that I cannot!",
+  "en": "I cannot stop till I have saved the fee{nl}for the true master exam, that I cannot!",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -246,7 +246,7 @@
   "off": "0xb2",
   "group": "eve_dialogue",
   "jp": "でも、今日のノルマは達成したから{nl}さらばでごぢゃる！",
-  "en": "But I have met today's quota,{nl}so farewell, that I say!",
+  "en": "But I have met today's quota,{nl}so I bid you farewell, that I do!",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -484,7 +484,7 @@
   "off": "0x4e",
   "group": "eve_dialogue",
   "jp": "私は、またいろんな子達と{nl}お友達になったよぉ！",
-  "en": "I made friends with{nl}lots and lots more kiiids!",
+  "en": "I made friends with all kinds of{nl}little guys agaaain!",
   "max": null,
   "status": "done",
   "notes": "speaker=8"
@@ -624,7 +624,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "なんだ、オマエは！{nl}帰れ！",
-  "en": "Who are you?{nl}Go home!",
+  "en": "What do you want?{nl}Get lost!",
   "max": null,
   "status": "done",
   "notes": "speaker=11"
@@ -778,7 +778,7 @@
   "off": "0x78",
   "group": "eve_dialogue",
   "jp": "ＺＺＺ・・",
-  "en": "ＺＺＺ...",
+  "en": "...zzz...",
   "max": null,
   "status": "done",
   "notes": "speaker=13"
@@ -960,7 +960,7 @@
   "off": "0x3a",
   "group": "eve_dialogue",
   "jp": "おまえは・・{nl}元気でいいな・・",
-  "en": "You...{nl}You are so full of life. That is good...",
+  "en": "You...{nl}How nice, to be so full of life...",
   "max": null,
   "status": "done",
   "notes": "speaker=16"
@@ -2164,7 +2164,7 @@
   "off": "0xa9",
   "group": "eve_shop_1",
   "jp": "ひっひっひ、残念ですなぁ{nl}・・・・ノロワレロ・・・・",
-  "en": "Heh heh heh, what a pity.{nl}......A curse upon you......",
+  "en": "Heh heh heh, what a pity.{nl}...A curse upon you...",
   "max": null,
   "status": "done",
   "notes": "speaker=9"
@@ -2640,7 +2640,7 @@
   "off": "0x8",
   "group": "eve_dialogue",
   "jp": "あら、{hero}さん{nl}いいところで会いましたね",
-  "en": "Oh my, {hero}-san!{nl}What a perfect place to meet.",
+  "en": "Oh my, {hero}-san!{nl}What wonderful timing to meet you.",
   "max": null,
   "status": "done",
   "notes": "speaker=14"
@@ -2724,7 +2724,7 @@
   "off": "0xca",
   "group": "eve_shop_3",
   "jp": "荷物がいっぱいです{nl}また今度の機会ですね",
-  "en": "Your bags are simply full.{nl}Another time, then.",
+  "en": "Your bags are full, you see.{nl}Another time, then.",
   "max": null,
   "status": "done",
   "notes": "speaker=14"
@@ -3144,7 +3144,7 @@
   "off": "0x65",
   "group": "eve_shop_0",
   "jp": "今のうちに言っておくが・・{nl}売るなよ？",
-  "en": "Let me say this while I can...{nl}You are not to sell it, understood?",
+  "en": "Let me say this upfront...{nl}You are not to sell it, understood?",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -3438,7 +3438,7 @@
   "off": "0xd0",
   "group": "eve_choice",
   "jp": "いいですよ{nl}無理です",
-  "en": "Of course.{nl}Sorry, no.",
+  "en": "Of course{nl}Sorry, no",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -3494,7 +3494,7 @@
   "off": "0x1f",
   "group": "eve_dialogue",
   "jp": "ここであったが１００年目！{nl}勝負だっ！",
-  "en": "I've waited a hundred years for this!{nl}Let's battle!",
+  "en": "Your luck just ran out, baby!{nl}Let's battle!",
   "max": null,
   "status": "done",
   "notes": "speaker=2"
@@ -3536,7 +3536,7 @@
   "off": "0x3a",
   "group": "eve_dialogue",
   "jp": "ぜひとも拙者と戦ってくだされ！",
-  "en": "You simply must battle{nl}this humble ninja!",
+  "en": "I implore you, battle{nl}this humble ninja!",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -3550,7 +3550,7 @@
   "off": "0x5d",
   "group": "eve_choice",
   "jp": "いいよ{nl}いやだ",
-  "en": "Sure.{nl}No way.",
+  "en": "Sure{nl}No way",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -3620,7 +3620,7 @@
   "off": "0x40",
   "group": "eve_choice",
   "jp": "思うよ{nl}カエルじゃん",
-  "en": "I do.{nl}You're a frog.",
+  "en": "I do{nl}You're a frog",
   "max": null,
   "status": "done",
   "notes": "speaker=4"
@@ -4320,7 +4320,7 @@
   "off": "0x19",
   "group": "eve_dialogue",
   "jp": "突然だけど勝負よ！",
-  "en": "This is sudden, but let's battle!",
+  "en": "I know it's sudden, but let's battleee!",
   "max": null,
   "status": "done",
   "notes": "speaker=13"
@@ -4866,7 +4866,7 @@
   "off": "0x80",
   "group": "eve_dialogue",
   "jp": "今日は帰らせてもらいますね・・{nl}失礼しました・・",
-  "en": "I'll have to go home for today...{nl}Please excuse me...",
+  "en": "I'll have to head back for today...{nl}Please excuse me...",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -5356,7 +5356,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "{hero}？{nl}こんな所で探し物か？",
-  "en": "{hero}?{nl}Looking for something, here?",
+  "en": "{hero}?{nl}Looking for something here?",
   "max": null,
   "status": "done",
   "notes": "speaker=11"
@@ -5454,7 +5454,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "ＺＺＺ・・",
-  "en": "ＺＺＺ...",
+  "en": "...zzz...",
   "max": null,
   "status": "done",
   "notes": "speaker=13"
@@ -5496,7 +5496,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "ぶぅ・・{nl}今日はついてませんね～",
-  "en": "Boo...{nl}Luck is simply not with me today.",
+  "en": "Hmph...{nl}Luck is simply not with me today.",
   "max": null,
   "status": "done",
   "notes": "speaker=14"
@@ -5524,7 +5524,7 @@
   "off": "0x68",
   "group": "eve_dialogue",
   "jp": "ハァ・・{nl}今日はもう帰ろ・・",
-  "en": "Sigh...{nl}I shall just go home for today...",
+  "en": "*Sigh*...{nl}I shall just go home for today...",
   "max": null,
   "status": "done",
   "notes": "speaker=14"
@@ -5972,7 +5972,7 @@
   "off": "0x1f",
   "group": "eve_dialogue",
   "jp": "どうですか？",
-  "en": "How about it?",
+  "en": "Would you be interested?",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -6154,7 +6154,7 @@
   "off": "0xd6",
   "group": "eve_shop_1",
   "jp": "ん～、もったいねぇぜ？{nl}これを買わないなんて！",
-  "en": "Mmm, what a waste, baby!{nl}Fancy not buying a thing like this!",
+  "en": "Mmm, what a waste, baby!{nl}Passing up a thing like this!",
   "max": null,
   "status": "done",
   "notes": "speaker=2"
@@ -6252,7 +6252,7 @@
   "off": "0x96",
   "group": "eve_shop_1",
   "jp": "ああ、生活が・・{nl}今日もなにも食べれないでごぢゃる・・",
-  "en": "Ahh, my livelihood...{nl}Nothing to eat today, either...",
+  "en": "Ahh, my livelihood...{nl}I cannot eat today either, that I cannot...",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -6434,7 +6434,7 @@
   "off": "0x2f",
   "group": "eve_dialogue",
   "jp": "おお、{hero}さん、{nl}ちょうどよかったダス",
-  "en": "Oh, {hero}-san!{nl}You're right on time, yessir.",
+  "en": "Oh, {hero}-san!{nl}You're right on time, I do declare.",
   "max": null,
   "status": "done",
   "notes": "speaker=5"
@@ -6462,7 +6462,7 @@
   "off": "0x7f",
   "group": "eve_dialogue",
   "jp": "今しか買えないダスよ",
-  "en": "Now's your only chance to buy it, yessir.",
+  "en": "Now's your only chance to buy it.",
   "max": null,
   "status": "done",
   "notes": "speaker=5"
@@ -7470,7 +7470,7 @@
   "off": "0x57",
   "group": "eve_dialogue",
   "jp": "値段はねぇ・・",
-  "en": "As for the price, wellll...",
+  "en": "As for the price, weeeell...",
   "max": null,
   "status": "done",
   "notes": "speaker=14"
@@ -7568,7 +7568,7 @@
   "off": "0x25",
   "group": "eve_dialogue",
   "jp": "{var_s}でいいんだが・・{nl}買っていってはくれないか？",
-  "en": "{var_s} is enough...{nl}Will you not buy it from me?",
+  "en": "{var_s} will suffice...{nl}Will you not buy it from me?",
   "max": null,
   "status": "done",
   "notes": "speaker=16"
@@ -8128,7 +8128,7 @@
   "off": "0x8b",
   "group": "eve_choice",
   "jp": "いいですよ{nl}いやです",
-  "en": "Sure.{nl}No way.",
+  "en": "Sure{nl}No way",
   "max": null,
   "status": "done",
   "notes": "speaker=2"
@@ -8226,7 +8226,7 @@
   "off": "0xa8",
   "group": "eve_choice",
   "jp": "いいよ{nl}無理なの",
-  "en": "Sure.{nl}I can't.",
+  "en": "Sure{nl}I can't",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -8646,7 +8646,7 @@
   "off": "0x85",
   "group": "eve_choice",
   "jp": "いいケド{nl}いやよ",
-  "en": "Sure, but...{nl}No way",
+  "en": "Fine by me{nl}No way",
   "max": null,
   "status": "done",
   "notes": "speaker=9"
@@ -8870,7 +8870,7 @@
   "off": "0x39",
   "group": "eve_dialogue",
   "jp": "さあっ！{nl}勝負ですっ！",
-  "en": "Okaaay!{nl}Let's battle!",
+  "en": "Come on!{nl}Let's battle!",
   "max": null,
   "status": "done",
   "notes": "speaker=13"
@@ -8968,7 +8968,7 @@
   "off": "0x53",
   "group": "eve_dialogue",
   "jp": "さもないと・・{nl}こいつらがおまえを・・",
-  "en": "If you do not...{nl}they will... you...",
+  "en": "If you do not...{nl}they will tear you...",
   "max": null,
   "status": "done",
   "notes": "speaker=16"
@@ -9472,7 +9472,7 @@
   "off": "0x5d",
   "group": "eve_dialogue",
   "jp": "なかなかお金は{nl}落ちてはいない物でごぢゃるよ・・",
-  "en": "One seldom finds money{nl}lying on the ground, that one does not...",
+  "en": "One does not often find money{nl}lying on the ground, that one does not...",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -9696,7 +9696,7 @@
   "off": "0xa2",
   "group": "eve_dialogue",
   "jp": "{c1}空腹{c0}にも対処できるからネ",
-  "en": "It helps when they're {c1}hungry{c0},{nl}too, you see?",
+  "en": "It helps when they're {c1}hungry{c0}{nl}too... hm?",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -9808,7 +9808,7 @@
   "off": "0x86",
   "group": "eve_dialogue",
   "jp": "人間・・、{nl}どこで何が起きるかわかりませんからね・・",
-  "en": "For us humans...{nl}one never knows what may happen, or where...",
+  "en": "In this life...{nl}one never knows what may happen, or where...",
   "max": null,
   "status": "done",
   "notes": "speaker=9"
@@ -9836,7 +9836,7 @@
   "off": "0xf",
   "group": "eve_dialogue",
   "jp": "バーカ！",
-  "en": "Dumbass!",
+  "en": "Ya moron!",
   "max": null,
   "status": "done",
   "notes": "speaker=10"
@@ -9878,7 +9878,7 @@
   "off": "0x38",
   "group": "eve_dialogue",
   "jp": "じゃあな・・",
-  "en": "Later...",
+  "en": "I am leaving...",
   "max": null,
   "status": "done",
   "notes": "speaker=11"
@@ -10172,7 +10172,7 @@
   "off": "0x15",
   "group": "eve_dialogue",
   "jp": "胸くそ悪い・・{nl}俺は帰るぜ",
-  "en": "The sight of you sickens me...{nl}I am going home.",
+  "en": "You make me sick...{nl}I'm going home.",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -10256,7 +10256,7 @@
   "off": "0x64",
   "group": "eve_dialogue",
   "jp": "ウワサってあてにならないものですね",
-  "en": "One really can't rely on rumors,{nl}can one?",
+  "en": "You really can't trust rumors,{nl}can you?",
   "max": null,
   "status": "done",
   "notes": "speaker=20"
@@ -10634,7 +10634,7 @@
   "off": "0x7f",
   "group": "eve_shop_0",
   "jp": "ありがとうでごぢゃる！{nl}今日は１年に１度のゴチソウでごぢゃるよ！",
-  "en": "My thanks, that you have! Today I eat{nl}my once-a-year feast, that I do!",
+  "en": "You have my thanks, that you do! Today{nl}is my once-a-year feast, that it is!",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -11194,7 +11194,7 @@
   "off": "0x6c",
   "group": "eve_dialogue",
   "jp": "買ってくれないとヒドイよぉ！{nl}きゃははははははははははは！",
-  "en": "If you don't buy it, you'll be sorryyy!{nl}Kyahahahahahahahahahahaha!",
+  "en": "If you don't buy it, that's so meaaan!{nl}Kyahahahahahahahahahahaha!",
   "max": null,
   "status": "done",
   "notes": "speaker=8"
@@ -11376,7 +11376,7 @@
   "off": "0x8",
   "group": "eve_dialogue",
   "jp": "テメェかよ！",
-  "en": "Oh, it's you!",
+  "en": "What, it's you?!",
   "max": null,
   "status": "done",
   "notes": "speaker=10"
@@ -11894,7 +11894,7 @@
   "off": "0xb8",
   "group": "eve_shop_3",
   "jp": "荷物がいっぱいです{nl}ごめんなさい・・",
-  "en": "Your bags are simply full.{nl}I'm so sorry...",
+  "en": "Your bags are full, you see.{nl}I'm so sorry...",
   "max": null,
   "status": "done",
   "notes": "speaker=14"
@@ -12020,7 +12020,7 @@
   "off": "0x21",
   "group": "eve_dialogue",
   "jp": "ワケは聞くな{nl}{var_s}でいいんだ",
-  "en": "Do not ask why.{nl}{var_s} is enough.",
+  "en": "Do not ask why.{nl}{var_s} will suffice.",
   "max": null,
   "status": "done",
   "notes": "speaker=16"
@@ -12118,7 +12118,7 @@
   "off": "0x3a",
   "group": "eve_dialogue",
   "jp": "いるなら{var_s}で{nl}ゆずってやるが・・",
-  "en": "If you do, I might let you{nl}have it for {var_s}...",
+  "en": "If you do, I'll let you{nl}have it for {var_s}...",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -12146,7 +12146,7 @@
   "off": "0x8a",
   "group": "eve_shop_1",
   "jp": "お前ならそう言うと思ってたよ{nl}時間をムダにしちまったぜ・・",
-  "en": "I knew you would say that.{nl}What a waste of my time...",
+  "en": "I knew you'd say that.{nl}Went and wasted my time...",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -12160,7 +12160,7 @@
   "off": "0xc7",
   "group": "eve_shop_2",
   "jp": "お金が足りないな・・{nl}おまえは計算が出来ないのか？",
-  "en": "You are short of money...{nl}Can you not do sums?",
+  "en": "You're short on money...{nl}Can't you even do math?",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -12174,7 +12174,7 @@
   "off": "0xfc",
   "group": "eve_shop_3",
   "jp": "荷物がいっぱいだな・・{nl}それじゃ売れるわけないだろ",
-  "en": "Your bags are full...{nl}How could I possibly sell it to you?",
+  "en": "Your bags are full...{nl}How am I supposed to sell it like that?",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -12930,7 +12930,7 @@
   "off": "0x69",
   "group": "eve_choice",
   "jp": "いいぞ{nl}無理だ",
-  "en": "Fine{nl}No can do",
+  "en": "Fine.{nl}Can't.",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -13084,7 +13084,7 @@
   "off": "0x1b",
   "group": "eve_dialogue",
   "jp": "敵・即・砕！",
-  "en": "Swift! Smash! To foes!",
+  "en": "Foes! Crushed! On sight!",
   "max": null,
   "status": "done",
   "notes": "speaker=10"
@@ -13280,7 +13280,7 @@
   "off": "0x4e",
   "group": "eve_choice",
   "jp": "いいぞ{nl}無理だ",
-  "en": "Sure{nl}I can't",
+  "en": "Fine.{nl}Can't.",
   "max": null,
   "status": "done",
   "notes": "speaker=15"
@@ -13588,7 +13588,7 @@
   "off": "0x28",
   "group": "eve_dialogue",
   "jp": "あうぅ・・{nl}しっ、失礼します！",
-  "en": "Auuu...{nl}P-Please excuse me!",
+  "en": "Eep...{nl}P-Please excuse me!",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -13644,7 +13644,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "あう、{hero}殿・・",
-  "en": "Auu, {hero}-dono...",
+  "en": "Eep, {hero}-dono...",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -13658,7 +13658,7 @@
   "off": "0x19",
   "group": "eve_dialogue",
   "jp": "さ、さらばでごぢゃる・・",
-  "en": "F-Farewell, that I say...",
+  "en": "I-I bid you farewell, that I do...",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -13980,7 +13980,7 @@
   "off": "0x33",
   "group": "eve_dialogue",
   "jp": "今日の散歩は{nl}ゴージャス気分！",
-  "en": "My walk today{nl}feels simply gorgeous!",
+  "en": "My walk today has me{nl}feeling sooo gorgeous!",
   "max": null,
   "status": "done",
   "notes": "speaker=13"
@@ -14232,7 +14232,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "あっ、父ちゃん！",
-  "en": "Ah, Dad!",
+  "en": "Ah, Daddy!",
   "max": null,
   "status": "done",
   "notes": "speaker=19"
@@ -14246,7 +14246,7 @@
   "off": "0x1b",
   "group": "eve_dialogue",
   "jp": "帰ってきてくれ！{nl}父ちゃん！",
-  "en": "Please come home!{nl}Dad!",
+  "en": "Please come home!{nl}Daddy!",
   "max": null,
   "status": "done",
   "notes": "speaker=19"
@@ -14274,7 +14274,7 @@
   "off": "0x29",
   "group": "eve_dialogue",
   "jp": "あなたに対する{nl}モンスターの信頼はいい感じよ",
-  "en": "The trust your monsters have{nl}in you feels very nice.",
+  "en": "The trust your monsters have{nl}in you is wonderful to see.",
   "max": null,
   "status": "done",
   "notes": "speaker=20"
@@ -14288,7 +14288,7 @@
   "off": "0x5c",
   "group": "eve_dialogue",
   "jp": "その心を忘れないでね・・",
-  "en": "Please don't ever forget that heart...",
+  "en": "Please never lose that feeling...",
   "max": null,
   "status": "done",
   "notes": "speaker=20"
@@ -14666,7 +14666,7 @@
   "off": "0x6f",
   "group": "eve_shop_0",
   "jp": "毎度でごぢゃる！{nl}これで絶食しないですむでごぢゃるよ",
-  "en": "Thank you kindly, that I do!{nl}Now I need not fast, that I need not!",
+  "en": "I thank you kindly!{nl}Now I need not fast, that I need not!",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -14680,7 +14680,7 @@
   "off": "0xa6",
   "group": "eve_shop_1",
   "jp": "せめて、くさっててもいいんで{nl}食べ物をくれないでごぢゃるか・・",
-  "en": "Then could you at least spare some{nl}food? Even rotten food will do...",
+  "en": "Could you not at least spare some food?{nl}Even rotten food will do, that it will...",
   "max": null,
   "status": "done",
   "notes": "speaker=3"
@@ -15576,7 +15576,7 @@
   "off": "0x48",
   "group": "eve_dialogue",
   "jp": "いりませんかぁ？{nl}{var_s}ですけどぉ・・",
-  "en": "Don't you want it?{nl}It's {var_s}, though...",
+  "en": "Would you like it?{nl}It's {var_s}, though...",
   "max": null,
   "status": "done",
   "notes": "speaker=13"
@@ -15688,7 +15688,7 @@
   "off": "0x67",
   "group": "eve_dialogue",
   "jp": "{item}なんですけど{nl}{var_s}で１つどうです？",
-  "en": "It is {item}, you see.{nl}Would you care for one at {var_s}?",
+  "en": "It is {item}.{nl}Would you care for one for {var_s}?",
   "max": null,
   "status": "done",
   "notes": "speaker=14"
@@ -16178,7 +16178,7 @@
   "off": "0x8",
   "group": "eve_dialogue",
   "jp": "見つけた！{nl}父ちゃん！",
-  "en": "Found you!{nl}Dad!",
+  "en": "Found you!{nl}Daddy!",
   "max": null,
   "status": "done",
   "notes": "speaker=19"
@@ -16682,7 +16682,7 @@
   "off": "0x17",
   "group": "eve_dialogue",
   "jp": "ワタシね、モンスターを育ててたの",
-  "en": "I've been raising my monsters, you see.",
+  "en": "I've been raising my monsters, darling.",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -17074,7 +17074,7 @@
   "off": "0x4a",
   "group": "eve_dialogue",
   "jp": "早く・・この場を・・去れ・・{nl}さもないと・・こいつらがおまえを・・",
-  "en": "Leave... this place... quickly...{nl}If you do not... they will... you...",
+  "en": "Leave... this place... quickly...{nl}Or else... they will tear you...",
   "max": null,
   "status": "done",
   "notes": "speaker=16"
@@ -17172,7 +17172,7 @@
   "off": "0x54",
   "group": "eve_dialogue",
   "jp": "つきあってもらうぜ{nl}{hero}！",
-  "en": "You will humor me,{nl}{hero}!",
+  "en": "I will have you face me,{nl}{hero}!",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -17186,7 +17186,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "父ちゃん！{nl}今日は力ずくでもつれて帰る！",
-  "en": "Dad! I'm taking you home today,{nl}even if I've gotta drag you!",
+  "en": "Daddy! I'm taking you home today,{nl}even if I've gotta drag you!",
   "max": null,
   "status": "done",
   "notes": "speaker=19"
@@ -17298,7 +17298,7 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "ゆくぞい・・",
-  "en": "Here I come, sonny...",
+  "en": "Here I come, youngster...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -18824,7 +18824,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "お前か・・{nl}俺の対戦相手は・・",
-  "en": "So it's you...{nl}You are my opponent...",
+  "en": "So it is you...{nl}You are my opponent...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19580,7 +19580,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "なんだ{nl}またビンボー人か・・",
-  "en": "Oh, great.{nl}Another peasant...",
+  "en": "Oh, great.{nl}The peasant again...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -19818,7 +19818,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "{hero}・・{nl}お前か・・",
-  "en": "{hero}...{nl}It's you...",
+  "en": "{hero}...{nl}So it is you...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20224,7 +20224,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "免許皆伝試験を{nl}受けるためにも拙者は・・",
-  "en": "If this humble ninja is ever{nl}to take the true master's exam...",
+  "en": "If this humble ninja is ever{nl}to take the true master exam...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20266,7 +20266,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "１回勝ったぐらいで{nl}オラを馬鹿にするなよ",
-  "en": "Don't ya make a fool of me{nl}just 'cause ya won once!",
+  "en": "Don't ya look down on me{nl}just 'cause ya won once!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20336,7 +20336,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "君がきたの？{nl}ビンボー人",
-  "en": "So they sent you,{nl}did they, peasant?",
+  "en": "So you showed up,{nl}peasant?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20532,7 +20532,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "前に勝ったからといって{nl}調子にのってないだろうな・・",
-  "en": "You won last time.{nl}I hope it has not gone to your head...",
+  "en": "You won last time.{nl}Do not get cocky...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20588,7 +20588,7 @@
   "off": "0x13",
   "group": "eve_dialogue",
   "jp": "うおおおおおぉぉぉぉぉぉぉっ！！{nl}燃えてきたぜっ！",
-  "en": "Uoooooooooooooooh!!{nl}Now I'm fired up!",
+  "en": "Whoaaaaaaaaaaaaah!!{nl}Now I'm fired up!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20644,7 +20644,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "あーーーーーーーーっ！",
-  "en": "Ahhhhhhhhhh!",
+  "en": "Aaaaaaaaaah!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20952,7 +20952,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "あ・・・・{nl}{hero}さん・・",
-  "en": "Oh......{nl}{hero}-san...",
+  "en": "Oh...{nl}{hero}-san...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -20980,7 +20980,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "オーゥ！{nl}{hero}じゃあないか！",
-  "en": "Whooa!{nl}If it isn't {hero}!",
+  "en": "Whoaaa!{nl}If it isn't {hero}!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -21134,7 +21134,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "君がきたの？{nl}ビンボー人",
-  "en": "So they sent you,{nl}did they, peasant?",
+  "en": "So you came back,{nl}peasant?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -21386,7 +21386,7 @@
   "off": "0x21",
   "group": "eve_dialogue",
   "jp": "私、{nl}今日も負けないもん！",
-  "en": "I'm not gonna{nl}lose today either!",
+  "en": "I'm not gonna{nl}looose today either!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -21638,7 +21638,7 @@
   "off": "0x11",
   "group": "eve_dialogue",
   "jp": "ふふっ、{nl}じゃあいくよっ！",
-  "en": "Hee hee.{nl}Well then, here we come!",
+  "en": "Hehe...{nl}Well then, here I come!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -21736,7 +21736,7 @@
   "off": "0x41",
   "group": "eve_dialogue",
   "jp": "・・・・アラニスです・・",
-  "en": "......I'm Alanis...",
+  "en": "...I'm Alanis...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -22198,7 +22198,7 @@
   "off": "0xba",
   "group": "eve_dialogue",
   "jp": "え、初対面だと思うケド・・",
-  "en": "Huh? I think this is our first time...",
+  "en": "Huh? This is our first time meeting...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -22450,7 +22450,7 @@
   "off": "0x214",
   "group": "eve_dialogue",
   "jp": "ハァ・・",
-  "en": "Haah...",
+  "en": "*Sigh*...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -23262,7 +23262,7 @@
   "off": "0x60",
   "group": "eve_dialogue",
   "jp": "よろしくね？",
-  "en": "Nice to meet you, okay?",
+  "en": "Let's have a good match, okay?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -23388,7 +23388,7 @@
   "off": "0x71",
   "group": "eve_dialogue",
   "jp": "・・え、え～と{nl}それじゃ始めますか",
-  "en": "...U-um, wellll...{nl}Shall we get started, then?",
+  "en": "...U-um, well...{nl}Shall we get started, then?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -24340,7 +24340,7 @@
   "off": "0xff",
   "group": "eve_dialogue",
   "jp": "よ～し、勝負よ！",
-  "en": "Allll right, let's fight!",
+  "en": "All riiight, let's fight!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -24998,7 +24998,7 @@
   "off": "0x3e",
   "group": "eve_dialogue",
   "jp": "これ以上・・{nl}これ以上負けられない！",
-  "en": "I can't...{nl}I can't lose any more than this!",
+  "en": "I can't...{nl}I can't afford to lose anymore!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -25138,7 +25138,7 @@
   "off": "0x5d",
   "group": "eve_dialogue",
   "jp": "さあ、勝負っ！",
-  "en": "Now, let us battle!",
+  "en": "Now, let's battle!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -26258,7 +26258,7 @@
   "off": "0x31",
   "group": "eve_dialogue",
   "jp": "ボンゾ君！{nl}もう、負けないわよ！",
-  "en": "Bonzo-kun!{nl}I'm not going to lose anymore!",
+  "en": "Bonzo-kun!{nl}I won't lose to you again!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -26300,7 +26300,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "君が来たの？",
-  "en": "So they sent you?",
+  "en": "So you showed up?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -28330,7 +28330,7 @@
   "off": "0x3f",
   "group": "eve_dialogue",
   "jp": "そりゃ、どーも{nl}で、テメーはだれだ？",
-  "en": "How kind.{nl}And who are you?",
+  "en": "How flattering.{nl}And who are you?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -28344,7 +28344,7 @@
   "off": "0x6a",
   "group": "eve_dialogue",
   "jp": "まずは名乗るもんだろ？",
-  "en": "You give your name first, no?",
+  "en": "State your name first.",
   "max": null,
   "status": "done",
   "notes": ""

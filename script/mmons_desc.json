@@ -374,7 +374,7 @@
   "idx": 37,
   "group": "monster_desc",
   "jp": "コインマンの頂点にたつ王様{nl}ひとつの巣に王様は一匹しかいない",
-  "en": "The king who stands above all Coinman.{nl}There is only ever one king to a nest.",
+  "en": "The king standing above every Coinman.{nl}There is only ever one king to a nest.",
   "max": null,
   "status": "done",
   "notes": ";\t\t\t\t\t\t/*037,オウサマコイン*/"
@@ -404,7 +404,7 @@
   "idx": 40,
   "group": "monster_desc",
   "jp": "古くから大陸に生息する珍獣モンスター{nl}つぶらな瞳がチャームポイントである",
-  "en": "A curious monster, long native to the continent.{nl}Its cute round eyes are its charm point.",
+  "en": "A curious monster, long native to the continent.{nl}Its round eyes are its cutest feature.",
   "max": null,
   "status": "done",
   "notes": ";\t\t\t/*040,ヒヨコムシ*/"
@@ -624,7 +624,7 @@
   "idx": 62,
   "group": "monster_desc",
   "jp": "大陸最強種族とうたわれるモンスター{nl}ドラゴンの叫び声は聞く者の魂に響く",
-  "en": "Hailed as the continent's strongest race.{nl}A dragon's cry echoes in the soul of all who hear it.",
+  "en": "Hailed as the continent's strongest race.{nl}A dragon's cry rings in the souls of all who hear it.",
   "max": null,
   "status": "done",
   "notes": ";\t\t\t\t/*062,ドラゴン*/"
@@ -714,7 +714,7 @@
   "idx": 71,
   "group": "monster_desc",
   "jp": "物覚えが悪いオトボケモンスター{nl}戦闘体勢に入ると頭の玉を振り始める",
-  "en": "A scatterbrained monster that is slow to learn.{nl}Ready to fight, it starts swinging its head ball.",
+  "en": "A scatterbrained monster that is slow to learn.{nl}Ready to fight, it swings the ball on its head.",
   "max": null,
   "status": "done",
   "notes": ";\t\t\t\t\t/*071,ペン*/"
@@ -1354,7 +1354,7 @@
   "idx": 135,
   "group": "monster_desc",
   "jp": "冥界から迷い込んだ心霊モンスター{nl}怪しい光で冒険者を惑わす",
-  "en": "A ghostly monster strayed from the Netherworld.{nl}It leads adventurers astray with its eerie light.",
+  "en": "A ghostly monster lost from the Netherworld.{nl}It leads adventurers astray with its eerie light.",
   "max": null,
   "status": "done",
   "notes": ";\t\t\t\t\t\t\t/*135,ウィスプ*/"
@@ -1704,7 +1704,7 @@
   "idx": 170,
   "group": "monster_desc",
   "jp": "ある意味、始まりでもあるゾンビモンスター{nl}死ぬことがないので増え続けるばかりである",
-  "en": "A zombie monster that is, in a sense, number one.{nl}It never dies, so it just keeps multiplying.",
+  "en": "A zombie monster that is, in a way, a beginning.{nl}It never dies, so it just keeps multiplying.",
   "max": null,
   "status": "done",
   "notes": ";\t/*170ゾンビユウイチ*/"

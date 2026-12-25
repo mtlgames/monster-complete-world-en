@@ -10,6 +10,8 @@ import sys
 from pathlib import Path
 
 import check_rom
+import gfx
+import movie
 import insert
 import marker
 
@@ -110,6 +112,9 @@ def main(argv=None):
         if args.marker:
             text, index = marker.build()
         text.update(s.split("=", 1) for s in args.set)
+        gfx.apply(tree)  # first: it finds the textures at their places in the original files
+        if not args.marker:
+            movie.apply(tree)
         exe = insert.apply(tree, text)
         if args.marker:
             # for tools/boxlog.py: number -> string id, stand-in name -> the bytes it stands for

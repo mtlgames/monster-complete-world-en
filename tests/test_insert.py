@@ -80,8 +80,9 @@ def test_moved_strings_are_reachable(built, table):
         for e in json.loads((ROOT / "script" / name).read_text(encoding="utf-8")):
             if e["id"] in text:
                 want = insert.encode(text[e["id"]], table)
+                other = insert.OTHER_USE.get(e["id"], {})
                 for p in e["ptrs"]:
-                    assert cstr(exe, exe.word(int(p, 16))) == want, e["id"]
+                    assert cstr(exe, exe.word(int(p, 16))) == (other.get(int(p, 16)) if int(p, 16) in other else want), e["id"]
                     n += 1
     assert n > 400
 

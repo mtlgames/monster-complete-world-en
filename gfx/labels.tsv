@@ -1,0 +1,187 @@
+# Format: tools/gfx.py. Names are the numbers of docs/re/graphics.md. "-" = no text, only clear.
+@ 30_dungeon	M_CHR.DAT:10d900 M_CHR.DAT:143100 M_CHR.DAT:178900 M_CHR.DAT:1ae100
+0,16,112,16	0	flat	next	NEXT STAGE
+0,32,66,16	0	flat	town	TO TOWN
+0,48,112,16	0	flat	previous	PREVIOUS STAGE
+126,73,52,14	0	flat	stage	STAGE
+26,115,12,11	0	flat	icon	forest
+2,130,12,11	0	flat	icon	cave
+51,130,12,11	0	flat	icon	ruins
+2,156,12,11	0	flat	icon	swamp
+51,156,12,11	0	flat	icon	ice
+26,171,12,11	0	flat	icon	sea
+@ 1158_logo	SBAT_CHR.DAT:9aaa60
+79,95,156,14	0	flat	caption	Monster Complete World
+@ 1178_arena_sign	SBAT_CHR.DAT:b10000 SBAT_CHR.DAT:b23000 SBAT_CHR.DAT:b36000 SBAT_CHR.DAT:b49000
+126,103,72,12	0	pink	sign	ARENA
+@ 1561_dojo_sign	SBAT_CHR.DAT:a49000
+122,28,76,18	0	flat	ink	Mon Soul
+@ 1250_mute	SBAT_CHR.DAT:138e000
+15,15,34,33	0	black	mute	MUTE
+@ 1251_stat_up	SBAT_CHR.DAT:13d0000 SBAT_CHR.DAT:13e0800 SBAT_CHR.DAT:13f1000 SBAT_CHR.DAT:1401800
+0,0,160,32	0	flat	red_glow	ATTACK UP
+0,32,160,32	0	flat	yellow_glow	DEFENSE UP
+0,64,160,32	0	flat	blue_glow	SPEED UP
+0,96,160,32	0	flat	violet_glow	MAGIC UP
+@ 1211_sneeze	SBAT_CHR.DAT:e13800
+0,112,43,44	0	flat	sneeze	A
+43,112,42,44	0	flat	sneeze	C
+85,112,43,44	0	flat	sneeze	H
+128,112,43,44	0	flat	sneeze	O
+171,112,42,44	0	flat	sneeze	O
+213,112,43,44	0	flat	sneeze	!
+@ 1221_death	SBAT_CHR.DAT:f5d800
+0,0,128,128	0	flat	death	DEATH
+128,0,128,128	0	flat	death	FROM
+0,128,128,128	0	flat	death	ON
+128,128,128,128	0	flat	death	HIGH
+@ 1583_fool	SBAT_CHR.DAT:e87000
+0,0,64,62	0	flat	wood	FO
+64,0,64,62	0	flat	wood	OL
+128,0,64,62	0	flat	wood	!
+@ 1592_danger	SBAT_CHR.DAT:f4d000
+193,193,63,31	0	flat	danger	DANGER
+@ 1595_farewell	SBAT_CHR.DAT:1034000
+0,79,194,17	0	flat	farewell	We will never forget your courage...
+128,162,32,30	0	flat	tan	FOR
+160,162,32,30	0	flat	tan	DAD!
+192,162,32,30	0	flat	tan	SELF
+224,162,32,30	0	flat	tan	BLAST
+128,194,32,30	0	flat	tan	DAN
+160,194,32,30	0	flat	tan	GER
+192,194,32,30	0	flat	tan	!
+224,194,32,30	0	flat	tan	END
+@ 1598_bleed	SBAT_CHR.DAT:1065800
+0,64,64,64	0	flat	blood	Seven
+64,64,64,64	0	flat	blood	Holes
+128,64,64,64	0	flat	blood	Bleed
+192,64,64,64	0	flat	blood	!
+@ 1699_ball	SBAT_CHR.DAT:1c63000
+28,26,48,30	0	light	ball	Lone|Wolf
+122,26,48,30	0	light	ball	Lone|Wolf
+28,122,48,30	0	light	ball	Lone|Wolf
+122,150,32,28	0	light	ball_faint	Wolf
+46,212,36,32	0	light	ball	Lone|Wolf
+106,220,18,26	0	light	ball_faint	-
+@ 1759_hero	SBAT_CHR.DAT:1fb0000
+226,46,92,112	0	flat	hand	Leave|it to|me!
+@ 1761_legend	SBAT_CHR.DAT:1fd6000
+206,88,50,10	11	flat	legend	Great
+206,98,50,10	11	flat	legend	Good
+206,108,50,10	11	flat	legend	No effect
+206,118,50,10	11	=6	legend	Terrible
+@ 1560_status	SBAT_CHR.DAT:a38800 SBAT_CHR.DAT:a5c000
+104,48,32,8	0	flat	support	Attack
+104,56,32,8	0	flat	support	Guard
+104,64,32,8	0	flat	support	Speed
+104,72,32,8	0	flat	support	Magic
+104,80,32,8	0	flat	support	Hit
+104,88,32,8	0	flat	support	Bute
+104,96,32,8	0	flat	support	Money
+104,104,32,8	0	flat	support	Heal
+104,112,32,8	0	flat	support	Clear
+104,120,32,8	0	flat	support	Snipe
+174,234,44,9	0	=171	green	Support
+6,244,38,9	0	flat	green	Attack
+58,244,42,9	0	flat	green	Defense
+126,244,34,9	0	flat	green	Speed
+190,244,36,9	0	flat	green	Magic
+@ 1559_menu	SBAT_CHR.DAT:9a2840
+192,96,62,24	0	flat	calendar	-
+3,171,26,13	0	flat	calendar	SUN
+33,171,28,13	0	flat	calendar	MON
+65,171,28,13	0	flat	calendar	TUE
+97,171,28,13	0	flat	calendar	WED
+129,171,28,13	0	flat	calendar	THU
+161,171,28,13	0	flat	calendar	FRI
+193,171,28,13	0	flat	calendar	SAT
+224,136,9,9	1	flat	row_front	F
+224,146,9,9	1	flat	row_front	B
+224,156,9,9	1	flat	row	R
+@ 1567_plate	SBAT_CHR.DAT:ba0800
+26,50,20,12	0	flat	plate	moncom
+@ 1568_commands	SBAT_CHR.DAT:ba8a20
+0,0,72,16	6	flat	command	MonCom Skill
+0,16,72,16	6	flat	command	Swap
+0,32,76,16	6	flat	command	Befriend
+0,48,72,16	6	flat	command	Items
+0,64,72,16	6	flat	command	Defend
+0,80,72,16	6	flat	command	Run
+80,48,48,16	14	flat	popup	Big Hit!
+80,64,32,16	14	flat	popup	Miss
+144,0,32,8	10	flat	support4	Attack
+144,8,32,8	10	flat	support4	Magic
+144,16,32,8	10	flat	support4	Money
+144,24,32,8	10	flat	support4	Snipe
+180,0,24,8	10	flat	support4_icon	guard
+180,8,24,8	10	flat	support4	Hit
+180,16,24,8	10	flat	support4	Heal
+208,0,32,8	10	flat	support4	Speed
+208,8,32,8	10	flat	support4	Bute
+208,16,32,8	10	flat	support4	Clear
+48,218,35,13	14	flat	up	Attack
+104,218,50,13	14	flat	up	Defense
+176,218,35,13	14	flat	up	Speed
+48,233,35,13	14	flat	down	Attack
+104,233,50,13	14	flat	down	Defense
+176,233,35,13	14	flat	down	Speed
+188,178,34,13	14	flat	up	Magic
+188,193,34,13	14	flat	down	Magic
+@ 1633_round	SBAT_CHR.DAT:1679000
+0,98,32,28	0	flat	round	SEMI
+32,98,64,28	0	flat	round	FINAL
+96,98,96,28	0	flat	round	ROUND 1
+0,130,32,28	0	flat	round_glow	SEMI
+32,130,64,28	0	flat	round_glow	FINAL
+96,130,96,28	0	flat	round_glow	ROUND 1
+@ 1260_cups	SBAT_CHR.DAT:1592000 SBAT_CHR.DAT:15a2800 SBAT_CHR.DAT:15b3000 SBAT_CHR.DAT:15c3800 SBAT_CHR.DAT:15d4000 SBAT_CHR.DAT:15e4800 SBAT_CHR.DAT:15f5000 SBAT_CHR.DAT:1605800 SBAT_CHR.DAT:1616000 SBAT_CHR.DAT:1626800 SBAT_CHR.DAT:1637000 SBAT_CHR.DAT:1647800
+192,8,56,16	0	flat	rank	RANK A
+182,107,63,34	0	flat	winner_red	WINNER
+@ 1272_cup_b	SBAT_CHR.DAT:1658000
+192,8,56,16	0	flat	rank	RANK B
+182,107,63,34	0	flat	winner_gold	WINNER
+@ 1273_cup_c	SBAT_CHR.DAT:1668800
+192,8,56,16	0	flat	rank	RANK C
+182,107,63,34	0	flat	winner_blue	WINNER
+@ 1260_places	SBAT_CHR.DAT:1592000 SBAT_CHR.DAT:15a2800 SBAT_CHR.DAT:15b3000 SBAT_CHR.DAT:15c3800 SBAT_CHR.DAT:15d4000 SBAT_CHR.DAT:15e4800 SBAT_CHR.DAT:15f5000 SBAT_CHR.DAT:1605800 SBAT_CHR.DAT:1616000 SBAT_CHR.DAT:1626800 SBAT_CHR.DAT:1637000 SBAT_CHR.DAT:1647800 SBAT_CHR.DAT:1658000 SBAT_CHR.DAT:1668800
+121,65,118,39	0	flat	awards	AWARDS
+118,107,63,34	0	flat	winner	WINNER
+120,144,73,25	0	flat	place	RUNNER-UP
+120,169,48,23	0	flat	place	THIRD
+190,169,52,23	0	flat	place	DEFEAT
+@ 1260_name	SBAT_CHR.DAT:1592000
+0,193,256,31	0	flat	cup_blue	MonCom New Year Cup
+0,225,256,31	0	flat	cup	MonCom New Year Cup
+@ 1261_name	SBAT_CHR.DAT:15a2800
+0,193,256,31	0	flat	cup_blue	Galaxy Cup
+0,225,256,31	0	flat	cup	Galaxy Cup
+@ 1262_name	SBAT_CHR.DAT:15b3000
+0,193,256,31	0	flat	cup_green	King Cup
+0,225,256,31	0	flat	cup	King Cup
+@ 1263_name	SBAT_CHR.DAT:15c3800
+0,193,256,31	0	flat	cup_green	MonCom Arena Founding Cup
+0,225,256,31	0	flat	cup	MonCom Arena Founding Cup
+@ 1264_name	SBAT_CHR.DAT:15d4000
+0,193,256,31	0	flat	cup_green	Holy God Memorial, Spring
+0,225,256,31	0	flat	cup	Holy God Memorial, Spring
+@ 1265_name	SBAT_CHR.DAT:15e4800
+0,193,256,31	0	flat	cup_gold	MonCom Derby
+0,225,256,31	0	flat	cup	MonCom Derby
+@ 1266_name	SBAT_CHR.DAT:15f5000
+0,193,256,31	0	flat	cup_gold	MonCom Dream Stakes
+0,225,256,31	0	flat	cup	MonCom Dream Stakes
+@ 1267_name	SBAT_CHR.DAT:1605800
+0,193,256,31	0	flat	cup_gold	Peerless Hero Memorial
+0,225,256,31	0	flat	cup	Peerless Hero Memorial
+@ 1268_name	SBAT_CHR.DAT:1616000
+0,193,256,31	0	flat	cup_pink	MonCom Championship
+0,225,256,31	0	flat	cup	MonCom Championship
+@ 1269_name	SBAT_CHR.DAT:1626800
+0,193,256,31	0	flat	cup_pink	Holy God Memorial, Autumn
+0,225,256,31	0	flat	cup	Holy God Memorial, Autumn
+@ 1270_name	SBAT_CHR.DAT:1637000
+0,193,256,31	0	flat	cup_pink	MonCom World Cup
+0,225,256,31	0	flat	cup	MonCom World Cup
+@ 1271_name	SBAT_CHR.DAT:1647800
+0,193,256,31	0	flat	cup_blue	MonCom Dream Cup
+0,225,256,31	0	flat	cup	MonCom Dream Cup

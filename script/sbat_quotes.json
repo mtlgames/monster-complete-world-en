@@ -306,7 +306,7 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "ヒーーーーーーーーーッ",
-  "en": "Heeeeeeeeeeek",
+  "en": "Eeeeeeeeeeek!",
   "max": null,
   "status": "done",
   "notes": "/*1*/"
@@ -330,7 +330,7 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ホォーーーーーーッ！",
-  "en": "Hohhhhhhhh!",
+  "en": "Hooooooooh!",
   "max": null,
   "status": "done",
   "notes": "/*0*/"
@@ -594,7 +594,7 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "やるでちゅ！",
-  "en": "I'm gonna getcha!",
+  "en": "I'm gonna do dis!",
   "max": null,
   "status": "done",
   "notes": "/*1*/"
@@ -834,7 +834,7 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "この自爆スイッチが目に入らねぇか！",
-  "en": "Dost thou not see this self-destruct switch!?",
+  "en": "Are ye blind to this self-destruct switch!?",
   "max": null,
   "status": "done",
   "notes": "/*0*/"
@@ -942,7 +942,7 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "俺様に逆らうなんて１００年早い",
-  "en": "Defy the great me? Try in 100 years.",
+  "en": "Defy me? You're 100 years too early.",
   "max": null,
   "status": "done",
   "notes": "/*0*/"
@@ -954,7 +954,7 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "俺様が最強なのだ！",
-  "en": "The great me is the strongest!",
+  "en": "Bow down! I'm the strongest!",
   "max": null,
   "status": "done",
   "notes": "/*1*/"
@@ -966,7 +966,7 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "俺様と貴様の実力の差を思い知れ！",
-  "en": "Learn how far below the great me you are!",
+  "en": "See how far beneath me you really are!",
   "max": null,
   "status": "done",
   "notes": "/*2*/"
@@ -1470,7 +1470,7 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "痛いでピヨ",
-  "en": "That hurts, cheep",
+  "en": "It'll hurt, cheep",
   "max": null,
   "status": "done",
   "notes": "/*2*/"
@@ -1794,7 +1794,7 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "やめるのだ！今なら命の保証は・・・",
-  "en": "Cease this! Do so now, and your life will be...",
+  "en": "Cease this! Stop now, I can still spare you...",
   "max": null,
   "status": "done",
   "notes": "/*2*/"
@@ -2226,7 +2226,7 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "無駄に年を重ねたわけではないぞ・・",
-  "en": "I have not piled up years for nothing...",
+  "en": "I have not lived so long for nothing...",
   "max": null,
   "status": "done",
   "notes": "/*2*/"
@@ -2286,7 +2286,7 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "クズのくせに私に力を使わせるな",
-  "en": "Scum like you dares make me use my power.",
+  "en": "Do not make me use my power, you scum!",
   "max": null,
   "status": "done",
   "notes": "/*1*/"
@@ -2874,7 +2874,7 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "おもしろーーーい",
-  "en": "So funnyyyyy",
+  "en": "Sooo awesome",
   "max": null,
   "status": "done",
   "notes": "/*2*/"
@@ -3018,7 +3018,7 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "助けをこえ、見苦しく・・・な",
-  "en": "Beg for help. Make it unsightly...",
+  "en": "Beg for help... pathetically.",
   "max": null,
   "status": "done",
   "notes": "/*2*/"
@@ -3822,7 +3822,7 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "ソはソーセージ、ラはラーメンでー",
-  "en": "So is for sausage, La is for lasagnaaa",
+  "en": "So is for soda, La is for lasagnaaa",
   "max": null,
   "status": "done",
   "notes": "/*0*/"
@@ -3942,7 +3942,7 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "骨折り損にならないように・・・",
-  "en": "Hope I don't break my bones for nothing...",
+  "en": "Hope all this effort isn't for nothing...",
   "max": null,
   "status": "done",
   "notes": "/*1*/"
@@ -4590,7 +4590,7 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "生き残ったらほめてやるよ",
-  "en": "If you survive, I'll praise you.",
+  "en": "Survive and I'll be impressed.",
   "max": null,
   "status": "done",
   "notes": "/*1*/"
@@ -4638,7 +4638,7 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "さてそろそろいくかの・・・",
-  "en": "Well, time I got going...",
+  "en": "Time to get going, eh...",
   "max": null,
   "status": "done",
   "notes": "/*2*/"
@@ -4842,7 +4842,7 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "避けたら毎晩枕元に立ってやる・・・",
-  "en": "Dodge and I'll be at your bedside nightly...",
+  "en": "Dodge and I'll stand by your bed nightly...",
   "max": null,
   "status": "done",
   "notes": "/*1*/"
@@ -4986,7 +4986,7 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "こおおおぉぉぉぉーーー！",
-  "en": "Kohhhhhhhhh!",
+  "en": "Koooooooooh!",
   "max": null,
   "status": "done",
   "notes": "/*1*/"
@@ -4998,7 +4998,7 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "ホネロック・・・",
-  "en": "Bone lock...",
+  "en": "Bone rock...",
   "max": null,
   "status": "done",
   "notes": "/*2*/"
@@ -5034,7 +5034,7 @@
   "idx": 2,
   "group": "battle_quote",
   "jp": "モノモノモノノモモノ",
-  "en": "Mono mono mono no mo mono",
+  "en": "Mono mono mono nomo mono",
   "max": null,
   "status": "done",
   "notes": "/*2*/"
@@ -5082,7 +5082,7 @@
   "idx": 0,
   "group": "battle_quote",
   "jp": "知能を持ったゾンビの力、見せてやる",
-  "en": "Behold the power of a zombie with a brain.",
+  "en": "Behold the power of a thinking zombie.",
   "max": null,
   "status": "done",
   "notes": "/*0*/"
@@ -5130,7 +5130,7 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "闇に一名様ごあんなーい",
-  "en": "One guest for the daaarkness",
+  "en": "Table for one in daaarkness!",
   "max": null,
   "status": "done",
   "notes": "/*1*/"
@@ -5310,7 +5310,7 @@
   "idx": 1,
   "group": "battle_quote",
   "jp": "いぐべぇーー！",
-  "en": "Le's git goooin'!",
+  "en": "Let's git gooin'!",
   "max": null,
   "status": "done",
   "notes": "/*1*/"

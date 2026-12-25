@@ -1155,7 +1155,7 @@
   "ram": "0x8014dba8",
   "group": "exe_sdata",
   "jp": "小",
-  "en": "Small",
+  "en": "Low",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1197,7 +1197,7 @@
   "ram": "0x8014dbb0",
   "group": "exe_sdata",
   "jp": "大",
-  "en": "Large",
+  "en": "High",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -3010,7 +3010,7 @@
   "ram": "0x8014de4c",
   "group": "exe_sdata",
   "jp": "、",
-  "en": ",",
+  "en": ", ",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -3421,7 +3421,7 @@
   "ram": "0x8014defc",
   "group": "exe_sdata",
   "jp": "今日は",
-  "en": "Today:",
+  "en": "Today: ",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -4912,7 +4912,7 @@
   "ram": "0x8014e11c",
   "group": "exe_sdata",
   "jp": "Ｐ、",
-  "en": "Ｐ,",
+  "en": "P, ",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5253,7 +5253,7 @@
   "ram": "0x8014e1b0",
   "group": "exe_sdata",
   "jp": "　１、",
-  "en": " １,",
+  "en": " 1. ",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5272,7 +5272,7 @@
   "ram": "0x8014e1b8",
   "group": "exe_sdata",
   "jp": "　２、",
-  "en": " ２,",
+  "en": " 2. ",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5291,7 +5291,7 @@
   "ram": "0x8014e1c0",
   "group": "exe_sdata",
   "jp": "　３、",
-  "en": " ３,",
+  "en": " 3. ",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5550,7 +5550,7 @@
   "ram": "0x8014e234",
   "group": "exe_sdata",
   "jp": "に",
-  "en": ":",
+  "en": ": ",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -6011,7 +6011,7 @@
   "ram": "0x8014e33c",
   "group": "exe_sdata",
   "jp": "バキュ",
-  "en": "Bacu",
+  "en": "Bakyu",
   "max": 7,
   "ptrs": [
    "0x12481c"
@@ -6267,7 +6267,7 @@
   "ram": "0x8014e3bc",
   "group": "exe_sdata",
   "jp": "ウイ",
-  "en": "Wii",
+  "en": "Ui",
   "max": 7,
   "ptrs": [
    "0x1247dc"
@@ -7003,7 +7003,7 @@
   "ram": "0x8014e52c",
   "group": "exe_sdata",
   "jp": "シタニ",
-  "en": "Shitan",
+  "en": "Shitani",
   "max": 7,
   "ptrs": [
    "0x12471c"
@@ -7851,7 +7851,7 @@
   "ram": "0x8014e6d4",
   "group": "exe_sdata",
   "jp": "ツツミ",
-  "en": "Tsumi",
+  "en": "Tsutsumi",
   "max": 7,
   "ptrs": [
    "0x124644"
@@ -7947,7 +7947,7 @@
   "ram": "0x8014e704",
   "group": "exe_sdata",
   "jp": "フユク",
-  "en": "Fuyuk",
+  "en": "Fuyuku",
   "max": 7,
   "ptrs": [
    "0x12462c"
@@ -8732,7 +8732,7 @@
   "ram": "0x8014e88c",
   "group": "exe_sdata",
   "jp": "バクチ",
-  "en": "Bakchi",
+  "en": "Bakuchi",
   "max": 7,
   "ptrs": [
    "0x124560"
@@ -9134,7 +9134,7 @@
   "ram": "0x8014e954",
   "group": "exe_sdata",
   "jp": "ギャイ",
-  "en": "Gya",
+  "en": "Gyai",
   "max": 7,
   "ptrs": [
    "0x1244fc"
@@ -9150,7 +9150,7 @@
   "ram": "0x8014e95c",
   "group": "exe_sdata",
   "jp": "シミ",
-  "en": "Simi",
+  "en": "Shimi",
   "max": 7,
   "ptrs": [
    "0x1244f8"
@@ -9794,7 +9794,7 @@
   "ram": "0x8014ea9c",
   "group": "exe_sdata",
   "jp": "コクシ",
-  "en": "Kokshi",
+  "en": "Kokushi",
   "max": 7,
   "ptrs": [
    "0x124450"
@@ -9810,7 +9810,7 @@
   "ram": "0x8014eaa4",
   "group": "exe_sdata",
   "jp": "シキ",
-  "en": "Siki",
+  "en": "Shiki",
   "max": 7,
   "ptrs": [
    "0x12444c"
@@ -10356,7 +10356,7 @@
   "ram": "0x8014ebb4",
   "group": "exe_sdata",
   "jp": "ライア",
-  "en": "Lyra",
+  "en": "Laia",
   "max": 7,
   "ptrs": [
    "0x1243c0"

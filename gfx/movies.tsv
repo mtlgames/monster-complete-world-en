@@ -1,0 +1,145 @@
+# movie, frame where the Japanese is fully visible, x,y,w,h, style, anchor, text (| = new line). See tools/movie.py
+# frame `roll`: y is on the unrolled staff roll. `1540r`: it rolls in and stands still at frame 1540.
+# `629:639-680:690`: times by hand, where the picture behind misleads the tool: in from 629, solid 639-680, gone at 690
+OP2	30	0,186,320,42	sub	c	I'm off to play!
+OP2	90	100,108,120,21	sub	c	Hey there, lad.
+OP2	112	100,108,120,21	sub	c	Huh?
+OP2	175	0,186,320,42	sub	c	Aren't you entering|the MonCom Tournament?
+OP2	209:217-241:249	0,186,320,42	sub	c	The Mon... what?
+OP2	300	0,186,320,42	sub	c	You don't know the MonCom Tournament?|You poor thing.
+OP2	370	0,186,320,42	sub	c	Uh... is that so?
+OP2	424	100,108,120,21	sub	c	Right!
+OP2	480	0,186,320,42	sub	c	Whoa! Wait, mister!?
+OP2	535	0,186,320,42	sub	c	Hush up and come along!
+OP2	570	0,186,320,42	sub	c	Aaaaah...
+OP2	615:623-681:691	0,186,320,42	sub	c	Now then, let me teach you|what the MonCom Tournament is.
+OP2	698:706-763:771	0,186,320,42	sub	c	Listen well. At the tournament,|those children over there...
+OP2	820	0,186,320,42	sub	c	...raise the monsters they've caught and|pit them in battle. A harsh battlefield!
+OP2	920	0,186,320,42	sub	c	Monsters are drawn to a child's pure soul,|and entrust themselves to it.
+OP2	1000	0,186,320,42	sub	c	All we old folks can do is watch over them.|Ho ho ho!
+OP2	1090	0,186,320,42	sub	c	Oh, look. It's starting!
+OP2	1190	0,186,320,42	sub	c	The winner is... Kyle, eh?
+OP2	1290	0,186,320,42	sub	c	He's been entering for nearly eight years,|but he always finished second...
+OP2	1390	0,186,320,42	sub	c	Good for him...|He's finally won it this time.
+OP2	1447:1455-1493:1501	0,186,320,42	sub	c	Well, lad?|That was fun, wasn't it?
+OP2	1508:1517-1523:1531	0,186,320,42	sub	c	Yeah!
+OP2	1538:1546-1626:1634	0,186,320,42	sub	c	If you want to be like those children,|start by going to the Dungeon Guild.
+OP2	1725	0,186,320,42	sub	c	That was amazing...|I want to be like that, too.
+OP2	1796	0,186,320,42	sub	c	Wait! Please, wait!
+OP2	1840	0,186,320,42	sub	c	Huh? He's the one from before...
+OP2	1880	0,186,320,42	sub	c	And you are?
+OP2	1940	0,186,320,42	sub	c	I was watching! That match just now!|Congratulations on winning!
+OP2	2020	0,186,320,42	sub	c	Thanks...|But it looks like I'm finished.
+OP2	2100	0,186,320,42	sub	c	My monsters are all leaving me.|That Hiyokomushi is the last one.
+OP2	2165	0,186,320,42	sub	c	But why...?
+OP2	2205	0,186,320,42	sub	c	I've gotten too old...
+OP2	2275	0,186,320,42	sub	c	Haven't you heard?|Monsters are drawn to a child's pure heart.
+OP2	2350	0,186,320,42	sub	c	That's the reason|adults can't stay with monsters.
+OP2	2445	0,186,320,42	sub	c	By the way, that one seems|to have taken a liking to you.
+OP2	2500	0,186,320,42	sub	c	Huh? What? Oh!
+OP2	2536:2544-2557:2566	0,186,320,42	sub	c	Perfect.
+OP2	2566:2573-2611:2618	0,186,320,42	sub	c	I'll leave it with you.
+OP2	2660	0,186,320,42	sub	c	Monsters hardly ever take to someone|at first sight. You've got what it takes.
+OP2	2708:2716-2776:2784	0,186,320,42	sub	c	Be good friends with your monsters,|for my sake, too.
+OP2	2815	0,186,320,42	sub	c	And I'll help you however I can.
+OP2	2970	0,186,320,42	sub	c	All right...|I'll do it. I'll go as far as I can!
+OP1	325	112,119,96,17	name	c	Shingo Kuwana
+OP1	405	112,119,96,17	name	c	Tomohiro Uchiyama
+OP1	455	108,119,104,17	name	c	Takahisa Kochiwa
+OP1	525	112,119,96,17	name	c	Noritoshi Tao
+OP1	597	112,119,96,17	name	c	Tatsunori Nakamura
+OP1	629:639-680:690	112,110,96,36	name	c	Hideto Okada|Kosuke Uchida
+OP1	735	32,50,96,36	name	l	Yusuke Watanuki|Hidetomo Totsuka
+OP1	735	212,187,75,17	name	r	Kei Kawahara
+OP1	805	32,50,104,38	name	l	Ruho Sasaki|Emi Kuboi
+OP1	774:783-832:849	212,192,77,17	name	r	Toru Kobayashi
+OP1	1055	112,119,96,17	name	c	Koichi Ota
+OP3	120	176,147,92,20	title	l	Don't Stop
+OP3	120	176,169,124,16	credit	r	Words and Music: Yoshihisa Hirasaka
+OP3	120	176,185,124,15	credit	r	Arrangement: Kimio Nomura
+OP3	120	176,200,124,16	credit	r	Vocals: Winds
+OP3	330	6,198,308,18	lyric	c	However hard you try, however much you give,
+OP3	440	6,198,308,18	lyric	c	some days the future you drew stays far away.
+OP3	540	6,198,308,18	lyric	c	You move ahead, then find you've slid back,
+OP3	660	6,198,308,18	lyric	c	and sometimes you don't know what to do.
+OP3	750	6,198,308,18	lyric	c	The person beside you looks so happy,
+OP3	860	6,198,308,18	lyric	c	and now and then you curse the gods, but...
+OP3	1020	6,198,308,18	lyric	c	Don't stop, however far the goal may be!
+OP3	1073:1081-1185:1196	6,198,308,18	lyric	c	Don't lose your dream! Don't run from it!
+OP3	1480	78,150,162,18	caption	c	Monster Complete World
+ED	roll	70,393,180,16	roll	c	Shingo Kuwana
+ED	roll	70,519,180,16	roll	c	Tomohiro Uchiyama
+ED	roll	70,641,180,16	roll	c	Noritoshi Tao
+ED	roll	70,710,180,16	roll	c	Takahisa Kochiwa
+ED	roll	70,778,180,16	roll	c	Hideto Okada
+ED	roll	70,797,180,16	roll	c	Kosuke Uchida
+ED	roll	70,848,180,16	roll	c	Kazuaki Taguchi
+ED	roll	70,916,180,16	roll	c	Tatsunori Nakamura
+ED	roll	70,934,180,16	roll	c	Shinnosuke Hino
+ED	roll	70,1003,180,16	roll	c	Ruho Sasaki
+ED	roll	70,1021,180,16	roll	c	Emi Kuboi
+ED	roll	70,1072,180,16	roll	c	Taiga Ota
+ED	roll	70,1155,180,16	roll	c	Toru Kobayashi
+ED	roll	70,1224,180,16	roll	c	Hidetomo Totsuka
+ED	roll	70,1274,180,16	roll	c	Yusuke Watanuki
+ED	roll	70,1361,180,16	roll	c	Kei Kawahara
+ED	roll	70,1412,180,16	roll	c	Tomohiro Saito
+ED	roll	70,1499,180,16	roll	c	Yoshiteru Sato
+ED	roll	70,1549,180,16	roll	c	Masatoshi Ogura
+ED	roll	70,1567,180,16	roll	c	Hirotaka Chiba
+ED	roll	70,1619,180,16	roll	c	Kyoko Munakata
+ED	roll	70,1637,180,16	roll	c	Nami Kasai
+ED	roll	70,1655,180,16	roll	c	Misae Shoji
+ED	roll	70,1759,180,16	roll	c	Masanobu Ohno
+ED	roll	70,1813,180,16	roll	c	Kazuhisa Okada
+ED	roll	70,1850,180,16	roll	c	Don't Stop
+ED	roll	70,1868,180,16	roll	c	Vocals: Winds
+ED	roll	70,1886,180,16	roll	c	Words: Yoshihisa Hirasaka
+ED	roll	70,1904,180,16	roll	c	Music: Yoshihisa Hirasaka
+ED	roll	70,1922,180,16	roll	c	Arrangement: Kimio Nomura
+ED	roll	70,1976,180,16	roll	c	Vocals: Winds
+ED	roll	70,1994,180,16	roll	c	Words: Toshiyuki Kameoka
+ED	roll	70,2012,180,16	roll	c	Music: Toshiyuki Kameoka
+ED	roll	70,2030,180,16	roll	c	Arrangement: Yoshihisa Hirasaka
+ED	roll	70,2067,180,14	roll	c	Cats
+ED	roll	70,2099,180,16	roll	c	Toshinori Numata
+ED	roll	70,2130,180,16	roll	c	Osamu Abukawa
+ED	roll	70,2182,180,16	roll	c	Great King Osamu Kuwabara
+ED	roll	70,2200,180,16	roll	c	Toru Honzawa
+ED	roll	70,2218,180,16	roll	c	Zombie Akiyama
+ED	roll	50,2286,220,16	roll	c	Chiffon ...... RITSUKO
+ED	roll	50,2304,220,16	roll	c	Kyle ...... Satoshi Takanashi
+ED	roll	50,2323,220,16	roll	c	Old Man ...... Koichi Jin
+ED	roll	70,2409,180,16	roll	c	Mitsutaka Yoshiike
+ED	roll	70,2427,180,16	roll	c	Naomi Yoshida
+ED	roll	70,2445,180,16	roll	c	Kazuyuki Inukai
+ED	roll	70,2463,180,16	roll	c	Taisuke Kato
+ED	roll	70,2482,180,16	roll	c	Toshimasa Ota
+ED	roll	70,2500,180,16	roll	c	Takayuki Fukuda
+ED	roll	8,2588,304,16	rollsmall	c	Dengeki PlayStation Dungeon Name Winners
+ED	roll	24,2605,140,16	roll	l	Kazuki Nishikawa
+ED	roll	172,2605,140,16	roll	l	Sayaka Abe
+ED	roll	24,2623,140,16	roll	l	Taiji Kokufu
+ED	roll	8,2661,304,16	rollsmall	c	The PlayStation Monster Contest Winners
+ED	roll	24,2679,140,16	roll	l	Keishi Sakurai
+ED	roll	172,2679,140,16	roll	l	Seiichi Mizushima
+ED	roll	24,2696,140,16	roll	l	Mariko Sugimoto
+ED	roll	172,2696,140,16	roll	l	Naoki Sugimoto
+ED	roll	24,2714,140,16	roll	l	Ryohei Ohama
+ED	roll	172,2714,140,16	roll	l	Yuki Sugimoto
+ED	roll	24,2732,140,16	roll	l	Hiroki Ishibashi
+ED	roll	172,2732,140,16	roll	l	Naoto Kubono
+ED	roll	8,2766,304,16	rollsmall	c	BomBom Monster Contest Winners
+ED	roll	24,2784,140,16	roll	l	Kota Ozaki
+ED	roll	172,2784,140,16	roll	l	Masanobu Miwa
+ED	roll	24,2802,140,16	roll	l	Takato Sakaguchi
+ED	roll	172,2802,140,16	roll	l	Tsubasa Naito
+ED	roll	8,2836,304,16	rollsmall	c	IF Magazine CD Dungeon Contest Winners
+ED	roll	24,2854,140,16	roll	l	Ryo Toki
+ED	roll	172,2854,140,16	roll	l	Emi Shirakawa
+ED	roll	24,2872,140,16	roll	l	Hiroki Kato
+ED	roll	172,2872,140,16	rollsmall	l	Hiromichi Tsukawaki
+ED	roll	70,2961,180,16	roll	c	In Cooperation With
+ED	roll	70,2980,180,16	roll	c	Peanuts Club
+ED	roll	70,3103,180,16	roll	c	Koichi Ota
+ED	1540r	40,100,240,36	roll	c	Produced by|Idea Factory Co., Ltd.
