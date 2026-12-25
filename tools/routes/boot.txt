@@ -1,0 +1,4 @@
+# cold boot -> title menu: wait out the logos, Start skips the opening movie
+2400 -
+10 start
+600 -
