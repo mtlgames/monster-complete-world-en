@@ -8,9 +8,9 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,9 +428,9 @@
   "off": "0x4a",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=16"
  },
  {
@@ -834,9 +834,9 @@
   "off": "0x73",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=12"
  },
  {
@@ -1142,9 +1142,9 @@
   "off": "0x3f",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=7"
  },
  {
@@ -1198,9 +1198,9 @@
   "off": "0x32",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=13"
  },
  {
@@ -1394,9 +1394,9 @@
   "off": "0x5c",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=10"
  },
  {
@@ -1674,9 +1674,9 @@
   "off": "0x7f",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=20"
  },
  {
@@ -1996,9 +1996,9 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "{hero}・・",
-  "en": "",
+  "en": "{hero}...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=16"
  },
  {
@@ -2052,9 +2052,9 @@
   "off": "0x88",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=16"
  },
  {
@@ -2444,9 +2444,9 @@
   "off": "0x75",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=15"
  },
  {
@@ -2486,9 +2486,9 @@
   "off": "0xee",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=15"
  },
  {
@@ -2878,9 +2878,9 @@
   "off": "0x81",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=17"
  },
  {
@@ -2962,9 +2962,9 @@
   "off": "0x71",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=1"
  },
  {
@@ -3018,9 +3018,9 @@
   "off": "0x13",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=11"
  },
  {
@@ -3186,9 +3186,9 @@
   "off": "0x47",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=11"
  },
  {
@@ -3284,9 +3284,9 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=11"
  },
  {
@@ -3312,9 +3312,9 @@
   "off": "0x24",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=11"
  },
  {
@@ -3382,9 +3382,9 @@
   "off": "0x8d",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=11"
  },
  {
@@ -3438,9 +3438,9 @@
   "off": "0xef",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=11"
  },
  {
@@ -3480,9 +3480,9 @@
   "off": "0x150",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=11"
  },
  {
@@ -3732,9 +3732,9 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "{hero}・・",
-  "en": "",
+  "en": "{hero}...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=15"
  },
  {
@@ -3802,9 +3802,9 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "{hero}・・",
-  "en": "",
+  "en": "{hero}...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=16"
  },
  {
@@ -3872,9 +3872,9 @@
   "off": "0x83",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=16"
  },
  {
@@ -4530,9 +4530,9 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=11"
  },
  {
@@ -4642,9 +4642,9 @@
   "off": "0x141",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=0"
  },
  {
@@ -4684,9 +4684,9 @@
   "off": "0x13",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=14"
  },
  {
@@ -4992,9 +4992,9 @@
   "off": "0x64",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=18"
  },
  {
@@ -5076,9 +5076,9 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "{hero}・・",
-  "en": "",
+  "en": "{hero}...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=18"
  },
  {
@@ -5104,9 +5104,9 @@
   "off": "0x4a",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=18"
  },
  {
@@ -5216,9 +5216,9 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "{hero}・・",
-  "en": "",
+  "en": "{hero}...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=18"
  },
  {
@@ -5328,9 +5328,9 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "{hero}・・",
-  "en": "",
+  "en": "{hero}...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=18"
  },
  {
@@ -5398,9 +5398,9 @@
   "off": "0x1f",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=18"
  },
  {
@@ -5454,9 +5454,9 @@
   "off": "0x99",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=18"
  },
  {
@@ -6476,9 +6476,9 @@
   "off": "0x10f",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=20"
  },
  {
@@ -7722,9 +7722,9 @@
   "off": "0x1da",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=19"
  },
  {
@@ -9374,9 +9374,9 @@
   "off": "0x26a",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=5"
  },
  {
@@ -10704,9 +10704,9 @@
   "off": "0x28a",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=4"
  },
  {
@@ -12860,9 +12860,9 @@
   "off": "0x125",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=4"
  },
  {
@@ -15492,9 +15492,9 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=1"
  },
  {
@@ -15562,9 +15562,9 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "ＺＺＺ・・",
-  "en": "",
+  "en": "ＺＺＺ...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=1"
  },
  {
@@ -15576,9 +15576,9 @@
   "off": "0x15",
   "group": "eve_dialogue",
   "jp": "ＺＺＺＺ・・",
-  "en": "",
+  "en": "ＺＺＺＺ...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=1"
  },
  {
@@ -15590,9 +15590,9 @@
   "off": "0x26",
   "group": "eve_dialogue",
   "jp": "ＺＺＺＺＺ・・",
-  "en": "",
+  "en": "ＺＺＺＺＺ...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=1"
  },
  {
@@ -15604,9 +15604,9 @@
   "off": "0x39",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=1"
  },
  {
@@ -17018,9 +17018,9 @@
   "off": "0x93",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=4"
  },
  {
@@ -18026,9 +18026,9 @@
   "off": "0x5c",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=6"
  },
  {
@@ -19958,9 +19958,9 @@
   "off": "0x1b",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20588,9 +20588,9 @@
   "off": "0x5a",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20672,9 +20672,9 @@
   "off": "0x46",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21274,9 +21274,9 @@
   "off": "0x3c",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21512,9 +21512,9 @@
   "off": "0x3c",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21918,9 +21918,9 @@
   "off": "0x5a",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22394,9 +22394,9 @@
   "off": "0x66",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23108,9 +23108,9 @@
   "off": "0x54",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23374,9 +23374,9 @@
   "off": "0x20",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23542,9 +23542,9 @@
   "off": "0x51",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23570,9 +23570,9 @@
   "off": "0x71",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23654,9 +23654,9 @@
   "off": "0x71",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -24074,9 +24074,9 @@
   "off": "0x17e",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -24480,9 +24480,9 @@
   "off": "0x103",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -24578,9 +24578,9 @@
   "off": "0x2e",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -24760,9 +24760,9 @@
   "off": "0x74",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -24956,9 +24956,9 @@
   "off": "0x158",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -25474,9 +25474,9 @@
   "off": "0xf6",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -25992,9 +25992,9 @@
   "off": "0x38",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -26692,9 +26692,9 @@
   "off": "0x90",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27000,9 +27000,9 @@
   "off": "0x42",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27532,9 +27532,9 @@
   "off": "0x49",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27728,9 +27728,9 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=0"
  },
  {
@@ -27742,9 +27742,9 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=0"
  },
  {
@@ -27966,9 +27966,9 @@
   "off": "0x3a",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28204,9 +28204,9 @@
   "off": "0x23",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28372,9 +28372,9 @@
   "off": "0x2c",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28582,9 +28582,9 @@
   "off": "0x32",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28680,9 +28680,9 @@
   "off": "0x19",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28848,9 +28848,9 @@
   "off": "0x43",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29170,9 +29170,9 @@
   "off": "0x43",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29352,9 +29352,9 @@
   "off": "0x23",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29520,9 +29520,9 @@
   "off": "0x2c",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29982,9 +29982,9 @@
   "off": "0x3c",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30094,9 +30094,9 @@
   "off": "0x34",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30276,9 +30276,9 @@
   "off": "0x22",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30430,9 +30430,9 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -30738,9 +30738,9 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31592,9 +31592,9 @@
   "off": "0x67",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31816,9 +31816,9 @@
   "off": "0x2",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31914,9 +31914,9 @@
   "off": "0xfb",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32040,9 +32040,9 @@
   "off": "0xde",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32222,9 +32222,9 @@
   "off": "0x6e",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32418,9 +32418,9 @@
   "off": "0x6e",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32488,9 +32488,9 @@
   "off": "0x12b",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32558,9 +32558,9 @@
   "off": "0x1d6",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32628,9 +32628,9 @@
   "off": "0x51",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32866,9 +32866,9 @@
   "off": "0x123",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32992,9 +32992,9 @@
   "off": "0x2c6",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33118,9 +33118,9 @@
   "off": "0x4b",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33566,9 +33566,9 @@
   "off": "0x5b",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33748,9 +33748,9 @@
   "off": "0x2a",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33804,9 +33804,9 @@
   "off": "0xa0",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33902,9 +33902,9 @@
   "off": "0x5b",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34084,9 +34084,9 @@
   "off": "0x1e",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34154,9 +34154,9 @@
   "off": "0xbb",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34252,9 +34252,9 @@
   "off": "0x63",
   "group": "eve_dialogue",
   "jp": "・・・・・・",
-  "en": "",
+  "en": "...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34644,9 +34644,9 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=0"
  },
  {
@@ -34658,9 +34658,9 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": "speaker=0"
  }
 ]

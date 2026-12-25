@@ -134,9 +134,9 @@
   "ram": "0x80126d0c",
   "group": "tbl_save_defaults_hero",
   "jp": "シフォン",
-  "en": "",
+  "en": "Chiffon",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x50 cap=17"
  },
  {
@@ -148,9 +148,9 @@
   "ram": "0x80126d1d",
   "group": "tbl_save_defaults_team",
   "jp": "シロクマチーム",
-  "en": "",
+  "en": "Team Polar Bear",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x50 cap=17"
  },
  {
@@ -162,9 +162,9 @@
   "ram": "0x80126d5c",
   "group": "tbl_save_defaults_hero",
   "jp": "シフォン",
-  "en": "",
+  "en": "Chiffon",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x50 cap=17"
  },
  {
@@ -176,9 +176,9 @@
   "ram": "0x80126d6d",
   "group": "tbl_save_defaults_team",
   "jp": "シロクマチーム",
-  "en": "",
+  "en": "Team Polar Bear",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x50 cap=17"
  },
  {
@@ -190,9 +190,9 @@
   "ram": "0x80126dac",
   "group": "tbl_save_defaults_hero",
   "jp": "シフォン",
-  "en": "",
+  "en": "Chiffon",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x50 cap=17"
  },
  {
@@ -204,9 +204,9 @@
   "ram": "0x80126dbd",
   "group": "tbl_save_defaults_team",
   "jp": "シロクマチーム",
-  "en": "",
+  "en": "Team Polar Bear",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x50 cap=17"
  },
  {
@@ -218,9 +218,9 @@
   "ram": "0x80126e39",
   "group": "tbl_monsters",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -232,9 +232,9 @@
   "ram": "0x80126e75",
   "group": "tbl_monsters",
   "jp": "ムイムイ",
-  "en": "",
+  "en": "Muimui",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -246,9 +246,9 @@
   "ram": "0x80126eb1",
   "group": "tbl_monsters",
   "jp": "ドクムイ",
-  "en": "",
+  "en": "Toxmui",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -260,9 +260,9 @@
   "ram": "0x80126eed",
   "group": "tbl_monsters",
   "jp": "シルキュー",
-  "en": "",
+  "en": "Silkyu",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -274,9 +274,9 @@
   "ram": "0x80126f29",
   "group": "tbl_monsters",
   "jp": "チョリッパー",
-  "en": "",
+  "en": "Choripper",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -288,9 +288,9 @@
   "ram": "0x80126f65",
   "group": "tbl_monsters",
   "jp": "チュピピ",
-  "en": "",
+  "en": "Chupipi",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -302,9 +302,9 @@
   "ram": "0x80126fa1",
   "group": "tbl_monsters",
   "jp": "チャピピ",
-  "en": "",
+  "en": "Chapipi",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -316,9 +316,9 @@
   "ram": "0x80126fdd",
   "group": "tbl_monsters",
   "jp": "アサシン",
-  "en": "",
+  "en": "Assassin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -330,9 +330,9 @@
   "ram": "0x80127019",
   "group": "tbl_monsters",
   "jp": "オハナボウ",
-  "en": "",
+  "en": "Ohanabo",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -344,9 +344,9 @@
   "ram": "0x80127055",
   "group": "tbl_monsters",
   "jp": "マンドラゴア",
-  "en": "",
+  "en": "Mandragora",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -358,9 +358,9 @@
   "ram": "0x80127091",
   "group": "tbl_monsters",
   "jp": "コダマ",
-  "en": "",
+  "en": "Kodama",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -372,9 +372,9 @@
   "ram": "0x801270cd",
   "group": "tbl_monsters",
   "jp": "テンコ",
-  "en": "",
+  "en": "Tenko",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -386,9 +386,9 @@
   "ram": "0x80127109",
   "group": "tbl_monsters",
   "jp": "チャッカー",
-  "en": "",
+  "en": "Chakker",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -400,9 +400,9 @@
   "ram": "0x80127145",
   "group": "tbl_monsters",
   "jp": "テン",
-  "en": "",
+  "en": "Ten",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -414,9 +414,9 @@
   "ram": "0x80127181",
   "group": "tbl_monsters",
   "jp": "カブリン",
-  "en": "",
+  "en": "Kaburin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -428,9 +428,9 @@
   "ram": "0x801271bd",
   "group": "tbl_monsters",
   "jp": "チクリン",
-  "en": "",
+  "en": "Chikurin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -442,9 +442,9 @@
   "ram": "0x801271f9",
   "group": "tbl_monsters",
   "jp": "ラブリン",
-  "en": "",
+  "en": "Lovrin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -456,9 +456,9 @@
   "ram": "0x80127235",
   "group": "tbl_monsters",
   "jp": "ベビパンダ",
-  "en": "",
+  "en": "Baby Panda",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -470,9 +470,9 @@
   "ram": "0x80127271",
   "group": "tbl_monsters",
   "jp": "イヌパンダ",
-  "en": "",
+  "en": "Dog Panda",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -484,9 +484,9 @@
   "ram": "0x801272ad",
   "group": "tbl_monsters",
   "jp": "ベビピンク",
-  "en": "",
+  "en": "Baby Pink",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -498,9 +498,9 @@
   "ram": "0x801272e9",
   "group": "tbl_monsters",
   "jp": "ピンクレモネード",
-  "en": "",
+  "en": "Pink Lemonade",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -512,9 +512,9 @@
   "ram": "0x80127325",
   "group": "tbl_monsters",
   "jp": "キラーブラック",
-  "en": "",
+  "en": "Killer Black",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -526,9 +526,9 @@
   "ram": "0x80127361",
   "group": "tbl_monsters",
   "jp": "ボムナッポー",
-  "en": "",
+  "en": "Bombnapple",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -540,9 +540,9 @@
   "ram": "0x8012739d",
   "group": "tbl_monsters",
   "jp": "メガボムナッポー",
-  "en": "",
+  "en": "Mega Bombnapple",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -554,9 +554,9 @@
   "ram": "0x801273d9",
   "group": "tbl_monsters",
   "jp": "ギガボムナッポー",
-  "en": "",
+  "en": "Giga Bombnapple",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -568,9 +568,9 @@
   "ram": "0x80127415",
   "group": "tbl_monsters",
   "jp": "キュピーン",
-  "en": "",
+  "en": "Kyupeen",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -582,9 +582,9 @@
   "ram": "0x80127451",
   "group": "tbl_monsters",
   "jp": "バスタード",
-  "en": "",
+  "en": "Bastard",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -596,9 +596,9 @@
   "ram": "0x8012748d",
   "group": "tbl_monsters",
   "jp": "ネオ・バスタード",
-  "en": "",
+  "en": "Neo Bastard",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -610,9 +610,9 @@
   "ram": "0x801274c9",
   "group": "tbl_monsters",
   "jp": "ケルロン",
-  "en": "",
+  "en": "Cerlon",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -624,9 +624,9 @@
   "ram": "0x80127505",
   "group": "tbl_monsters",
   "jp": "ケルベロス",
-  "en": "",
+  "en": "Cerberus",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -638,9 +638,9 @@
   "ram": "0x80127541",
   "group": "tbl_monsters",
   "jp": "ケルベロス・Ｆ",
-  "en": "",
+  "en": "Cerberus F",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -652,9 +652,9 @@
   "ram": "0x8012757d",
   "group": "tbl_monsters",
   "jp": "ゴーグ",
-  "en": "",
+  "en": "Gorg",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -666,9 +666,9 @@
   "ram": "0x801275b9",
   "group": "tbl_monsters",
   "jp": "ブラッドクイーン",
-  "en": "",
+  "en": "Blood Queen",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -680,9 +680,9 @@
   "ram": "0x801275f5",
   "group": "tbl_monsters",
   "jp": "ミーンファウル",
-  "en": "",
+  "en": "Meanfoul",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -694,9 +694,9 @@
   "ram": "0x80127631",
   "group": "tbl_monsters",
   "jp": "ヴィライノース",
-  "en": "",
+  "en": "Villainous",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -708,9 +708,9 @@
   "ram": "0x8012766d",
   "group": "tbl_monsters",
   "jp": "アトゥラスィティ",
-  "en": "",
+  "en": "Atrocity",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -722,9 +722,9 @@
   "ram": "0x801276a9",
   "group": "tbl_monsters",
   "jp": "コインマン",
-  "en": "",
+  "en": "Coinman",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -736,9 +736,9 @@
   "ram": "0x801276e5",
   "group": "tbl_monsters",
   "jp": "オウサマコイン",
-  "en": "",
+  "en": "King Coin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -750,9 +750,9 @@
   "ram": "0x80127721",
   "group": "tbl_monsters",
   "jp": "プレミアコイン",
-  "en": "",
+  "en": "Premium Coin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -764,9 +764,9 @@
   "ram": "0x8012775d",
   "group": "tbl_monsters",
   "jp": "タマゴムシ",
-  "en": "",
+  "en": "Tamagomushi",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -778,9 +778,9 @@
   "ram": "0x80127799",
   "group": "tbl_monsters",
   "jp": "ヒヨコムシ",
-  "en": "",
+  "en": "Hiyokomushi",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -792,9 +792,9 @@
   "ram": "0x801277d5",
   "group": "tbl_monsters",
   "jp": "ピヨコムシ",
-  "en": "",
+  "en": "Piyokomushi",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -806,9 +806,9 @@
   "ram": "0x80127811",
   "group": "tbl_monsters",
   "jp": "ジゴクノトサカ",
-  "en": "",
+  "en": "Hell's Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -820,9 +820,9 @@
   "ram": "0x8012784d",
   "group": "tbl_monsters",
   "jp": "ミー",
-  "en": "",
+  "en": "Mii",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -834,9 +834,9 @@
   "ram": "0x80127889",
   "group": "tbl_monsters",
   "jp": "インプ",
-  "en": "",
+  "en": "Imp",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -848,9 +848,9 @@
   "ram": "0x801278c5",
   "group": "tbl_monsters",
   "jp": "シェイムリス",
-  "en": "",
+  "en": "Shameless",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -862,9 +862,9 @@
   "ram": "0x80127901",
   "group": "tbl_monsters",
   "jp": "プチプチ",
-  "en": "",
+  "en": "Puchipuchi",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -876,9 +876,9 @@
   "ram": "0x8012793d",
   "group": "tbl_monsters",
   "jp": "ゴースト",
-  "en": "",
+  "en": "Ghost",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -890,9 +890,9 @@
   "ram": "0x80127979",
   "group": "tbl_monsters",
   "jp": "マミー",
-  "en": "",
+  "en": "Mummy",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -904,9 +904,9 @@
   "ram": "0x801279b5",
   "group": "tbl_monsters",
   "jp": "ワイバーン",
-  "en": "",
+  "en": "Wyvern",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -918,9 +918,9 @@
   "ram": "0x801279f1",
   "group": "tbl_monsters",
   "jp": "カシュシリアス",
-  "en": "",
+  "en": "Kashusirius",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -932,9 +932,9 @@
   "ram": "0x80127a2d",
   "group": "tbl_monsters",
   "jp": "コボルト",
-  "en": "",
+  "en": "Kobold",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -946,9 +946,9 @@
   "ram": "0x80127a69",
   "group": "tbl_monsters",
   "jp": "ガリアンコボルト",
-  "en": "",
+  "en": "Galian Kobold",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -960,9 +960,9 @@
   "ram": "0x80127aa5",
   "group": "tbl_monsters",
   "jp": "ゴブリン",
-  "en": "",
+  "en": "Goblin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -974,9 +974,9 @@
   "ram": "0x80127ae1",
   "group": "tbl_monsters",
   "jp": "ピーピー",
-  "en": "",
+  "en": "Peepy",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -988,9 +988,9 @@
   "ram": "0x80127b1d",
   "group": "tbl_monsters",
   "jp": "ハーピー",
-  "en": "",
+  "en": "Harpy",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1002,9 +1002,9 @@
   "ram": "0x80127b59",
   "group": "tbl_monsters",
   "jp": "ガルーダ",
-  "en": "",
+  "en": "Garuda",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1016,9 +1016,9 @@
   "ram": "0x80127b95",
   "group": "tbl_monsters",
   "jp": "スパーク",
-  "en": "",
+  "en": "Spark",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1030,9 +1030,9 @@
   "ram": "0x80127bd1",
   "group": "tbl_monsters",
   "jp": "デーモン",
-  "en": "",
+  "en": "Demon",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1044,9 +1044,9 @@
   "ram": "0x80127c0d",
   "group": "tbl_monsters",
   "jp": "Ｇ・デーモン",
-  "en": "",
+  "en": "G-Demon",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1058,9 +1058,9 @@
   "ram": "0x80127c49",
   "group": "tbl_monsters",
   "jp": "サターンＸ",
-  "en": "",
+  "en": "Saturn X",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1072,9 +1072,9 @@
   "ram": "0x80127c85",
   "group": "tbl_monsters",
   "jp": "ドラパピー",
-  "en": "",
+  "en": "Drapuppy",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1086,9 +1086,9 @@
   "ram": "0x80127cc1",
   "group": "tbl_monsters",
   "jp": "ドラゴン",
-  "en": "",
+  "en": "Dragon",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1100,9 +1100,9 @@
   "ram": "0x80127cfd",
   "group": "tbl_monsters",
   "jp": "フレアルディアス",
-  "en": "",
+  "en": "Flarealdias",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1114,9 +1114,9 @@
   "ram": "0x80127d39",
   "group": "tbl_monsters",
   "jp": "バラハム",
-  "en": "",
+  "en": "Baraham",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1128,9 +1128,9 @@
   "ram": "0x80127d75",
   "group": "tbl_monsters",
   "jp": "アビスフィアー",
-  "en": "",
+  "en": "Abyss Fear",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1142,9 +1142,9 @@
   "ram": "0x80127db1",
   "group": "tbl_monsters",
   "jp": "シルフィード",
-  "en": "",
+  "en": "Sylpheed",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1156,9 +1156,9 @@
   "ram": "0x80127ded",
   "group": "tbl_monsters",
   "jp": "クレリューフ",
-  "en": "",
+  "en": "Kreluf",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1170,9 +1170,9 @@
   "ram": "0x80127e29",
   "group": "tbl_monsters",
   "jp": "エンパイア",
-  "en": "",
+  "en": "Empire",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1184,9 +1184,9 @@
   "ram": "0x80127e65",
   "group": "tbl_monsters",
   "jp": "ダブルエックス",
-  "en": "",
+  "en": "Double X",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1198,9 +1198,9 @@
   "ram": "0x80127ea1",
   "group": "tbl_monsters",
   "jp": "ナイトメア",
-  "en": "",
+  "en": "Nightmare",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1212,9 +1212,9 @@
   "ram": "0x80127edd",
   "group": "tbl_monsters",
   "jp": "ペン",
-  "en": "",
+  "en": "Pen",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1226,9 +1226,9 @@
   "ram": "0x80127f19",
   "group": "tbl_monsters",
   "jp": "マリリン",
-  "en": "",
+  "en": "Marilyn",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1240,9 +1240,9 @@
   "ram": "0x80127f55",
   "group": "tbl_monsters",
   "jp": "チロル",
-  "en": "",
+  "en": "Tirol",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1254,9 +1254,9 @@
   "ram": "0x80127f91",
   "group": "tbl_monsters",
   "jp": "チロリン",
-  "en": "",
+  "en": "Tirolin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1268,9 +1268,9 @@
   "ram": "0x80127fcd",
   "group": "tbl_monsters",
   "jp": "アップルラビー",
-  "en": "",
+  "en": "Apple Rabby",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1282,9 +1282,9 @@
   "ram": "0x80128009",
   "group": "tbl_monsters",
   "jp": "カッター",
-  "en": "",
+  "en": "Cutter",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1296,9 +1296,9 @@
   "ram": "0x80128045",
   "group": "tbl_monsters",
   "jp": "バフー",
-  "en": "",
+  "en": "Buffoo",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1310,9 +1310,9 @@
   "ram": "0x80128081",
   "group": "tbl_monsters",
   "jp": "バフフーン",
-  "en": "",
+  "en": "Buffoon",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1324,9 +1324,9 @@
   "ram": "0x801280bd",
   "group": "tbl_monsters",
   "jp": "サンタクロウシ",
-  "en": "",
+  "en": "Santa Claushi",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1338,9 +1338,9 @@
   "ram": "0x801280f9",
   "group": "tbl_monsters",
   "jp": "ツノマリン",
-  "en": "",
+  "en": "Tsunomarin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1352,9 +1352,9 @@
   "ram": "0x80128135",
   "group": "tbl_monsters",
   "jp": "ドリリュー",
-  "en": "",
+  "en": "Drilyu",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1366,9 +1366,9 @@
   "ram": "0x80128171",
   "group": "tbl_monsters",
   "jp": "ワイドス",
-  "en": "",
+  "en": "Widos",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1380,9 +1380,9 @@
   "ram": "0x801281ad",
   "group": "tbl_monsters",
   "jp": "イエティ",
-  "en": "",
+  "en": "Yeti",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1394,9 +1394,9 @@
   "ram": "0x801281e9",
   "group": "tbl_monsters",
   "jp": "フロストドラゴン",
-  "en": "",
+  "en": "Frost Dragon",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1408,9 +1408,9 @@
   "ram": "0x80128225",
   "group": "tbl_monsters",
   "jp": "クリネオ",
-  "en": "",
+  "en": "Clineo",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1422,9 +1422,9 @@
   "ram": "0x80128261",
   "group": "tbl_monsters",
   "jp": "ピカピカ",
-  "en": "",
+  "en": "Pikapika",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1436,9 +1436,9 @@
   "ram": "0x8012829d",
   "group": "tbl_monsters",
   "jp": "ミラージュ",
-  "en": "",
+  "en": "Mirage",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1450,9 +1450,9 @@
   "ram": "0x801282d9",
   "group": "tbl_monsters",
   "jp": "ウニボー",
-  "en": "",
+  "en": "Unibo",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1464,9 +1464,9 @@
   "ram": "0x80128315",
   "group": "tbl_monsters",
   "jp": "トゲトゲス",
-  "en": "",
+  "en": "Togetoges",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1478,9 +1478,9 @@
   "ram": "0x80128351",
   "group": "tbl_monsters",
   "jp": "マリン",
-  "en": "",
+  "en": "Marin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1492,9 +1492,9 @@
   "ram": "0x8012838d",
   "group": "tbl_monsters",
   "jp": "アクアスター",
-  "en": "",
+  "en": "Aqua Star",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1506,9 +1506,9 @@
   "ram": "0x801283c9",
   "group": "tbl_monsters",
   "jp": "ファラウェイ",
-  "en": "",
+  "en": "Faraway",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1520,9 +1520,9 @@
   "ram": "0x80128405",
   "group": "tbl_monsters",
   "jp": "ギョジ",
-  "en": "",
+  "en": "Gyoji",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1534,9 +1534,9 @@
   "ram": "0x80128441",
   "group": "tbl_monsters",
   "jp": "タコカリン",
-  "en": "",
+  "en": "Takokarin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1548,9 +1548,9 @@
   "ram": "0x8012847d",
   "group": "tbl_monsters",
   "jp": "イコ",
-  "en": "",
+  "en": "Iko",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1562,9 +1562,9 @@
   "ram": "0x801284b9",
   "group": "tbl_monsters",
   "jp": "サイコスコープ",
-  "en": "",
+  "en": "Psychoscope",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1576,9 +1576,9 @@
   "ram": "0x801284f5",
   "group": "tbl_monsters",
   "jp": "ヤリヤリ",
-  "en": "",
+  "en": "Yariyari",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1590,9 +1590,9 @@
   "ram": "0x80128531",
   "group": "tbl_monsters",
   "jp": "グランドクロス",
-  "en": "",
+  "en": "Grand Cross",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1604,9 +1604,9 @@
   "ram": "0x8012856d",
   "group": "tbl_monsters",
   "jp": "チョキ",
-  "en": "",
+  "en": "Choki",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1618,9 +1618,9 @@
   "ram": "0x801285a9",
   "group": "tbl_monsters",
   "jp": "デスクラブ",
-  "en": "",
+  "en": "Death Crab",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1632,9 +1632,9 @@
   "ram": "0x801285e5",
   "group": "tbl_monsters",
   "jp": "ミッドナイト",
-  "en": "",
+  "en": "Midnight",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1646,9 +1646,9 @@
   "ram": "0x80128621",
   "group": "tbl_monsters",
   "jp": "サタンシャーク",
-  "en": "",
+  "en": "Satan Shark",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1660,9 +1660,9 @@
   "ram": "0x8012865d",
   "group": "tbl_monsters",
   "jp": "ポポス",
-  "en": "",
+  "en": "Popos",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1674,9 +1674,9 @@
   "ram": "0x80128699",
   "group": "tbl_monsters",
   "jp": "ポペス",
-  "en": "",
+  "en": "Popez",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1688,9 +1688,9 @@
   "ram": "0x801286d5",
   "group": "tbl_monsters",
   "jp": "ポセイドン",
-  "en": "",
+  "en": "Poseidon",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1702,9 +1702,9 @@
   "ram": "0x80128711",
   "group": "tbl_monsters",
   "jp": "タマリン",
-  "en": "",
+  "en": "Tamarin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1716,9 +1716,9 @@
   "ram": "0x8012874d",
   "group": "tbl_monsters",
   "jp": "ゴルディオ",
-  "en": "",
+  "en": "Goldio",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1730,9 +1730,9 @@
   "ram": "0x80128789",
   "group": "tbl_monsters",
   "jp": "ケロンパ",
-  "en": "",
+  "en": "Keronpa",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1744,9 +1744,9 @@
   "ram": "0x801287c5",
   "group": "tbl_monsters",
   "jp": "セイレーン",
-  "en": "",
+  "en": "Siren",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1758,9 +1758,9 @@
   "ram": "0x80128801",
   "group": "tbl_monsters",
   "jp": "ドーロ",
-  "en": "",
+  "en": "Doro",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1772,9 +1772,9 @@
   "ram": "0x8012883d",
   "group": "tbl_monsters",
   "jp": "ドレクン",
-  "en": "",
+  "en": "Drekun",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1786,9 +1786,9 @@
   "ram": "0x80128879",
   "group": "tbl_monsters",
   "jp": "ドレイク",
-  "en": "",
+  "en": "Drake",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1800,9 +1800,9 @@
   "ram": "0x801288b5",
   "group": "tbl_monsters",
   "jp": "タトト",
-  "en": "",
+  "en": "Tatoto",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1814,9 +1814,9 @@
   "ram": "0x801288f1",
   "group": "tbl_monsters",
   "jp": "タトールス",
-  "en": "",
+  "en": "Tatorus",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1828,9 +1828,9 @@
   "ram": "0x8012892d",
   "group": "tbl_monsters",
   "jp": "ライトニング",
-  "en": "",
+  "en": "Lightning",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1842,9 +1842,9 @@
   "ram": "0x80128969",
   "group": "tbl_monsters",
   "jp": "カラス",
-  "en": "",
+  "en": "Crow",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1856,9 +1856,9 @@
   "ram": "0x801289a5",
   "group": "tbl_monsters",
   "jp": "カピ",
-  "en": "",
+  "en": "Kapi",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1870,9 +1870,9 @@
   "ram": "0x801289e1",
   "group": "tbl_monsters",
   "jp": "キピ",
-  "en": "",
+  "en": "Kipi",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1884,9 +1884,9 @@
   "ram": "0x80128a1d",
   "group": "tbl_monsters",
   "jp": "ムーワ",
-  "en": "",
+  "en": "Moowa",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1898,9 +1898,9 @@
   "ram": "0x80128a59",
   "group": "tbl_monsters",
   "jp": "デスムーワ",
-  "en": "",
+  "en": "Death Moowa",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1912,9 +1912,9 @@
   "ram": "0x80128a95",
   "group": "tbl_monsters",
   "jp": "バジリスク",
-  "en": "",
+  "en": "Basilisk",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1926,9 +1926,9 @@
   "ram": "0x80128ad1",
   "group": "tbl_monsters",
   "jp": "リザガン",
-  "en": "",
+  "en": "Lizagan",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1940,9 +1940,9 @@
   "ram": "0x80128b0d",
   "group": "tbl_monsters",
   "jp": "リザンガ",
-  "en": "",
+  "en": "Lizanga",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1954,9 +1954,9 @@
   "ram": "0x80128b49",
   "group": "tbl_monsters",
   "jp": "リザンガ・ＶＸ",
-  "en": "",
+  "en": "Lizanga VX",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1968,9 +1968,9 @@
   "ram": "0x80128b85",
   "group": "tbl_monsters",
   "jp": "ブラック・ＶＸ",
-  "en": "",
+  "en": "Black VX",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1982,9 +1982,9 @@
   "ram": "0x80128bc1",
   "group": "tbl_monsters",
   "jp": "パク",
-  "en": "",
+  "en": "Paku",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -1996,9 +1996,9 @@
   "ram": "0x80128bfd",
   "group": "tbl_monsters",
   "jp": "パクーパ",
-  "en": "",
+  "en": "Pakoopa",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2010,9 +2010,9 @@
   "ram": "0x80128c39",
   "group": "tbl_monsters",
   "jp": "ブラスグ",
-  "en": "",
+  "en": "Blasg",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2024,9 +2024,9 @@
   "ram": "0x80128c75",
   "group": "tbl_monsters",
   "jp": "ネッシャー",
-  "en": "",
+  "en": "Nessher",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2038,9 +2038,9 @@
   "ram": "0x80128cb1",
   "group": "tbl_monsters",
   "jp": "クロスネッシャー",
-  "en": "",
+  "en": "Cross Nessher",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2052,9 +2052,9 @@
   "ram": "0x80128ced",
   "group": "tbl_monsters",
   "jp": "コロ",
-  "en": "",
+  "en": "Koro",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2066,9 +2066,9 @@
   "ram": "0x80128d29",
   "group": "tbl_monsters",
   "jp": "ランディータ",
-  "en": "",
+  "en": "Landita",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2080,9 +2080,9 @@
   "ram": "0x80128d65",
   "group": "tbl_monsters",
   "jp": "キリングバット",
-  "en": "",
+  "en": "Killing Bat",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2094,9 +2094,9 @@
   "ram": "0x80128da1",
   "group": "tbl_monsters",
   "jp": "ピク",
-  "en": "",
+  "en": "Piku",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2108,9 +2108,9 @@
   "ram": "0x80128ddd",
   "group": "tbl_monsters",
   "jp": "ウィスプ",
-  "en": "",
+  "en": "Wisp",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2122,9 +2122,9 @@
   "ram": "0x80128e19",
   "group": "tbl_monsters",
   "jp": "ゾンミー",
-  "en": "",
+  "en": "Zommy",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2136,9 +2136,9 @@
   "ram": "0x80128e55",
   "group": "tbl_monsters",
   "jp": "アッキー",
-  "en": "",
+  "en": "Akkie",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2150,9 +2150,9 @@
   "ram": "0x80128e91",
   "group": "tbl_monsters",
   "jp": "コッツー",
-  "en": "",
+  "en": "Kottsu",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2164,9 +2164,9 @@
   "ram": "0x80128ecd",
   "group": "tbl_monsters",
   "jp": "コッツーナイト",
-  "en": "",
+  "en": "Kottsu Knight",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2178,9 +2178,9 @@
   "ram": "0x80128f09",
   "group": "tbl_monsters",
   "jp": "モノ",
-  "en": "",
+  "en": "Mono",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2192,9 +2192,9 @@
   "ram": "0x80128f45",
   "group": "tbl_monsters",
   "jp": "モノース",
-  "en": "",
+  "en": "Monos",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2206,9 +2206,9 @@
   "ram": "0x80128f81",
   "group": "tbl_monsters",
   "jp": "ドラゴンゾンビ",
-  "en": "",
+  "en": "Dragon Zombie",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2220,9 +2220,9 @@
   "ram": "0x80128fbd",
   "group": "tbl_monsters",
   "jp": "シャド",
-  "en": "",
+  "en": "Shado",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2234,9 +2234,9 @@
   "ram": "0x80128ff9",
   "group": "tbl_monsters",
   "jp": "タベロン",
-  "en": "",
+  "en": "Taberon",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2248,9 +2248,9 @@
   "ram": "0x80129035",
   "group": "tbl_monsters",
   "jp": "フンドウ",
-  "en": "",
+  "en": "Fundo",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2262,9 +2262,9 @@
   "ram": "0x80129071",
   "group": "tbl_monsters",
   "jp": "カザステ",
-  "en": "",
+  "en": "Kazasute",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2276,9 +2276,9 @@
   "ram": "0x801290ad",
   "group": "tbl_monsters",
   "jp": "キノピー",
-  "en": "",
+  "en": "Kinopi",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2290,9 +2290,9 @@
   "ram": "0x801290e9",
   "group": "tbl_monsters",
   "jp": "ギョジー",
-  "en": "",
+  "en": "Gyojee",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2304,9 +2304,9 @@
   "ram": "0x80129125",
   "group": "tbl_monsters",
   "jp": "プラチナチケット",
-  "en": "",
+  "en": "Platinum Ticket",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2318,9 +2318,9 @@
   "ram": "0x80129161",
   "group": "tbl_monsters",
   "jp": "アンマン",
-  "en": "",
+  "en": "Anman",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2332,9 +2332,9 @@
   "ram": "0x8012919d",
   "group": "tbl_monsters",
   "jp": "カルキ",
-  "en": "",
+  "en": "Karuki",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2346,9 +2346,9 @@
   "ram": "0x801291d9",
   "group": "tbl_monsters",
   "jp": "カラテン",
-  "en": "",
+  "en": "Karaten",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2360,9 +2360,9 @@
   "ram": "0x80129215",
   "group": "tbl_monsters",
   "jp": "ガオウ",
-  "en": "",
+  "en": "Gaoh",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2374,9 +2374,9 @@
   "ram": "0x80129251",
   "group": "tbl_monsters",
   "jp": "スナイパー",
-  "en": "",
+  "en": "Sniper",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2388,9 +2388,9 @@
   "ram": "0x8012928d",
   "group": "tbl_monsters",
   "jp": "イズナ",
-  "en": "",
+  "en": "Izuna",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2402,9 +2402,9 @@
   "ram": "0x801292c9",
   "group": "tbl_monsters",
   "jp": "ミタマン",
-  "en": "",
+  "en": "Mitaman",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2416,9 +2416,9 @@
   "ram": "0x80129305",
   "group": "tbl_monsters",
   "jp": "パルック",
-  "en": "",
+  "en": "Palook",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2430,9 +2430,9 @@
   "ram": "0x80129341",
   "group": "tbl_monsters",
   "jp": "ニャンカン",
-  "en": "",
+  "en": "Nyankan",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2444,9 +2444,9 @@
   "ram": "0x8012937d",
   "group": "tbl_monsters",
   "jp": "ロムジェル",
-  "en": "",
+  "en": "Romgel",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2458,9 +2458,9 @@
   "ram": "0x801293b9",
   "group": "tbl_monsters",
   "jp": "ヒマワリムシ",
-  "en": "",
+  "en": "Himawarimushi",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2472,9 +2472,9 @@
   "ram": "0x801293f5",
   "group": "tbl_monsters",
   "jp": "ドリルムシ",
-  "en": "",
+  "en": "Drillmushi",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2486,9 +2486,9 @@
   "ram": "0x80129431",
   "group": "tbl_monsters",
   "jp": "パープルサンダー",
-  "en": "",
+  "en": "Purple Thunder",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2500,9 +2500,9 @@
   "ram": "0x8012946d",
   "group": "tbl_monsters",
   "jp": "ゲロック",
-  "en": "",
+  "en": "Gerokku",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2514,9 +2514,9 @@
   "ram": "0x801294a9",
   "group": "tbl_monsters",
   "jp": "ゲドリン",
-  "en": "",
+  "en": "Gedorin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2528,9 +2528,9 @@
   "ram": "0x801294e5",
   "group": "tbl_monsters",
   "jp": "サーピー",
-  "en": "",
+  "en": "Serpy",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2542,9 +2542,9 @@
   "ram": "0x80129521",
   "group": "tbl_monsters",
   "jp": "ギターヒーロー",
-  "en": "",
+  "en": "Guitar Hero",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2556,9 +2556,9 @@
   "ram": "0x8012955d",
   "group": "tbl_monsters",
   "jp": "モチニゲ",
-  "en": "",
+  "en": "Mochinige",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2570,9 +2570,9 @@
   "ram": "0x80129599",
   "group": "tbl_monsters",
   "jp": "リザージュ",
-  "en": "",
+  "en": "Lizarge",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2584,9 +2584,9 @@
   "ram": "0x801295d5",
   "group": "tbl_monsters",
   "jp": "ハックルドック",
-  "en": "",
+  "en": "Huckledock",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2598,9 +2598,9 @@
   "ram": "0x80129611",
   "group": "tbl_monsters",
   "jp": "ゾンビユウイチ",
-  "en": "",
+  "en": "Zombie Yuichi",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2612,9 +2612,9 @@
   "ram": "0x8012964d",
   "group": "tbl_monsters",
   "jp": "マホウジゾウ",
-  "en": "",
+  "en": "Magic Jizo",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2626,9 +2626,9 @@
   "ram": "0x80129689",
   "group": "tbl_monsters",
   "jp": "ピクマル",
-  "en": "",
+  "en": "Pikumaru",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2640,9 +2640,9 @@
   "ram": "0x801296c5",
   "group": "tbl_monsters",
   "jp": "ダイヤヘッズ",
-  "en": "",
+  "en": "Diamond Heads",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2654,9 +2654,9 @@
   "ram": "0x80129701",
   "group": "tbl_monsters",
   "jp": "バルーンボム",
-  "en": "",
+  "en": "Balloon Bomb",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2668,9 +2668,9 @@
   "ram": "0x8012973d",
   "group": "tbl_monsters",
   "jp": "マジシャン",
-  "en": "",
+  "en": "Magician",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2682,9 +2682,9 @@
   "ram": "0x80129779",
   "group": "tbl_monsters",
   "jp": "コオリソルジャー",
-  "en": "",
+  "en": "Ice Soldier",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2696,9 +2696,9 @@
   "ram": "0x801297b5",
   "group": "tbl_monsters",
   "jp": "ホノオソルジャー",
-  "en": "",
+  "en": "Fire Soldier",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2710,9 +2710,9 @@
   "ram": "0x801297f1",
   "group": "tbl_monsters",
   "jp": "カゼソルジャー",
-  "en": "",
+  "en": "Wind Soldier",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2724,9 +2724,9 @@
   "ram": "0x8012982d",
   "group": "tbl_monsters",
   "jp": "エビロボ",
-  "en": "",
+  "en": "Shrimp Robo",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2738,9 +2738,9 @@
   "ram": "0x80129869",
   "group": "tbl_monsters",
   "jp": "タコウィンナー",
-  "en": "",
+  "en": "Octo Wiener",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x3c cap=17"
  },
  {
@@ -2752,9 +2752,9 @@
   "ram": "0x8012cbf9",
   "group": "tbl_init_party_mon",
   "jp": "ヒヨコムシ",
-  "en": "",
+  "en": "Hiyokomushi",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -2766,9 +2766,9 @@
   "ram": "0x8012d7bd",
   "group": "tbl_init_items",
   "jp": "みずみずしい葉",
-  "en": "",
+  "en": "Fresh Leaf",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -2780,9 +2780,9 @@
   "ram": "0x8012d7d7",
   "group": "tbl_init_items",
   "jp": "元気水",
-  "en": "",
+  "en": "Pep Water",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -2794,9 +2794,9 @@
   "ram": "0x8012d7f1",
   "group": "tbl_init_items",
   "jp": "スカラベ",
-  "en": "",
+  "en": "Scarab",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -2808,9 +2808,9 @@
   "ram": "0x8012dac9",
   "group": "tbl_item_template",
   "jp": "謎の物体",
-  "en": "",
+  "en": "Mystery Object",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -2822,9 +2822,9 @@
   "ram": "0x8012db4d",
   "group": "tbl_items",
   "jp": "謎の物体",
-  "en": "",
+  "en": "Mystery Object",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -2836,9 +2836,9 @@
   "ram": "0x8012db67",
   "group": "tbl_items",
   "jp": "元気水",
-  "en": "",
+  "en": "Pep Water",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -2850,9 +2850,9 @@
   "ram": "0x8012db81",
   "group": "tbl_items",
   "jp": "超元気水",
-  "en": "",
+  "en": "Super Pep Water",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -2864,9 +2864,9 @@
   "ram": "0x8012db9b",
   "group": "tbl_items",
   "jp": "超元気水グレイト",
-  "en": "",
+  "en": "Great Pep Water",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -2878,9 +2878,9 @@
   "ram": "0x8012dbb5",
   "group": "tbl_items",
   "jp": "毒消し水",
-  "en": "",
+  "en": "Antidote Water",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -2892,9 +2892,9 @@
   "ram": "0x8012dbcf",
   "group": "tbl_items",
   "jp": "眠気覚ましの薬",
-  "en": "",
+  "en": "Waking Medicine",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -2906,9 +2906,9 @@
   "ram": "0x8012dbe9",
   "group": "tbl_items",
   "jp": "石化治しの水",
-  "en": "",
+  "en": "Stone Cure Water",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -2920,9 +2920,9 @@
   "ram": "0x8012dc03",
   "group": "tbl_items",
   "jp": "神秘の水",
-  "en": "",
+  "en": "Mystic Water",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -2934,9 +2934,9 @@
   "ram": "0x8012dc1d",
   "group": "tbl_items",
   "jp": "長寿の霊水",
-  "en": "",
+  "en": "Longevity Elixir",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -2948,9 +2948,9 @@
   "ram": "0x8012dc37",
   "group": "tbl_items",
   "jp": "増強の霊水",
-  "en": "",
+  "en": "Power Elixir",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -2962,9 +2962,9 @@
   "ram": "0x8012dc51",
   "group": "tbl_items",
   "jp": "守護の霊水",
-  "en": "",
+  "en": "Guard Elixir",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -2976,9 +2976,9 @@
   "ram": "0x8012dc6b",
   "group": "tbl_items",
   "jp": "速動の霊水",
-  "en": "",
+  "en": "Swift Elixir",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -2990,9 +2990,9 @@
   "ram": "0x8012dc85",
   "group": "tbl_items",
   "jp": "魔法の霊水",
-  "en": "",
+  "en": "Magic Elixir",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3004,9 +3004,9 @@
   "ram": "0x8012dc9f",
   "group": "tbl_items",
   "jp": "スカラベ",
-  "en": "",
+  "en": "Scarab",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3018,9 +3018,9 @@
   "ram": "0x8012dcb9",
   "group": "tbl_items",
   "jp": "謎の紋章",
-  "en": "",
+  "en": "Mystery Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3032,9 +3032,9 @@
   "ram": "0x8012dcd3",
   "group": "tbl_items",
   "jp": "謎の紋章",
-  "en": "",
+  "en": "Mystery Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3046,9 +3046,9 @@
   "ram": "0x8012dced",
   "group": "tbl_items",
   "jp": "謎の紋章",
-  "en": "",
+  "en": "Mystery Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3060,9 +3060,9 @@
   "ram": "0x8012dd07",
   "group": "tbl_items",
   "jp": "謎の紋章",
-  "en": "",
+  "en": "Mystery Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3074,9 +3074,9 @@
   "ram": "0x8012dd21",
   "group": "tbl_items",
   "jp": "謎の紋章",
-  "en": "",
+  "en": "Mystery Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3088,9 +3088,9 @@
   "ram": "0x8012dd3b",
   "group": "tbl_items",
   "jp": "謎の紋章",
-  "en": "",
+  "en": "Mystery Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3102,9 +3102,9 @@
   "ram": "0x8012dd55",
   "group": "tbl_items",
   "jp": "謎の紋章",
-  "en": "",
+  "en": "Mystery Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3116,9 +3116,9 @@
   "ram": "0x8012dd6f",
   "group": "tbl_items",
   "jp": "謎の紋章",
-  "en": "",
+  "en": "Mystery Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3130,9 +3130,9 @@
   "ram": "0x8012dd89",
   "group": "tbl_items",
   "jp": "なにかの指輪",
-  "en": "",
+  "en": "Some Kind of Ring",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3144,9 +3144,9 @@
   "ram": "0x8012dda3",
   "group": "tbl_items",
   "jp": "光りそうな指輪",
-  "en": "",
+  "en": "Shiny-ish Ring",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3158,9 +3158,9 @@
   "ram": "0x8012ddbd",
   "group": "tbl_items",
   "jp": "神秘の指輪",
-  "en": "",
+  "en": "Mystic Ring",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3172,9 +3172,9 @@
   "ram": "0x8012ddd7",
   "group": "tbl_items",
   "jp": "変な輪",
-  "en": "",
+  "en": "Odd Ring",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3186,9 +3186,9 @@
   "ram": "0x8012ddf1",
   "group": "tbl_items",
   "jp": "謎の紋章",
-  "en": "",
+  "en": "Mystery Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3200,9 +3200,9 @@
   "ram": "0x8012de0b",
   "group": "tbl_items",
   "jp": "謎の紋章",
-  "en": "",
+  "en": "Mystery Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3214,9 +3214,9 @@
   "ram": "0x8012de25",
   "group": "tbl_items",
   "jp": "謎の紋章",
-  "en": "",
+  "en": "Mystery Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3228,9 +3228,9 @@
   "ram": "0x8012de3f",
   "group": "tbl_items",
   "jp": "謎の紋章",
-  "en": "",
+  "en": "Mystery Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3242,9 +3242,9 @@
   "ram": "0x8012de59",
   "group": "tbl_items",
   "jp": "修行の心得",
-  "en": "",
+  "en": "Training Tenets",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3256,9 +3256,9 @@
   "ram": "0x8012de73",
   "group": "tbl_items",
   "jp": "聖の紋章",
-  "en": "",
+  "en": "Holy Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3270,9 +3270,9 @@
   "ram": "0x8012de8d",
   "group": "tbl_items",
   "jp": "死の紋章",
-  "en": "",
+  "en": "Death Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3284,9 +3284,9 @@
   "ram": "0x8012dea7",
   "group": "tbl_items",
   "jp": "瞬の紋章",
-  "en": "",
+  "en": "Instant Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3298,9 +3298,9 @@
   "ram": "0x8012dec1",
   "group": "tbl_items",
   "jp": "天の紋章",
-  "en": "",
+  "en": "Heaven Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3312,9 +3312,9 @@
   "ram": "0x8012dedb",
   "group": "tbl_items",
   "jp": "邪の紋章",
-  "en": "",
+  "en": "Evil Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3326,9 +3326,9 @@
   "ram": "0x8012def5",
   "group": "tbl_items",
   "jp": "紅蓮の紋章",
-  "en": "",
+  "en": "Inferno Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3340,9 +3340,9 @@
   "ram": "0x8012df0f",
   "group": "tbl_items",
   "jp": "極寒の紋章",
-  "en": "",
+  "en": "Frigid Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3354,9 +3354,9 @@
   "ram": "0x8012df29",
   "group": "tbl_items",
   "jp": "天光の紋章",
-  "en": "",
+  "en": "Radiant Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3368,9 +3368,9 @@
   "ram": "0x8012df43",
   "group": "tbl_items",
   "jp": "大地の紋章",
-  "en": "",
+  "en": "Earth Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3382,9 +3382,9 @@
   "ram": "0x8012df5d",
   "group": "tbl_items",
   "jp": "風牙の紋章",
-  "en": "",
+  "en": "Wind Fang Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3396,9 +3396,9 @@
   "ram": "0x8012df77",
   "group": "tbl_items",
   "jp": "水神の紋章",
-  "en": "",
+  "en": "Water God Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3410,9 +3410,9 @@
   "ram": "0x8012df91",
   "group": "tbl_items",
   "jp": "無の紋章",
-  "en": "",
+  "en": "Void Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3424,9 +3424,9 @@
   "ram": "0x8012dfab",
   "group": "tbl_items",
   "jp": "真の紋章",
-  "en": "",
+  "en": "Truth Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3438,9 +3438,9 @@
   "ram": "0x8012dfc5",
   "group": "tbl_items",
   "jp": "空の紋章",
-  "en": "",
+  "en": "Sky Crest",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3452,9 +3452,9 @@
   "ram": "0x8012dfdf",
   "group": "tbl_items",
   "jp": "赤の薬",
-  "en": "",
+  "en": "Red Medicine",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3466,9 +3466,9 @@
   "ram": "0x8012dff9",
   "group": "tbl_items",
   "jp": "緑の薬",
-  "en": "",
+  "en": "Green Medicine",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3480,9 +3480,9 @@
   "ram": "0x8012e013",
   "group": "tbl_items",
   "jp": "黄の薬",
-  "en": "",
+  "en": "Yellow Medicine",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3494,9 +3494,9 @@
   "ram": "0x8012e02d",
   "group": "tbl_items",
   "jp": "禁断の実",
-  "en": "",
+  "en": "Forbidden Fruit",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3508,9 +3508,9 @@
   "ram": "0x8012e047",
   "group": "tbl_items",
   "jp": "虫食いの葉",
-  "en": "",
+  "en": "Wormy Leaf",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3522,9 +3522,9 @@
   "ram": "0x8012e061",
   "group": "tbl_items",
   "jp": "普通の葉",
-  "en": "",
+  "en": "Plain Leaf",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3536,9 +3536,9 @@
   "ram": "0x8012e07b",
   "group": "tbl_items",
   "jp": "理想的な葉",
-  "en": "",
+  "en": "Ideal Leaf",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3550,9 +3550,9 @@
   "ram": "0x8012e095",
   "group": "tbl_items",
   "jp": "厄介な葉",
-  "en": "",
+  "en": "Pesky Leaf",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3564,9 +3564,9 @@
   "ram": "0x8012e0af",
   "group": "tbl_items",
   "jp": "スジ付きの葉",
-  "en": "",
+  "en": "Veined Leaf",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3578,9 +3578,9 @@
   "ram": "0x8012e0c9",
   "group": "tbl_items",
   "jp": "みずみずしい葉",
-  "en": "",
+  "en": "Fresh Leaf",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3592,9 +3592,9 @@
   "ram": "0x8012e0e3",
   "group": "tbl_items",
   "jp": "ヘンな木の実",
-  "en": "",
+  "en": "Weird Tree Nut",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3606,9 +3606,9 @@
   "ram": "0x8012e0fd",
   "group": "tbl_items",
   "jp": "木の実",
-  "en": "",
+  "en": "Tree Nut",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3620,9 +3620,9 @@
   "ram": "0x8012e117",
   "group": "tbl_items",
   "jp": "すさまじい木の実",
-  "en": "",
+  "en": "Awesome Tree Nut",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3634,9 +3634,9 @@
   "ram": "0x8012e131",
   "group": "tbl_items",
   "jp": "厄ナッツ",
-  "en": "",
+  "en": "Jinxed Nuts",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3648,9 +3648,9 @@
   "ram": "0x8012e14b",
   "group": "tbl_items",
   "jp": "ナッツ",
-  "en": "",
+  "en": "Nuts",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3662,9 +3662,9 @@
   "ram": "0x8012e165",
   "group": "tbl_items",
   "jp": "グレートナッツ",
-  "en": "",
+  "en": "Great Nuts",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3676,9 +3676,9 @@
   "ram": "0x8012e17f",
   "group": "tbl_items",
   "jp": "食ベかけの肉",
-  "en": "",
+  "en": "Half-Eaten Meat",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3690,9 +3690,9 @@
   "ram": "0x8012e199",
   "group": "tbl_items",
   "jp": "普通の肉",
-  "en": "",
+  "en": "Plain Meat",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3704,9 +3704,9 @@
   "ram": "0x8012e1b3",
   "group": "tbl_items",
   "jp": "すごい肉",
-  "en": "",
+  "en": "Amazing Meat",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3718,9 +3718,9 @@
   "ram": "0x8012e1cd",
   "group": "tbl_items",
   "jp": "くさい肉",
-  "en": "",
+  "en": "Smelly Meat",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3732,9 +3732,9 @@
   "ram": "0x8012e1e7",
   "group": "tbl_items",
   "jp": "肉",
-  "en": "",
+  "en": "Meat",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3746,9 +3746,9 @@
   "ram": "0x8012e201",
   "group": "tbl_items",
   "jp": "すばらしい肉",
-  "en": "",
+  "en": "Splendid Meat",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3760,9 +3760,9 @@
   "ram": "0x8012e21b",
   "group": "tbl_items",
   "jp": "雑魚",
-  "en": "",
+  "en": "Small Fry",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3774,9 +3774,9 @@
   "ram": "0x8012e235",
   "group": "tbl_items",
   "jp": "魚",
-  "en": "",
+  "en": "Fish",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3788,9 +3788,9 @@
   "ram": "0x8012e24f",
   "group": "tbl_items",
   "jp": "偉大な魚",
-  "en": "",
+  "en": "Grand Fish",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3802,9 +3802,9 @@
   "ram": "0x8012e269",
   "group": "tbl_items",
   "jp": "くさった魚",
-  "en": "",
+  "en": "Rotten Fish",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3816,9 +3816,9 @@
   "ram": "0x8012e283",
   "group": "tbl_items",
   "jp": "生きた魚",
-  "en": "",
+  "en": "Live Fish",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3830,9 +3830,9 @@
   "ram": "0x8012e29d",
   "group": "tbl_items",
   "jp": "うまい魚",
-  "en": "",
+  "en": "Tasty Fish",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3844,9 +3844,9 @@
   "ram": "0x8012e2b7",
   "group": "tbl_items",
   "jp": "におう果物",
-  "en": "",
+  "en": "Smelly Fruit",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3858,9 +3858,9 @@
   "ram": "0x8012e2d1",
   "group": "tbl_items",
   "jp": "普通の果物",
-  "en": "",
+  "en": "Plain Fruit",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3872,9 +3872,9 @@
   "ram": "0x8012e2eb",
   "group": "tbl_items",
   "jp": "伝説の果物",
-  "en": "",
+  "en": "Legendary Fruit",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3886,9 +3886,9 @@
   "ram": "0x8012e305",
   "group": "tbl_items",
   "jp": "イヤな果実",
-  "en": "",
+  "en": "Nasty Fruit",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3900,9 +3900,9 @@
   "ram": "0x8012e31f",
   "group": "tbl_items",
   "jp": "果実",
-  "en": "",
+  "en": "Fruit",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3914,9 +3914,9 @@
   "ram": "0x8012e339",
   "group": "tbl_items",
   "jp": "甘い果実",
-  "en": "",
+  "en": "Sweet Fruit",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3928,9 +3928,9 @@
   "ram": "0x8012e353",
   "group": "tbl_items",
   "jp": "ヘナヘナ虫",
-  "en": "",
+  "en": "Limp Bug",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3942,9 +3942,9 @@
   "ram": "0x8012e36d",
   "group": "tbl_items",
   "jp": "クルクル虫",
-  "en": "",
+  "en": "Twirly Bug",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3956,9 +3956,9 @@
   "ram": "0x8012e387",
   "group": "tbl_items",
   "jp": "シャキシャキ虫",
-  "en": "",
+  "en": "Crunchy Bug",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3970,9 +3970,9 @@
   "ram": "0x8012e3a1",
   "group": "tbl_items",
   "jp": "ゴキゴキ虫",
-  "en": "",
+  "en": "Roachy Bug",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3984,9 +3984,9 @@
   "ram": "0x8012e3bb",
   "group": "tbl_items",
   "jp": "カナカナ虫",
-  "en": "",
+  "en": "Chirpy Bug",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -3998,9 +3998,9 @@
   "ram": "0x8012e3d5",
   "group": "tbl_items",
   "jp": "カブカブ虫",
-  "en": "",
+  "en": "Beetle Bug",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -4012,9 +4012,9 @@
   "ram": "0x8012e3ef",
   "group": "tbl_items",
   "jp": "ヘボヘボボーン",
-  "en": "",
+  "en": "Crummy Bone",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -4026,9 +4026,9 @@
   "ram": "0x8012e409",
   "group": "tbl_items",
   "jp": "ボンボンボーン",
-  "en": "",
+  "en": "Bon-Bon Bone",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -4040,9 +4040,9 @@
   "ram": "0x8012e423",
   "group": "tbl_items",
   "jp": "デリシャスボーン",
-  "en": "",
+  "en": "Delicious Bone",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -4054,9 +4054,9 @@
   "ram": "0x8012e43d",
   "group": "tbl_items",
   "jp": "呪いの骨",
-  "en": "",
+  "en": "Cursed Bone",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -4068,9 +4068,9 @@
   "ram": "0x8012e457",
   "group": "tbl_items",
   "jp": "骨",
-  "en": "",
+  "en": "Bone",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -4082,9 +4082,9 @@
   "ram": "0x8012e471",
   "group": "tbl_items",
   "jp": "神話の骨",
-  "en": "",
+  "en": "Mythic Bone",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -4096,9 +4096,9 @@
   "ram": "0x8012e48b",
   "group": "tbl_items",
   "jp": "鉛のコイン",
-  "en": "",
+  "en": "Lead Coin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -4110,9 +4110,9 @@
   "ram": "0x8012e4a5",
   "group": "tbl_items",
   "jp": "鋼のコイン",
-  "en": "",
+  "en": "Steel Coin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -4124,9 +4124,9 @@
   "ram": "0x8012e4bf",
   "group": "tbl_items",
   "jp": "白銀のコイン",
-  "en": "",
+  "en": "Silver Coin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -4138,9 +4138,9 @@
   "ram": "0x8012e4d9",
   "group": "tbl_items",
   "jp": "不幸のコイン",
-  "en": "",
+  "en": "Unlucky Coin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -4152,9 +4152,9 @@
   "ram": "0x8012e4f3",
   "group": "tbl_items",
   "jp": "運命のコイン",
-  "en": "",
+  "en": "Coin of Fate",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -4166,9 +4166,9 @@
   "ram": "0x8012e50d",
   "group": "tbl_items",
   "jp": "幸福のコイン",
-  "en": "",
+  "en": "Lucky Coin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -4180,9 +4180,9 @@
   "ram": "0x8012e527",
   "group": "tbl_items",
   "jp": "笑うまんじゅう",
-  "en": "",
+  "en": "Laughing Manju",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -4194,9 +4194,9 @@
   "ram": "0x8012e541",
   "group": "tbl_items",
   "jp": "豆腐彫刻",
-  "en": "",
+  "en": "Tofu Sculpture",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1a cap=17"
  },
  {
@@ -4208,9 +4208,9 @@
   "ram": "0x8012ea7c",
   "group": "tbl_skills",
   "jp": "指弾改",
-  "en": "",
+  "en": "Finger Shot Plus",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4222,9 +4222,9 @@
   "ram": "0x8012ea98",
   "group": "tbl_skills",
   "jp": "指弾",
-  "en": "",
+  "en": "Finger Shot",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4236,9 +4236,9 @@
   "ram": "0x8012eab4",
   "group": "tbl_skills",
   "jp": "気功弾",
-  "en": "",
+  "en": "Ki Blast",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4250,9 +4250,9 @@
   "ram": "0x8012ead0",
   "group": "tbl_skills",
   "jp": "切る",
-  "en": "",
+  "en": "Slash",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4264,9 +4264,9 @@
   "ram": "0x8012eaec",
   "group": "tbl_skills",
   "jp": "連撃",
-  "en": "",
+  "en": "Combo Strike",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4278,9 +4278,9 @@
   "ram": "0x8012eb08",
   "group": "tbl_skills",
   "jp": "雷鳴撃",
-  "en": "",
+  "en": "Thunder Strike",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4292,9 +4292,9 @@
   "ram": "0x8012eb24",
   "group": "tbl_skills",
   "jp": "流星撃",
-  "en": "",
+  "en": "Meteor Strike",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4306,9 +4306,9 @@
   "ram": "0x8012eb40",
   "group": "tbl_skills",
   "jp": "点穴",
-  "en": "",
+  "en": "Pressure Point",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4320,9 +4320,9 @@
   "ram": "0x8012eb5c",
   "group": "tbl_skills",
   "jp": "貫く",
-  "en": "",
+  "en": "Pierce",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4334,9 +4334,9 @@
   "ram": "0x8012eb78",
   "group": "tbl_skills",
   "jp": "龍爪斬",
-  "en": "",
+  "en": "Dragon Claw",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4348,9 +4348,9 @@
   "ram": "0x8012eb94",
   "group": "tbl_skills",
   "jp": "真・龍爪斬",
-  "en": "",
+  "en": "True Dragon Claw",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4362,9 +4362,9 @@
   "ram": "0x8012ebb0",
   "group": "tbl_skills",
   "jp": "破壊",
-  "en": "",
+  "en": "Destroy",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4376,9 +4376,9 @@
   "ram": "0x8012ebcc",
   "group": "tbl_skills",
   "jp": "粉砕",
-  "en": "",
+  "en": "Shatter",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4390,9 +4390,9 @@
   "ram": "0x8012ebe8",
   "group": "tbl_skills",
   "jp": "とりこむ",
-  "en": "",
+  "en": "Absorb",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4404,9 +4404,9 @@
   "ram": "0x8012ec04",
   "group": "tbl_skills",
   "jp": "まるごととりこむ",
-  "en": "",
+  "en": "Absorb Whole",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4418,9 +4418,9 @@
   "ram": "0x8012ec20",
   "group": "tbl_skills",
   "jp": "叫ぶ",
-  "en": "",
+  "en": "Scream",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4432,9 +4432,9 @@
   "ram": "0x8012ec3c",
   "group": "tbl_skills",
   "jp": "奇声",
-  "en": "",
+  "en": "Shriek",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4446,9 +4446,9 @@
   "ram": "0x8012ec58",
   "group": "tbl_skills",
   "jp": "爆発波",
-  "en": "",
+  "en": "Blast Wave",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4460,9 +4460,9 @@
   "ram": "0x8012ec74",
   "group": "tbl_skills",
   "jp": "超爆発波",
-  "en": "",
+  "en": "Super Blast Wave",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4474,9 +4474,9 @@
   "ram": "0x8012ec90",
   "group": "tbl_skills",
   "jp": "絶対防衛陣",
-  "en": "",
+  "en": "Absolute Defense",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4488,9 +4488,9 @@
   "ram": "0x8012ecac",
   "group": "tbl_skills",
   "jp": "守護奉撃",
-  "en": "",
+  "en": "Guardian Strike",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4502,9 +4502,9 @@
   "ram": "0x8012ecc8",
   "group": "tbl_skills",
   "jp": "疾風",
-  "en": "",
+  "en": "Gale",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4516,9 +4516,9 @@
   "ram": "0x8012ece4",
   "group": "tbl_skills",
   "jp": "ブレス",
-  "en": "",
+  "en": "Breath",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4530,9 +4530,9 @@
   "ram": "0x8012ed00",
   "group": "tbl_skills",
   "jp": "ヘンな攻撃",
-  "en": "",
+  "en": "Weird Attack",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4544,9 +4544,9 @@
   "ram": "0x8012ed1c",
   "group": "tbl_skills",
   "jp": "仕返し",
-  "en": "",
+  "en": "Payback",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4558,9 +4558,9 @@
   "ram": "0x8012ed38",
   "group": "tbl_skills",
   "jp": "復讐",
-  "en": "",
+  "en": "Revenge",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4572,9 +4572,9 @@
   "ram": "0x8012ed54",
   "group": "tbl_skills",
   "jp": "カウンター",
-  "en": "",
+  "en": "Counter",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4586,9 +4586,9 @@
   "ram": "0x8012ed70",
   "group": "tbl_skills",
   "jp": "道連れ",
-  "en": "",
+  "en": "Down Together",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4600,9 +4600,9 @@
   "ram": "0x8012ed8c",
   "group": "tbl_skills",
   "jp": "エンジェルリング",
-  "en": "",
+  "en": "Angel Ring",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4614,9 +4614,9 @@
   "ram": "0x8012eda8",
   "group": "tbl_skills",
   "jp": "デビルクロス",
-  "en": "",
+  "en": "Devil Cross",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4628,9 +4628,9 @@
   "ram": "0x8012edc4",
   "group": "tbl_skills",
   "jp": "毒吐き",
-  "en": "",
+  "en": "Poison Spit",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4642,9 +4642,9 @@
   "ram": "0x8012ede0",
   "group": "tbl_skills",
   "jp": "子守歌",
-  "en": "",
+  "en": "Lullaby",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4656,9 +4656,9 @@
   "ram": "0x8012edfc",
   "group": "tbl_skills",
   "jp": "メデューサ・アイ",
-  "en": "",
+  "en": "Medusa Eye",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4670,9 +4670,9 @@
   "ram": "0x8012ee18",
   "group": "tbl_skills",
   "jp": "花粉",
-  "en": "",
+  "en": "Pollen",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4684,9 +4684,9 @@
   "ram": "0x8012ee34",
   "group": "tbl_skills",
   "jp": "増強の波動",
-  "en": "",
+  "en": "Power Wave",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4698,9 +4698,9 @@
   "ram": "0x8012ee50",
   "group": "tbl_skills",
   "jp": "守護の波動",
-  "en": "",
+  "en": "Guard Wave",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4712,9 +4712,9 @@
   "ram": "0x8012ee6c",
   "group": "tbl_skills",
   "jp": "速動の波動",
-  "en": "",
+  "en": "Swift Wave",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4726,9 +4726,9 @@
   "ram": "0x8012ee88",
   "group": "tbl_skills",
   "jp": "魔法の波動",
-  "en": "",
+  "en": "Magic Wave",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4740,9 +4740,9 @@
   "ram": "0x8012eea4",
   "group": "tbl_skills",
   "jp": "集中の波動",
-  "en": "",
+  "en": "Focus Wave",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4754,9 +4754,9 @@
   "ram": "0x8012eec0",
   "group": "tbl_skills",
   "jp": "にらむ",
-  "en": "",
+  "en": "Glare",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4768,9 +4768,9 @@
   "ram": "0x8012eedc",
   "group": "tbl_skills",
   "jp": "わるぐち",
-  "en": "",
+  "en": "Bad-Mouth",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4782,9 +4782,9 @@
   "ram": "0x8012eef8",
   "group": "tbl_skills",
   "jp": "のろう",
-  "en": "",
+  "en": "Curse",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4796,9 +4796,9 @@
   "ram": "0x8012ef14",
   "group": "tbl_skills",
   "jp": "うらむ",
-  "en": "",
+  "en": "Grudge",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4810,9 +4810,9 @@
   "ram": "0x8012ef30",
   "group": "tbl_skills",
   "jp": "いやがらせ",
-  "en": "",
+  "en": "Harass",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4824,9 +4824,9 @@
   "ram": "0x8012ef4c",
   "group": "tbl_skills",
   "jp": "攻撃力吸収",
-  "en": "",
+  "en": "Attack Drain",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4838,9 +4838,9 @@
   "ram": "0x8012ef68",
   "group": "tbl_skills",
   "jp": "守備力吸収",
-  "en": "",
+  "en": "Defense Drain",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4852,9 +4852,9 @@
   "ram": "0x8012ef84",
   "group": "tbl_skills",
   "jp": "素早さ吸収",
-  "en": "",
+  "en": "Speed Drain",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4866,9 +4866,9 @@
   "ram": "0x8012efa0",
   "group": "tbl_skills",
   "jp": "魔力吸収",
-  "en": "",
+  "en": "Magic Drain",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4880,9 +4880,9 @@
   "ram": "0x8012efbc",
   "group": "tbl_skills",
   "jp": "自爆",
-  "en": "",
+  "en": "Self-Destruct",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4894,9 +4894,9 @@
   "ram": "0x8012efd8",
   "group": "tbl_skills",
   "jp": "無念",
-  "en": "",
+  "en": "Regret",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4908,9 +4908,9 @@
   "ram": "0x8012eff4",
   "group": "tbl_skills",
   "jp": "コアバースト",
-  "en": "",
+  "en": "Core Burst",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4922,9 +4922,9 @@
   "ram": "0x8012f010",
   "group": "tbl_skills",
   "jp": "破邪聖剣",
-  "en": "",
+  "en": "Evil-Bane Sword",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4936,9 +4936,9 @@
   "ram": "0x8012f02c",
   "group": "tbl_skills",
   "jp": "瞬殺光波",
-  "en": "",
+  "en": "Flash Kill Beam",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4950,9 +4950,9 @@
   "ram": "0x8012f048",
   "group": "tbl_skills",
   "jp": "死天滅殺",
-  "en": "",
+  "en": "Death Annihilation",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4964,9 +4964,9 @@
   "ram": "0x8012f064",
   "group": "tbl_skills",
   "jp": "天魔最終",
-  "en": "",
+  "en": "Demon Finale",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4978,9 +4978,9 @@
   "ram": "0x8012f080",
   "group": "tbl_skills",
   "jp": "邪神奉撃",
-  "en": "",
+  "en": "Dark God Strike",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -4992,9 +4992,9 @@
   "ram": "0x8012f09c",
   "group": "tbl_skills",
   "jp": "叩く",
-  "en": "",
+  "en": "Hit",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5006,9 +5006,9 @@
   "ram": "0x8012f0b8",
   "group": "tbl_skills",
   "jp": "連撃",
-  "en": "",
+  "en": "Combo Strike",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5020,9 +5020,9 @@
   "ram": "0x8012f0d4",
   "group": "tbl_skills",
   "jp": "雷鳴撃",
-  "en": "",
+  "en": "Thunder Strike",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5034,9 +5034,9 @@
   "ram": "0x8012f0f0",
   "group": "tbl_skills",
   "jp": "流星撃",
-  "en": "",
+  "en": "Meteor Strike",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5048,9 +5048,9 @@
   "ram": "0x8012f10c",
   "group": "tbl_skills",
   "jp": "ひっかく",
-  "en": "",
+  "en": "Scratch",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5062,9 +5062,9 @@
   "ram": "0x8012f128",
   "group": "tbl_skills",
   "jp": "連撃",
-  "en": "",
+  "en": "Combo Strike",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5076,9 +5076,9 @@
   "ram": "0x8012f144",
   "group": "tbl_skills",
   "jp": "雷鳴撃",
-  "en": "",
+  "en": "Thunder Strike",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5090,9 +5090,9 @@
   "ram": "0x8012f160",
   "group": "tbl_skills",
   "jp": "流星撃",
-  "en": "",
+  "en": "Meteor Strike",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5104,9 +5104,9 @@
   "ram": "0x8012f17c",
   "group": "tbl_skills",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5118,9 +5118,9 @@
   "ram": "0x8012f198",
   "group": "tbl_skills",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5132,9 +5132,9 @@
   "ram": "0x8012f1b4",
   "group": "tbl_skills",
   "jp": "ウサギ天国・Ｒ",
-  "en": "",
+  "en": "Rabbit Heaven R",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5146,9 +5146,9 @@
   "ram": "0x8012f1d0",
   "group": "tbl_skills",
   "jp": "壷レーザー",
-  "en": "",
+  "en": "Pot Laser",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5160,9 +5160,9 @@
   "ram": "0x8012f1ec",
   "group": "tbl_skills",
   "jp": "キュアオーロラ",
-  "en": "",
+  "en": "Cure Aurora",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5174,9 +5174,9 @@
   "ram": "0x8012f208",
   "group": "tbl_skills",
   "jp": "七孔噴血",
-  "en": "",
+  "en": "Seven-Hole Bleed",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5188,9 +5188,9 @@
   "ram": "0x8012f224",
   "group": "tbl_skills",
   "jp": "ヴァジュラ",
-  "en": "",
+  "en": "Vajra",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5202,9 +5202,9 @@
   "ram": "0x8012f240",
   "group": "tbl_skills",
   "jp": "トーチ",
-  "en": "",
+  "en": "Torch",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5216,9 +5216,9 @@
   "ram": "0x8012f25c",
   "group": "tbl_skills",
   "jp": "ファイア",
-  "en": "",
+  "en": "Fire",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5230,9 +5230,9 @@
   "ram": "0x8012f278",
   "group": "tbl_skills",
   "jp": "フレアウォール",
-  "en": "",
+  "en": "Flare Wall",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5244,9 +5244,9 @@
   "ram": "0x8012f294",
   "group": "tbl_skills",
   "jp": "フレイムランス",
-  "en": "",
+  "en": "Flame Lance",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5258,9 +5258,9 @@
   "ram": "0x8012f2b0",
   "group": "tbl_skills",
   "jp": "リヴァルヴフレア",
-  "en": "",
+  "en": "Revolve Flare",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5272,9 +5272,9 @@
   "ram": "0x8012f2cc",
   "group": "tbl_skills",
   "jp": "ヒートフレア",
-  "en": "",
+  "en": "Heat Flare",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5286,9 +5286,9 @@
   "ram": "0x8012f2e8",
   "group": "tbl_skills",
   "jp": "テラ・アトミック",
-  "en": "",
+  "en": "Tera Atomic",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5300,9 +5300,9 @@
   "ram": "0x8012f304",
   "group": "tbl_skills",
   "jp": "アイス",
-  "en": "",
+  "en": "Ice",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5314,9 +5314,9 @@
   "ram": "0x8012f320",
   "group": "tbl_skills",
   "jp": "コールド",
-  "en": "",
+  "en": "Cold",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5328,9 +5328,9 @@
   "ram": "0x8012f33c",
   "group": "tbl_skills",
   "jp": "フリーズウォール",
-  "en": "",
+  "en": "Freeze Wall",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5342,9 +5342,9 @@
   "ram": "0x8012f358",
   "group": "tbl_skills",
   "jp": "クリスタルランス",
-  "en": "",
+  "en": "Crystal Lance",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5356,9 +5356,9 @@
   "ram": "0x8012f374",
   "group": "tbl_skills",
   "jp": "ヘイルストーム",
-  "en": "",
+  "en": "Hailstorm",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5370,9 +5370,9 @@
   "ram": "0x8012f390",
   "group": "tbl_skills",
   "jp": "アイスプリズン",
-  "en": "",
+  "en": "Ice Prison",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5384,9 +5384,9 @@
   "ram": "0x8012f3ac",
   "group": "tbl_skills",
   "jp": "ライト",
-  "en": "",
+  "en": "Light",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5398,9 +5398,9 @@
   "ram": "0x8012f3c8",
   "group": "tbl_skills",
   "jp": "ライトニング",
-  "en": "",
+  "en": "Lightning",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5412,9 +5412,9 @@
   "ram": "0x8012f3e4",
   "group": "tbl_skills",
   "jp": "レーザーウォール",
-  "en": "",
+  "en": "Laser Wall",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5426,9 +5426,9 @@
   "ram": "0x8012f400",
   "group": "tbl_skills",
   "jp": "シャインランス",
-  "en": "",
+  "en": "Shine Lance",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5440,9 +5440,9 @@
   "ram": "0x8012f41c",
   "group": "tbl_skills",
   "jp": "レイレイン",
-  "en": "",
+  "en": "Ray Rain",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5454,9 +5454,9 @@
   "ram": "0x8012f438",
   "group": "tbl_skills",
   "jp": "レーザーキャノン",
-  "en": "",
+  "en": "Laser Cannon",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5468,9 +5468,9 @@
   "ram": "0x8012f454",
   "group": "tbl_skills",
   "jp": "ジャッジメント",
-  "en": "",
+  "en": "Judgment",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5482,9 +5482,9 @@
   "ram": "0x8012f470",
   "group": "tbl_skills",
   "jp": "ペブル",
-  "en": "",
+  "en": "Pebble",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5496,9 +5496,9 @@
   "ram": "0x8012f48c",
   "group": "tbl_skills",
   "jp": "ディグ",
-  "en": "",
+  "en": "Dig",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5510,9 +5510,9 @@
   "ram": "0x8012f4a8",
   "group": "tbl_skills",
   "jp": "アースウォール",
-  "en": "",
+  "en": "Earth Wall",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5524,9 +5524,9 @@
   "ram": "0x8012f4c4",
   "group": "tbl_skills",
   "jp": "ストーンランス",
-  "en": "",
+  "en": "Stone Lance",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5538,9 +5538,9 @@
   "ram": "0x8012f4e0",
   "group": "tbl_skills",
   "jp": "ストーンプレス",
-  "en": "",
+  "en": "Stone Press",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5552,9 +5552,9 @@
   "ram": "0x8012f4fc",
   "group": "tbl_skills",
   "jp": "ガイアスパウト",
-  "en": "",
+  "en": "Gaia Spout",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5566,9 +5566,9 @@
   "ram": "0x8012f518",
   "group": "tbl_skills",
   "jp": "ブリーズ",
-  "en": "",
+  "en": "Breeze",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5580,9 +5580,9 @@
   "ram": "0x8012f534",
   "group": "tbl_skills",
   "jp": "ウィンド",
-  "en": "",
+  "en": "Wind",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5594,9 +5594,9 @@
   "ram": "0x8012f550",
   "group": "tbl_skills",
   "jp": "ストームウォール",
-  "en": "",
+  "en": "Storm Wall",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5608,9 +5608,9 @@
   "ram": "0x8012f56c",
   "group": "tbl_skills",
   "jp": "エアーランス",
-  "en": "",
+  "en": "Air Lance",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5622,9 +5622,9 @@
   "ram": "0x8012f588",
   "group": "tbl_skills",
   "jp": "ハリケーン",
-  "en": "",
+  "en": "Hurricane",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5636,9 +5636,9 @@
   "ram": "0x8012f5a4",
   "group": "tbl_skills",
   "jp": "ダークウィンド",
-  "en": "",
+  "en": "Dark Wind",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5650,9 +5650,9 @@
   "ram": "0x8012f5c0",
   "group": "tbl_skills",
   "jp": "ドロップ",
-  "en": "",
+  "en": "Drop",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5664,9 +5664,9 @@
   "ram": "0x8012f5dc",
   "group": "tbl_skills",
   "jp": "ウォーター",
-  "en": "",
+  "en": "Water",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5678,9 +5678,9 @@
   "ram": "0x8012f5f8",
   "group": "tbl_skills",
   "jp": "ミストウォール",
-  "en": "",
+  "en": "Mist Wall",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5692,9 +5692,9 @@
   "ram": "0x8012f614",
   "group": "tbl_skills",
   "jp": "スティームランス",
-  "en": "",
+  "en": "Steam Lance",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5706,9 +5706,9 @@
   "ram": "0x8012f630",
   "group": "tbl_skills",
   "jp": "アクアフラッド",
-  "en": "",
+  "en": "Aqua Flood",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5720,9 +5720,9 @@
   "ram": "0x8012f64c",
   "group": "tbl_skills",
   "jp": "マーキュリー",
-  "en": "",
+  "en": "Mercury",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5734,9 +5734,9 @@
   "ram": "0x8012f668",
   "group": "tbl_skills",
   "jp": "レス",
-  "en": "",
+  "en": "Less",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5748,9 +5748,9 @@
   "ram": "0x8012f684",
   "group": "tbl_skills",
   "jp": "ムーンウェイブ",
-  "en": "",
+  "en": "Moon Wave",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5762,9 +5762,9 @@
   "ram": "0x8012f6a0",
   "group": "tbl_skills",
   "jp": "ソロモン",
-  "en": "",
+  "en": "Solomon",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5776,9 +5776,9 @@
   "ram": "0x8012f6bc",
   "group": "tbl_skills",
   "jp": "イクス",
-  "en": "",
+  "en": "Ix",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5790,9 +5790,9 @@
   "ram": "0x8012f6d8",
   "group": "tbl_skills",
   "jp": "スターフォール",
-  "en": "",
+  "en": "Starfall",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5804,9 +5804,9 @@
   "ram": "0x8012f6f4",
   "group": "tbl_skills",
   "jp": "レインボウ",
-  "en": "",
+  "en": "Rainbow",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5818,9 +5818,9 @@
   "ram": "0x8012f710",
   "group": "tbl_skills",
   "jp": "アイン",
-  "en": "",
+  "en": "Ain",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5832,9 +5832,9 @@
   "ram": "0x8012f72c",
   "group": "tbl_skills",
   "jp": "デスアピア",
-  "en": "",
+  "en": "Death Appear",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5846,9 +5846,9 @@
   "ram": "0x8012f748",
   "group": "tbl_skills",
   "jp": "スィール",
-  "en": "",
+  "en": "Seal",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5860,9 +5860,9 @@
   "ram": "0x8012f764",
   "group": "tbl_skills",
   "jp": "ビークワイエット",
-  "en": "",
+  "en": "Be Quiet",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5874,9 +5874,9 @@
   "ram": "0x8012f780",
   "group": "tbl_skills",
   "jp": "リフレクト",
-  "en": "",
+  "en": "Reflect",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5888,9 +5888,9 @@
   "ram": "0x8012f79c",
   "group": "tbl_skills",
   "jp": "アクティブ",
-  "en": "",
+  "en": "Active",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5902,9 +5902,9 @@
   "ram": "0x8012f7b8",
   "group": "tbl_skills",
   "jp": "フォームブレイク",
-  "en": "",
+  "en": "Form Break",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5916,9 +5916,9 @@
   "ram": "0x8012f7d4",
   "group": "tbl_skills",
   "jp": "チャージピアリス",
-  "en": "",
+  "en": "Charge Pieris",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5930,9 +5930,9 @@
   "ram": "0x8012f7f0",
   "group": "tbl_skills",
   "jp": "スティフマースィ",
-  "en": "",
+  "en": "Stiff Mercy",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5944,9 +5944,9 @@
   "ram": "0x8012f80c",
   "group": "tbl_skills",
   "jp": "クイックフロゥ",
-  "en": "",
+  "en": "Quick Flow",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5958,9 +5958,9 @@
   "ram": "0x8012f828",
   "group": "tbl_skills",
   "jp": "マジカルスパーク",
-  "en": "",
+  "en": "Magical Spark",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5972,9 +5972,9 @@
   "ram": "0x8012f844",
   "group": "tbl_skills",
   "jp": "チャージブレイク",
-  "en": "",
+  "en": "Charge Break",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -5986,9 +5986,9 @@
   "ram": "0x8012f860",
   "group": "tbl_skills",
   "jp": "ガードクラッシュ",
-  "en": "",
+  "en": "Guard Crush",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -6000,9 +6000,9 @@
   "ram": "0x8012f87c",
   "group": "tbl_skills",
   "jp": "クイックドロゥ",
-  "en": "",
+  "en": "Quick Draw",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -6014,9 +6014,9 @@
   "ram": "0x8012f898",
   "group": "tbl_skills",
   "jp": "マジカルランブル",
-  "en": "",
+  "en": "Magical Rumble",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -6028,9 +6028,9 @@
   "ram": "0x8012f8b4",
   "group": "tbl_skills",
   "jp": "ナースコール",
-  "en": "",
+  "en": "Nurse Call",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -6042,9 +6042,9 @@
   "ram": "0x8012f8d0",
   "group": "tbl_skills",
   "jp": "インジェクシュン",
-  "en": "",
+  "en": "Injection",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -6056,9 +6056,9 @@
   "ram": "0x8012f8ec",
   "group": "tbl_skills",
   "jp": "ヘルシィ",
-  "en": "",
+  "en": "Healthy",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -6070,9 +6070,9 @@
   "ram": "0x8012f908",
   "group": "tbl_skills",
   "jp": "召喚インフェルノ",
-  "en": "",
+  "en": "Summon Inferno",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -6084,9 +6084,9 @@
   "ram": "0x8012f924",
   "group": "tbl_skills",
   "jp": "召喚フェンリル",
-  "en": "",
+  "en": "Summon Fenrir",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -6098,9 +6098,9 @@
   "ram": "0x8012f940",
   "group": "tbl_skills",
   "jp": "召喚レリエル",
-  "en": "",
+  "en": "Summon Leliel",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -6112,9 +6112,9 @@
   "ram": "0x8012f95c",
   "group": "tbl_skills",
   "jp": "召喚ギガント",
-  "en": "",
+  "en": "Summon Gigant",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -6126,9 +6126,9 @@
   "ram": "0x8012f978",
   "group": "tbl_skills",
   "jp": "召喚ウインダール",
-  "en": "",
+  "en": "Summon Windahl",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -6140,9 +6140,9 @@
   "ram": "0x8012f994",
   "group": "tbl_skills",
   "jp": "召喚アクエリア",
-  "en": "",
+  "en": "Summon Aquaria",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -6154,9 +6154,9 @@
   "ram": "0x8012f9b0",
   "group": "tbl_skills",
   "jp": "召喚デスペラード",
-  "en": "",
+  "en": "Summon Desperado",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -6168,9 +6168,9 @@
   "ram": "0x8012f9cc",
   "group": "tbl_skills",
   "jp": "召喚ポリバケ２",
-  "en": "",
+  "en": "Summon Polybuc 2",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x1c cap=17"
  },
  {
@@ -6182,9 +6182,9 @@
   "ram": "0x8012fae5",
   "group": "tbl_default_team_leader",
   "jp": "シフォン",
-  "en": "",
+  "en": "Chiffon",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6196,9 +6196,9 @@
   "ram": "0x8012fb0e",
   "group": "tbl_default_team_title",
   "jp": "勇者志望の少年",
-  "en": "",
+  "en": "Aspiring Hero",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -6210,9 +6210,9 @@
   "ram": "0x8012fb22",
   "group": "tbl_default_team_partner",
   "jp": "不可",
-  "en": "",
+  "en": "None",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -6224,9 +6224,9 @@
   "ram": "0x8012fb3b",
   "group": "tbl_teams_name",
   "jp": "ヒーローグループ",
-  "en": "",
+  "en": "Hero Group",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6238,9 +6238,9 @@
   "ram": "0x8012fb4d",
   "group": "tbl_teams_leader",
   "jp": "アラニス",
-  "en": "",
+  "en": "Alanis",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6252,9 +6252,9 @@
   "ram": "0x8012fb76",
   "group": "tbl_teams_title",
   "jp": "恋する魔法少女",
-  "en": "",
+  "en": "Magic Girl in Love",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -6266,9 +6266,9 @@
   "ram": "0x8012fb8a",
   "group": "tbl_teams_partner",
   "jp": "サン",
-  "en": "",
+  "en": "-san",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -6280,9 +6280,9 @@
   "ram": "0x8012fba3",
   "group": "tbl_teams_name",
   "jp": "モンスターサン",
-  "en": "",
+  "en": "Monster-san",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6294,9 +6294,9 @@
   "ram": "0x8012fbb5",
   "group": "tbl_teams_leader",
   "jp": "ジョニー",
-  "en": "",
+  "en": "Johnny",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6308,9 +6308,9 @@
   "ram": "0x8012fbde",
   "group": "tbl_teams_title",
   "jp": "さすらいネコ",
-  "en": "",
+  "en": "Wandering Cat",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -6322,9 +6322,9 @@
   "ram": "0x8012fbf2",
   "group": "tbl_teams_partner",
   "jp": "ブリリアント",
-  "en": "",
+  "en": "Brilliant",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -6336,9 +6336,9 @@
   "ram": "0x8012fc0b",
   "group": "tbl_teams_name",
   "jp": "フサフサセンタイ",
-  "en": "",
+  "en": "Fluffy Sentai",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6350,9 +6350,9 @@
   "ram": "0x8012fc1d",
   "group": "tbl_teams_leader",
   "jp": "ページ",
-  "en": "",
+  "en": "Page",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6364,9 +6364,9 @@
   "ram": "0x8012fc46",
   "group": "tbl_teams_title",
   "jp": "貧乏忍者少年",
-  "en": "",
+  "en": "Penniless Ninja",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -6378,9 +6378,9 @@
   "ram": "0x8012fc5a",
   "group": "tbl_teams_partner",
   "jp": "タロウ",
-  "en": "",
+  "en": "Taro",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -6392,9 +6392,9 @@
   "ram": "0x8012fc73",
   "group": "tbl_teams_name",
   "jp": "スピードスターズ",
-  "en": "",
+  "en": "Speed Stars",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6406,9 +6406,9 @@
   "ram": "0x8012fc85",
   "group": "tbl_teams_leader",
   "jp": "ピョコック",
-  "en": "",
+  "en": "Pyokok",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6420,9 +6420,9 @@
   "ram": "0x8012fcae",
   "group": "tbl_teams_title",
   "jp": "ビッキ族エリート",
-  "en": "",
+  "en": "Bikki Tribe Elite",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -6434,9 +6434,9 @@
   "ram": "0x8012fcc2",
   "group": "tbl_teams_partner",
   "jp": "不可",
-  "en": "",
+  "en": "None",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -6448,9 +6448,9 @@
   "ram": "0x8012fcdb",
   "group": "tbl_teams_name",
   "jp": "ミズノセンシ",
-  "en": "",
+  "en": "Water Warriors",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6462,9 +6462,9 @@
   "ram": "0x8012fced",
   "group": "tbl_teams_leader",
   "jp": "ボンゾ",
-  "en": "",
+  "en": "Bonzo",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6476,9 +6476,9 @@
   "ram": "0x8012fd16",
   "group": "tbl_teams_title",
   "jp": "森の王者",
-  "en": "",
+  "en": "King of the Forest",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -6490,9 +6490,9 @@
   "ram": "0x8012fd2a",
   "group": "tbl_teams_partner",
   "jp": "スケ",
-  "en": "",
+  "en": "-suke",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -6504,9 +6504,9 @@
   "ram": "0x8012fd43",
   "group": "tbl_teams_name",
   "jp": "フォレスターズ",
-  "en": "",
+  "en": "Foresters",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6518,9 +6518,9 @@
   "ram": "0x8012fd55",
   "group": "tbl_teams_leader",
   "jp": "ジミー",
-  "en": "",
+  "en": "Jimmy",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6532,9 +6532,9 @@
   "ram": "0x8012fd7e",
   "group": "tbl_teams_title",
   "jp": "ボンボンボーイ",
-  "en": "",
+  "en": "Rich Kid",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -6546,9 +6546,9 @@
   "ram": "0x8012fd92",
   "group": "tbl_teams_partner",
   "jp": "オウ",
-  "en": "",
+  "en": "King",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -6560,9 +6560,9 @@
   "ram": "0x8012fdab",
   "group": "tbl_teams_name",
   "jp": "リッチーズ",
-  "en": "",
+  "en": "Richies",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6574,9 +6574,9 @@
   "ram": "0x8012fdbd",
   "group": "tbl_teams_leader",
   "jp": "ジョセフィーナ",
-  "en": "",
+  "en": "Josephina",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6588,9 +6588,9 @@
   "ram": "0x8012fde6",
   "group": "tbl_teams_title",
   "jp": "美貌のお姉様",
-  "en": "",
+  "en": "Gorgeous Lady",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -6602,9 +6602,9 @@
   "ram": "0x8012fdfa",
   "group": "tbl_teams_partner",
   "jp": "チャマ",
-  "en": "",
+  "en": "-chama",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -6616,9 +6616,9 @@
   "ram": "0x8012fe13",
   "group": "tbl_teams_name",
   "jp": "ウミノオトモダチ",
-  "en": "",
+  "en": "Sea Friends",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6630,9 +6630,9 @@
   "ram": "0x8012fe25",
   "group": "tbl_teams_leader",
   "jp": "レイラ",
-  "en": "",
+  "en": "Leila",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6644,9 +6644,9 @@
   "ram": "0x8012fe4e",
   "group": "tbl_teams_title",
   "jp": "天下無敵の極楽娘",
-  "en": "",
+  "en": "Invincible Airhead",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -6658,9 +6658,9 @@
   "ram": "0x8012fe62",
   "group": "tbl_teams_partner",
   "jp": "キャハハ",
-  "en": "",
+  "en": "Kyahaha",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -6672,9 +6672,9 @@
   "ram": "0x8012fe7b",
   "group": "tbl_teams_name",
   "jp": "オワライグンダン",
-  "en": "",
+  "en": "Comedy Corps",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6686,9 +6686,9 @@
   "ram": "0x8012fe8d",
   "group": "tbl_teams_leader",
   "jp": "プラント",
-  "en": "",
+  "en": "Plant",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6700,9 +6700,9 @@
   "ram": "0x8012feb6",
   "group": "tbl_teams_title",
   "jp": "越後屋",
-  "en": "",
+  "en": "Shady Merchant",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -6714,9 +6714,9 @@
   "ram": "0x8012feca",
   "group": "tbl_teams_partner",
   "jp": "カネカネ",
-  "en": "",
+  "en": "Moneybags",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -6728,9 +6728,9 @@
   "ram": "0x8012fee3",
   "group": "tbl_teams_name",
   "jp": "ヨウジンボウ",
-  "en": "",
+  "en": "Bodyguards",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6742,9 +6742,9 @@
   "ram": "0x8012fef5",
   "group": "tbl_teams_leader",
   "jp": "アクセル",
-  "en": "",
+  "en": "Axel",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6756,9 +6756,9 @@
   "ram": "0x8012ff1e",
   "group": "tbl_teams_title",
   "jp": "サソリ団３番隊長",
-  "en": "",
+  "en": "Scorpion Captain",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -6770,9 +6770,9 @@
   "ram": "0x8012ff32",
   "group": "tbl_teams_partner",
   "jp": "ゴウ",
-  "en": "",
+  "en": "Go",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -6784,9 +6784,9 @@
   "ram": "0x8012ff4b",
   "group": "tbl_teams_name",
   "jp": "セントウイン",
-  "en": "",
+  "en": "Combatants",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6798,9 +6798,9 @@
   "ram": "0x8012ff5d",
   "group": "tbl_teams_leader",
   "jp": "ブレイク",
-  "en": "",
+  "en": "Blake",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6812,9 +6812,9 @@
   "ram": "0x8012ff86",
   "group": "tbl_teams_title",
   "jp": "バーサーカー",
-  "en": "",
+  "en": "Berserker",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -6826,9 +6826,9 @@
   "ram": "0x8012ff9a",
   "group": "tbl_teams_partner",
   "jp": "不可",
-  "en": "",
+  "en": "None",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -6840,9 +6840,9 @@
   "ram": "0x8012ffb3",
   "group": "tbl_teams_name",
   "jp": "ジェノサイダーズ",
-  "en": "",
+  "en": "Genociders",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6854,9 +6854,9 @@
   "ram": "0x8012ffc5",
   "group": "tbl_teams_leader",
   "jp": "ヒューリー",
-  "en": "",
+  "en": "Hury",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6868,9 +6868,9 @@
   "ram": "0x8012ffee",
   "group": "tbl_teams_title",
   "jp": "紅蓮転生",
-  "en": "",
+  "en": "Crimson Reborn",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -6882,9 +6882,9 @@
   "ram": "0x80130002",
   "group": "tbl_teams_partner",
   "jp": "ホノオノ",
-  "en": "",
+  "en": "Blazing",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -6896,9 +6896,9 @@
   "ram": "0x8013001b",
   "group": "tbl_teams_name",
   "jp": "ホノオノグンダン",
-  "en": "",
+  "en": "Flame Corps",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6910,9 +6910,9 @@
   "ram": "0x8013002d",
   "group": "tbl_teams_leader",
   "jp": "クッキー",
-  "en": "",
+  "en": "Cookie",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6924,9 +6924,9 @@
   "ram": "0x80130056",
   "group": "tbl_teams_title",
   "jp": "真・魔法少女！",
-  "en": "",
+  "en": "True Magic Girl!",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -6938,9 +6938,9 @@
   "ram": "0x8013006a",
   "group": "tbl_teams_partner",
   "jp": "不可",
-  "en": "",
+  "en": "None",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -6952,9 +6952,9 @@
   "ram": "0x80130083",
   "group": "tbl_teams_name",
   "jp": "マホウノシト",
-  "en": "",
+  "en": "Magic Apostles",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6966,9 +6966,9 @@
   "ram": "0x80130095",
   "group": "tbl_teams_leader",
   "jp": "ラト",
-  "en": "",
+  "en": "Lato",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -6980,9 +6980,9 @@
   "ram": "0x801300be",
   "group": "tbl_teams_title",
   "jp": "ミーハー娘",
-  "en": "",
+  "en": "Starstruck Girl",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -6994,9 +6994,9 @@
   "ram": "0x801300d2",
   "group": "tbl_teams_partner",
   "jp": "デリシャース",
-  "en": "",
+  "en": "Delish",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -7008,9 +7008,9 @@
   "ram": "0x801300eb",
   "group": "tbl_teams_name",
   "jp": "ドリームパーティ",
-  "en": "",
+  "en": "Dream Party",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -7022,9 +7022,9 @@
   "ram": "0x801300fd",
   "group": "tbl_teams_leader",
   "jp": "ティナ",
-  "en": "",
+  "en": "Tina",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -7036,9 +7036,9 @@
   "ram": "0x80130126",
   "group": "tbl_teams_title",
   "jp": "異国のお姫様",
-  "en": "",
+  "en": "Foreign Princess",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -7050,9 +7050,9 @@
   "ram": "0x8013013a",
   "group": "tbl_teams_partner",
   "jp": "不可",
-  "en": "",
+  "en": "None",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -7064,9 +7064,9 @@
   "ram": "0x80130153",
   "group": "tbl_teams_name",
   "jp": "ロイヤルガード",
-  "en": "",
+  "en": "Royal Guard",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -7078,9 +7078,9 @@
   "ram": "0x80130165",
   "group": "tbl_teams_leader",
   "jp": "マユラ",
-  "en": "",
+  "en": "Mayura",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -7092,9 +7092,9 @@
   "ram": "0x8013018e",
   "group": "tbl_teams_title",
   "jp": "銀髪の背約者",
-  "en": "",
+  "en": "Silver Oathbreaker",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -7106,9 +7106,9 @@
   "ram": "0x801301a2",
   "group": "tbl_teams_partner",
   "jp": "……",
-  "en": "",
+  "en": "......",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -7120,9 +7120,9 @@
   "ram": "0x801301bb",
   "group": "tbl_teams_name",
   "jp": "デビルスピリッツ",
-  "en": "",
+  "en": "Devil Spirits",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -7134,9 +7134,9 @@
   "ram": "0x801301cd",
   "group": "tbl_teams_leader",
   "jp": "カラスマル",
-  "en": "",
+  "en": "Karasumaru",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -7148,9 +7148,9 @@
   "ram": "0x801301f6",
   "group": "tbl_teams_title",
   "jp": "シャドウメイカー",
-  "en": "",
+  "en": "Shadow Maker",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -7162,9 +7162,9 @@
   "ram": "0x8013020a",
   "group": "tbl_teams_partner",
   "jp": "不可",
-  "en": "",
+  "en": "None",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -7176,9 +7176,9 @@
   "ram": "0x80130223",
   "group": "tbl_teams_name",
   "jp": "テングニングン",
-  "en": "",
+  "en": "Tengu Ninjas",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -7190,9 +7190,9 @@
   "ram": "0x80130235",
   "group": "tbl_teams_leader",
   "jp": "ジェダ",
-  "en": "",
+  "en": "Jeda",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -7204,9 +7204,9 @@
   "ram": "0x8013025e",
   "group": "tbl_teams_title",
   "jp": "黒翼の戦士",
-  "en": "",
+  "en": "Dark-Wing Warrior",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -7218,9 +7218,9 @@
   "ram": "0x80130272",
   "group": "tbl_teams_partner",
   "jp": "ヒショウ",
-  "en": "",
+  "en": "Soaring",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -7232,9 +7232,9 @@
   "ram": "0x8013028b",
   "group": "tbl_teams_name",
   "jp": "スカイアーミー",
-  "en": "",
+  "en": "Sky Army",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -7246,9 +7246,9 @@
   "ram": "0x8013029d",
   "group": "tbl_teams_leader",
   "jp": "ルーキー",
-  "en": "",
+  "en": "Rookie",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -7260,9 +7260,9 @@
   "ram": "0x801302c6",
   "group": "tbl_teams_title",
   "jp": "サル",
-  "en": "",
+  "en": "Monkey",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -7274,9 +7274,9 @@
   "ram": "0x801302da",
   "group": "tbl_teams_partner",
   "jp": "サル",
-  "en": "",
+  "en": "Monkey",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -7288,9 +7288,9 @@
   "ram": "0x801302f3",
   "group": "tbl_teams_name",
   "jp": "ケンカジョウトウ",
-  "en": "",
+  "en": "Bring It On",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -7302,9 +7302,9 @@
   "ram": "0x80130305",
   "group": "tbl_teams_leader",
   "jp": "クク",
-  "en": "",
+  "en": "Kuku",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=17"
  },
  {
@@ -7316,9 +7316,9 @@
   "ram": "0x8013032e",
   "group": "tbl_teams_title",
   "jp": "慈愛の女神",
-  "en": "",
+  "en": "Merciful Goddess",
   "max": 19,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=20"
  },
  {
@@ -7330,9 +7330,9 @@
   "ram": "0x80130342",
   "group": "tbl_teams_partner",
   "jp": "不可",
-  "en": "",
+  "en": "None",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x68 cap=16"
  },
  {
@@ -7344,9 +7344,9 @@
   "ram": "0x8013035b",
   "group": "tbl_team_name_last",
   "jp": "スペクトラル",
-  "en": "",
+  "en": "Spectral",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8198,9 +8198,9 @@
   "ram": "0x80131240",
   "group": "tbl_titles",
   "jp": "未来の勇者",
-  "en": "",
+  "en": "Future Hero",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8212,9 +8212,9 @@
   "ram": "0x80131251",
   "group": "tbl_titles",
   "jp": "モンコンリーダー",
-  "en": "",
+  "en": "MonCom Leader",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8226,9 +8226,9 @@
   "ram": "0x80131262",
   "group": "tbl_titles",
   "jp": "至高の聖者",
-  "en": "",
+  "en": "Supreme Saint",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8240,9 +8240,9 @@
   "ram": "0x80131273",
   "group": "tbl_titles",
   "jp": "超天才",
-  "en": "",
+  "en": "Super Genius",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8254,9 +8254,9 @@
   "ram": "0x80131284",
   "group": "tbl_titles",
   "jp": "麗しの冒険者",
-  "en": "",
+  "en": "Lovely Adventurer",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8268,9 +8268,9 @@
   "ram": "0x80131295",
   "group": "tbl_titles",
   "jp": "ナイスな賢者",
-  "en": "",
+  "en": "Swell Sage",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8282,9 +8282,9 @@
   "ram": "0x801312a6",
   "group": "tbl_titles",
   "jp": "最強の旅人",
-  "en": "",
+  "en": "Mightiest Traveler",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8296,9 +8296,9 @@
   "ram": "0x801312b7",
   "group": "tbl_titles",
   "jp": "冒険者",
-  "en": "",
+  "en": "Adventurer",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8310,9 +8310,9 @@
   "ram": "0x801312c8",
   "group": "tbl_titles",
   "jp": "キャプテン",
-  "en": "",
+  "en": "Captain",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8324,9 +8324,9 @@
   "ram": "0x801312d9",
   "group": "tbl_titles",
   "jp": "ネオ・ヘッド",
-  "en": "",
+  "en": "Neo Head",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8338,9 +8338,9 @@
   "ram": "0x801312ea",
   "group": "tbl_titles",
   "jp": "究極の司令官",
-  "en": "",
+  "en": "Ultimate General",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8352,9 +8352,9 @@
   "ram": "0x801312fb",
   "group": "tbl_titles",
   "jp": "ゴッドエンペラー",
-  "en": "",
+  "en": "God Emperor",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8366,9 +8366,9 @@
   "ram": "0x8013130c",
   "group": "tbl_titles",
   "jp": "すごい町人",
-  "en": "",
+  "en": "Amazing Villager",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8380,9 +8380,9 @@
   "ram": "0x8013131d",
   "group": "tbl_titles",
   "jp": "鬼軍曹",
-  "en": "",
+  "en": "Drill Sergeant",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8394,9 +8394,9 @@
   "ram": "0x8013132e",
   "group": "tbl_titles",
   "jp": "阿修羅隊長",
-  "en": "",
+  "en": "Asura Captain",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8408,9 +8408,9 @@
   "ram": "0x8013133f",
   "group": "tbl_titles",
   "jp": "やさしい暗殺者",
-  "en": "",
+  "en": "Gentle Assassin",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8422,9 +8422,9 @@
   "ram": "0x80131350",
   "group": "tbl_titles",
   "jp": "スポーツマン",
-  "en": "",
+  "en": "Sportsman",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8436,9 +8436,9 @@
   "ram": "0x80131361",
   "group": "tbl_titles",
   "jp": "すばらしい騎士",
-  "en": "",
+  "en": "Splendid Knight",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8450,9 +8450,9 @@
   "ram": "0x80131372",
   "group": "tbl_titles",
   "jp": "ドラゴンバスター",
-  "en": "",
+  "en": "Dragon Buster",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8464,9 +8464,9 @@
   "ram": "0x80131383",
   "group": "tbl_titles",
   "jp": "天下無敵の人",
-  "en": "",
+  "en": "Peerless One",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8478,9 +8478,9 @@
   "ram": "0x80131394",
   "group": "tbl_titles",
   "jp": "スーパーハンター",
-  "en": "",
+  "en": "Super Hunter",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8492,9 +8492,9 @@
   "ram": "0x801313a5",
   "group": "tbl_titles",
   "jp": "常勝大将軍",
-  "en": "",
+  "en": "Grand Marshal",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  },
  {
@@ -8506,9 +8506,9 @@
   "ram": "0x801313b6",
   "group": "tbl_titles",
   "jp": "ロードオブロード",
-  "en": "",
+  "en": "Lord of Lords",
   "max": 16,
-  "status": "todo",
+  "status": "done",
   "notes": "stride=0x11 cap=17"
  }
 ]

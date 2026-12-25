@@ -609,14 +609,14 @@
   "ram": "0x80011368",
   "group": "exe_rodata",
   "jp": "ヒーローグループ",
-  "en": "",
+  "en": "Hero Group",
   "max": 19,
   "ptrs": [
    "0x1cdc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -625,14 +625,14 @@
   "ram": "0x8001137c",
   "group": "exe_rodata",
   "jp": "モンスターサン",
-  "en": "",
+  "en": "Monster-san",
   "max": 15,
   "ptrs": [
    "0x1ce0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -641,14 +641,14 @@
   "ram": "0x8001138c",
   "group": "exe_rodata",
   "jp": "フサフサセンタイ",
-  "en": "",
+  "en": "Fluffy Sentai",
   "max": 19,
   "ptrs": [
    "0x1ce4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -657,14 +657,14 @@
   "ram": "0x800113a0",
   "group": "exe_rodata",
   "jp": "スピードスターズ",
-  "en": "",
+  "en": "Speed Stars",
   "max": 19,
   "ptrs": [
    "0x1ce8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -673,14 +673,14 @@
   "ram": "0x800113b4",
   "group": "exe_rodata",
   "jp": "ミズノセンシ",
-  "en": "",
+  "en": "Water Warriors",
   "max": 15,
   "ptrs": [
    "0x1cec"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,14 +689,14 @@
   "ram": "0x800113c4",
   "group": "exe_rodata",
   "jp": "フォレスターズ",
-  "en": "",
+  "en": "Foresters",
   "max": 15,
   "ptrs": [
    "0x1cf0"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -705,14 +705,14 @@
   "ram": "0x800113d4",
   "group": "exe_rodata",
   "jp": "リッチーズ",
-  "en": "",
+  "en": "Richies",
   "max": 11,
   "ptrs": [
    "0x1cf4"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -721,14 +721,14 @@
   "ram": "0x800113e0",
   "group": "exe_rodata",
   "jp": "ウミノオトモダチ",
-  "en": "",
+  "en": "Sea Friends",
   "max": 19,
   "ptrs": [
    "0x1cf8"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -737,14 +737,14 @@
   "ram": "0x800113f4",
   "group": "exe_rodata",
   "jp": "オワライグンダン",
-  "en": "",
+  "en": "Comedy Corps",
   "max": 19,
   "ptrs": [
    "0x1cfc"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -753,14 +753,14 @@
   "ram": "0x80011408",
   "group": "exe_rodata",
   "jp": "ヨウジンボウ",
-  "en": "",
+  "en": "Bodyguards",
   "max": 15,
   "ptrs": [
    "0x1d00"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -769,14 +769,14 @@
   "ram": "0x80011418",
   "group": "exe_rodata",
   "jp": "セントウイン",
-  "en": "",
+  "en": "Combatants",
   "max": 15,
   "ptrs": [
    "0x1d04"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -785,14 +785,14 @@
   "ram": "0x80011428",
   "group": "exe_rodata",
   "jp": "ジェノサイダーズ",
-  "en": "",
+  "en": "Genociders",
   "max": 19,
   "ptrs": [
    "0x1d08"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,14 +801,14 @@
   "ram": "0x8001143c",
   "group": "exe_rodata",
   "jp": "ホノオノグンダン",
-  "en": "",
+  "en": "Flame Corps",
   "max": 19,
   "ptrs": [
    "0x1d0c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -817,14 +817,14 @@
   "ram": "0x80011450",
   "group": "exe_rodata",
   "jp": "マホウノシト",
-  "en": "",
+  "en": "Magic Apostles",
   "max": 15,
   "ptrs": [
    "0x1d10"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -833,14 +833,14 @@
   "ram": "0x80011460",
   "group": "exe_rodata",
   "jp": "ドリームパーティ",
-  "en": "",
+  "en": "Dream Party",
   "max": 19,
   "ptrs": [
    "0x1d14"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -849,14 +849,14 @@
   "ram": "0x80011474",
   "group": "exe_rodata",
   "jp": "ロイヤルガード",
-  "en": "",
+  "en": "Royal Guard",
   "max": 15,
   "ptrs": [
    "0x1d18"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -865,14 +865,14 @@
   "ram": "0x80011484",
   "group": "exe_rodata",
   "jp": "デビルスピリッツ",
-  "en": "",
+  "en": "Devil Spirits",
   "max": 19,
   "ptrs": [
    "0x1d1c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -881,14 +881,14 @@
   "ram": "0x80011498",
   "group": "exe_rodata",
   "jp": "テングニングン",
-  "en": "",
+  "en": "Tengu Ninjas",
   "max": 15,
   "ptrs": [
    "0x1d20"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -897,14 +897,14 @@
   "ram": "0x800114a8",
   "group": "exe_rodata",
   "jp": "スカイアーミー",
-  "en": "",
+  "en": "Sky Army",
   "max": 15,
   "ptrs": [
    "0x1d24"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -913,14 +913,14 @@
   "ram": "0x800114b8",
   "group": "exe_rodata",
   "jp": "ケンカジョウトウ",
-  "en": "",
+  "en": "Bring It On",
   "max": 19,
   "ptrs": [
    "0x1d28"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -929,14 +929,14 @@
   "ram": "0x800114cc",
   "group": "exe_rodata",
   "jp": "スペクトラル",
-  "en": "",
+  "en": "Spectral",
   "max": 15,
   "ptrs": [
    "0x1d2c"
   ],
   "lui_refs": [],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -945,7 +945,7 @@
   "ram": "0x80011ad0",
   "group": "exe_rodata",
   "jp": "ヤセイモンスター",
-  "en": "",
+  "en": "Wild Monster",
   "max": 19,
   "ptrs": [],
   "lui_refs": [
@@ -955,7 +955,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -964,7 +964,7 @@
   "ram": "0x80011ae4",
   "group": "exe_rodata",
   "jp": "チュウボス",
-  "en": "",
+  "en": "Mid-Boss",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -974,7 +974,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -983,7 +983,7 @@
   "ram": "0x80011af0",
   "group": "exe_rodata",
   "jp": "ボスモンスター",
-  "en": "",
+  "en": "Boss Monster",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -993,7 +993,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8035,7 +8035,7 @@
   "ram": "0x800156cc",
   "group": "exe_rodata",
   "jp": "{c1}、Ｂ{c0}",
-  "en": "",
+  "en": "{c1},Ｂ{c0}",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -8045,7 +8045,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8054,7 +8054,7 @@
   "ram": "0x800156dc",
   "group": "exe_rodata",
   "jp": "{c1}、Ａ{c0}",
-  "en": "",
+  "en": "{c1},Ａ{c0}",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -8064,7 +8064,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10439,7 +10439,7 @@
   "ram": "0x80018830",
   "group": "exe_rodata",
   "jp": "ーーーー",
-  "en": "",
+  "en": "--",
   "max": 11,
   "ptrs": [
    "0x122ae0"
@@ -10455,7 +10455,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10959,7 +10959,7 @@
   "ram": "0x80018b0c",
   "group": "exe_rodata",
   "jp": "ーーーーーーーー",
-  "en": "",
+  "en": "--",
   "max": 19,
   "ptrs": [],
   "lui_refs": [
@@ -10981,7 +10981,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11579,7 +11579,7 @@
   "ram": "0x80018d60",
   "group": "exe_rodata",
   "jp": "ーーーーーー",
-  "en": "",
+  "en": "--",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -11589,7 +11589,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14029,7 +14029,7 @@
   "ram": "0x8001b738",
   "group": "exe_rodata",
   "jp": "ーーーーーーーー　ＬＶーー",
-  "en": "",
+  "en": "-- ＬＶ--",
   "max": 27,
   "ptrs": [],
   "lui_refs": [
@@ -14039,7 +14039,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

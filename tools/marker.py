@@ -24,9 +24,15 @@ SMALL = {"exe_0022d0", "exe_0022e4", "exe_0022f0", "exe_00903c", "exe_009378", "
 WORDS = re.compile(r"[\u3041-\u30fa\u4e00-\u9fff\uff21-\uff3a\uff41-\uff5aA-Za-z]")
 
 
+def team_bar(e):
+    """A name in the bar under a battle: the teams listed at 0x1C00-0x1DFF, and the three wild ones."""
+    return e["id"] in ("exe_0022d0", "exe_0022e4", "exe_0022f0") or any(
+        0x1C00 <= int(p, 16) < 0x1E00 for p in e.get("ptrs") or [])
+
+
 def small(e):
-    """Is this string drawn with the 8x8 font? The battle bar's team names are the ones listed at 0x1C00-0x1DFF."""
-    return e["id"] in SMALL or any(0x1C00 <= int(p, 16) < 0x1E00 for p in e.get("ptrs") or [])
+    """Is this string drawn with the 8x8 font?"""
+    return e["id"] in SMALL or team_bar(e)
 
 
 def width(text, g):

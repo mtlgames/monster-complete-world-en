@@ -54,6 +54,11 @@ UNSEEN = {"battle_quote", "tbl_titles", "mc_title"}
 SHARED = {"eve_dialogue", "eve_choice", "battle_quote", "item_desc", "monster_desc", "map_name", "monster_name",
           "item_name", "skill_name", "team", "announcer", "tbl_titles"}
 
+# room read off the shots of the marker build where the Japanese left space (px): the box of a dungeon's name grows with
+# it (0x800C1D64), its narrowest place is beside the floor map; a team's name has the bar under the battle to itself
+ROOM = {"map_name": 110}
+TEAM_BAR = 100
+
 
 def pick(table, value):
     found = None
@@ -108,7 +113,9 @@ def budgets(script=None):
         if group is None:
             continue
         if group in SHARED:
-            px, lines = shared[group]
+            px, lines = max(shared[group][0], ROOM.get(group, 0)), shared[group][1]
+        elif marker.team_bar(e):
+            px, lines = TEAM_BAR, 1
         else:
             jp = e["jp"].split("{nl}")
             px, lines = max(jp_px(line, marker.small(e)) for line in jp), len(jp)
