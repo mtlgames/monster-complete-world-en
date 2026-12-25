@@ -1,0 +1,10710 @@
+[
+ {
+  "id": "exe_13e148",
+  "off": "0x13e148",
+  "ram": "0x8014d948",
+  "group": "exe_sdata",
+  "jp": "ティナ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe978"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e154",
+  "off": "0x13e154",
+  "ram": "0x8014d954",
+  "group": "exe_sdata",
+  "jp": "３１",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfea04"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e15c",
+  "off": "0x13e15c",
+  "ram": "0x8014d95c",
+  "group": "exe_sdata",
+  "jp": "３０",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfea00"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e164",
+  "off": "0x13e164",
+  "ram": "0x8014d964",
+  "group": "exe_sdata",
+  "jp": "２９",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9fc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e16c",
+  "off": "0x13e16c",
+  "ram": "0x8014d96c",
+  "group": "exe_sdata",
+  "jp": "２８",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9f8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e174",
+  "off": "0x13e174",
+  "ram": "0x8014d974",
+  "group": "exe_sdata",
+  "jp": "２７",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9f4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e17c",
+  "off": "0x13e17c",
+  "ram": "0x8014d97c",
+  "group": "exe_sdata",
+  "jp": "２６",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9f0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e184",
+  "off": "0x13e184",
+  "ram": "0x8014d984",
+  "group": "exe_sdata",
+  "jp": "２５",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9ec"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e18c",
+  "off": "0x13e18c",
+  "ram": "0x8014d98c",
+  "group": "exe_sdata",
+  "jp": "２４",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9e8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e194",
+  "off": "0x13e194",
+  "ram": "0x8014d994",
+  "group": "exe_sdata",
+  "jp": "２３",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9e4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e19c",
+  "off": "0x13e19c",
+  "ram": "0x8014d99c",
+  "group": "exe_sdata",
+  "jp": "２２",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9e0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e1a4",
+  "off": "0x13e1a4",
+  "ram": "0x8014d9a4",
+  "group": "exe_sdata",
+  "jp": "２１",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9dc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e1ac",
+  "off": "0x13e1ac",
+  "ram": "0x8014d9ac",
+  "group": "exe_sdata",
+  "jp": "２０",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9d8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e1b4",
+  "off": "0x13e1b4",
+  "ram": "0x8014d9b4",
+  "group": "exe_sdata",
+  "jp": "１９",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9d4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e1bc",
+  "off": "0x13e1bc",
+  "ram": "0x8014d9bc",
+  "group": "exe_sdata",
+  "jp": "１８",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9d0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e1c4",
+  "off": "0x13e1c4",
+  "ram": "0x8014d9c4",
+  "group": "exe_sdata",
+  "jp": "１７",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9cc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e1cc",
+  "off": "0x13e1cc",
+  "ram": "0x8014d9cc",
+  "group": "exe_sdata",
+  "jp": "１６",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9c8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e1d4",
+  "off": "0x13e1d4",
+  "ram": "0x8014d9d4",
+  "group": "exe_sdata",
+  "jp": "１５",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9c4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e1dc",
+  "off": "0x13e1dc",
+  "ram": "0x8014d9dc",
+  "group": "exe_sdata",
+  "jp": "１４",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9c0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e1e4",
+  "off": "0x13e1e4",
+  "ram": "0x8014d9e4",
+  "group": "exe_sdata",
+  "jp": "１３",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9bc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e1ec",
+  "off": "0x13e1ec",
+  "ram": "0x8014d9ec",
+  "group": "exe_sdata",
+  "jp": "１２",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9b8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e1f4",
+  "off": "0x13e1f4",
+  "ram": "0x8014d9f4",
+  "group": "exe_sdata",
+  "jp": "１１",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9b4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e1fc",
+  "off": "0x13e1fc",
+  "ram": "0x8014d9fc",
+  "group": "exe_sdata",
+  "jp": "１０",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9b0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e204",
+  "off": "0x13e204",
+  "ram": "0x8014da04",
+  "group": "exe_sdata",
+  "jp": "　９",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9ac"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e20c",
+  "off": "0x13e20c",
+  "ram": "0x8014da0c",
+  "group": "exe_sdata",
+  "jp": "　８",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9a8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e214",
+  "off": "0x13e214",
+  "ram": "0x8014da14",
+  "group": "exe_sdata",
+  "jp": "　７",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9a4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e21c",
+  "off": "0x13e21c",
+  "ram": "0x8014da1c",
+  "group": "exe_sdata",
+  "jp": "　６",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe9a0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e224",
+  "off": "0x13e224",
+  "ram": "0x8014da24",
+  "group": "exe_sdata",
+  "jp": "　５",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe99c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e22c",
+  "off": "0x13e22c",
+  "ram": "0x8014da2c",
+  "group": "exe_sdata",
+  "jp": "　４",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe998"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e234",
+  "off": "0x13e234",
+  "ram": "0x8014da34",
+  "group": "exe_sdata",
+  "jp": "　３",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe994"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e23c",
+  "off": "0x13e23c",
+  "ram": "0x8014da3c",
+  "group": "exe_sdata",
+  "jp": "　２",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe990"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e244",
+  "off": "0x13e244",
+  "ram": "0x8014da44",
+  "group": "exe_sdata",
+  "jp": "　１",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfe98c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e24c",
+  "off": "0x13e24c",
+  "ram": "0x8014da4c",
+  "group": "exe_sdata",
+  "jp": "ＡＢ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfea14"
+  ],
+  "lui_refs": [
+   [
+    "0x12a64",
+    "0x12a68"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e254",
+  "off": "0x13e254",
+  "ram": "0x8014da54",
+  "group": "exe_sdata",
+  "jp": "　Ｏ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfea10"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e25c",
+  "off": "0x13e25c",
+  "ram": "0x8014da5c",
+  "group": "exe_sdata",
+  "jp": "　Ｂ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfea0c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e264",
+  "off": "0x13e264",
+  "ram": "0x8014da64",
+  "group": "exe_sdata",
+  "jp": "　Ａ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0xfea08"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e284",
+  "off": "0x13e284",
+  "ram": "0x8014da84",
+  "group": "exe_sdata",
+  "jp": "月",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x121d0",
+    "0x121d4"
+   ],
+   [
+    "0x12fec",
+    "0x12ff0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e288",
+  "off": "0x13e288",
+  "ram": "0x8014da88",
+  "group": "exe_sdata",
+  "jp": "日",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x126a8",
+    "0x126ac"
+   ],
+   [
+    "0x1301c",
+    "0x13020"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e28c",
+  "off": "0x13e28c",
+  "ram": "0x8014da8c",
+  "group": "exe_sdata",
+  "jp": "Ａ",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x129c8",
+    "0x129cc"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e290",
+  "off": "0x13e290",
+  "ram": "0x8014da90",
+  "group": "exe_sdata",
+  "jp": "Ｂ",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x129fc",
+    "0x12a00"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e294",
+  "off": "0x13e294",
+  "ram": "0x8014da94",
+  "group": "exe_sdata",
+  "jp": "Ｏ",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x12a30",
+    "0x12a34"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e298",
+  "off": "0x13e298",
+  "ram": "0x8014da98",
+  "group": "exe_sdata",
+  "jp": "型",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x12a94",
+    "0x12a98"
+   ],
+   [
+    "0x13078",
+    "0x1307c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e2d0",
+  "off": "0x13e2d0",
+  "ram": "0x8014dad0",
+  "group": "exe_sdata",
+  "jp": "　",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x190a8",
+    "0x190ac"
+   ]
+  ],
+  "gp_refs": [
+   "0x18e2c"
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e2d4",
+  "off": "0x13e2d4",
+  "ram": "0x8014dad4",
+  "group": "exe_sdata",
+  "jp": "＿",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x19274",
+    "0x19278"
+   ],
+   [
+    "0x19308",
+    "0x1930c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e2f8",
+  "off": "0x13e2f8",
+  "ram": "0x8014daf8",
+  "group": "exe_sdata",
+  "jp": "１Ｐ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x1d21c",
+    "0x1d220"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e300",
+  "off": "0x13e300",
+  "ram": "0x8014db00",
+  "group": "exe_sdata",
+  "jp": "２Ｐ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x1d2dc",
+    "0x1d2e0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e334",
+  "off": "0x13e334",
+  "ram": "0x8014db34",
+  "group": "exe_sdata",
+  "jp": "ハッパ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2aa0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e33c",
+  "off": "0x13e33c",
+  "ram": "0x8014db3c",
+  "group": "exe_sdata",
+  "jp": "キノミ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2aa4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e344",
+  "off": "0x13e344",
+  "ram": "0x8014db44",
+  "group": "exe_sdata",
+  "jp": "ニク",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2aa8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e34c",
+  "off": "0x13e34c",
+  "ram": "0x8014db4c",
+  "group": "exe_sdata",
+  "jp": "サカナ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2aac"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e354",
+  "off": "0x13e354",
+  "ram": "0x8014db54",
+  "group": "exe_sdata",
+  "jp": "ムシ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2ab4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e35c",
+  "off": "0x13e35c",
+  "ram": "0x8014db5c",
+  "group": "exe_sdata",
+  "jp": "ホネ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2ab8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e364",
+  "off": "0x13e364",
+  "ram": "0x8014db64",
+  "group": "exe_sdata",
+  "jp": "コイン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2abc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e36c",
+  "off": "0x13e36c",
+  "ram": "0x8014db6c",
+  "group": "exe_sdata",
+  "jp": "やめる",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x32888",
+    "0x3288c"
+   ],
+   [
+    "0x56da0",
+    "0x56da4"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e374",
+  "off": "0x13e374",
+  "ram": "0x8014db74",
+  "group": "exe_sdata",
+  "jp": "は{nl}",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x37380",
+    "0x37384"
+   ],
+   [
+    "0x49e70",
+    "0x49e74"
+   ],
+   [
+    "0x4ac38",
+    "0x4ac3c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e37c",
+  "off": "0x13e37c",
+  "ram": "0x8014db7c",
+  "group": "exe_sdata",
+  "jp": "を{nl}",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x37424",
+    "0x37428"
+   ],
+   [
+    "0x37aa0",
+    "0x37aa4"
+   ],
+   [
+    "0x37b44",
+    "0x37b48"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e384",
+  "off": "0x13e384",
+  "ram": "0x8014db84",
+  "group": "exe_sdata",
+  "jp": "火",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x38fcc",
+    "0x38fd0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e388",
+  "off": "0x13e388",
+  "ram": "0x8014db88",
+  "group": "exe_sdata",
+  "jp": "氷",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x38fe4",
+    "0x38fe8"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e38c",
+  "off": "0x13e38c",
+  "ram": "0x8014db8c",
+  "group": "exe_sdata",
+  "jp": "光",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x38ffc",
+    "0x39000"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e390",
+  "off": "0x13e390",
+  "ram": "0x8014db90",
+  "group": "exe_sdata",
+  "jp": "土",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x39014",
+    "0x39018"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e394",
+  "off": "0x13e394",
+  "ram": "0x8014db94",
+  "group": "exe_sdata",
+  "jp": "風",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x3902c",
+    "0x39030"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e398",
+  "off": "0x13e398",
+  "ram": "0x8014db98",
+  "group": "exe_sdata",
+  "jp": "水",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x39044",
+    "0x39048"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e39c",
+  "off": "0x13e39c",
+  "ram": "0x8014db9c",
+  "group": "exe_sdata",
+  "jp": "無",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x3905c",
+    "0x39060"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e3a0",
+  "off": "0x13e3a0",
+  "ram": "0x8014dba0",
+  "group": "exe_sdata",
+  "jp": "{nl}",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x39074",
+    "0x39078"
+   ],
+   [
+    "0x39204",
+    "0x39208"
+   ],
+   [
+    "0x39310",
+    "0x39314"
+   ],
+   [
+    "0x3c444",
+    "0x3c448"
+   ],
+   [
+    "0x56d08",
+    "0x56d0c"
+   ],
+   [
+    "0x56d74",
+    "0x56d78"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e3a8",
+  "off": "0x13e3a8",
+  "ram": "0x8014dba8",
+  "group": "exe_sdata",
+  "jp": "小",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x390d8",
+    "0x390dc"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e3ac",
+  "off": "0x13e3ac",
+  "ram": "0x8014dbac",
+  "group": "exe_sdata",
+  "jp": "中",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x39124",
+    "0x39128"
+   ],
+   [
+    "0x392b0",
+    "0x392b4"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e3b0",
+  "off": "0x13e3b0",
+  "ram": "0x8014dbb0",
+  "group": "exe_sdata",
+  "jp": "大",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x3916c",
+    "0x39170"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e3b4",
+  "off": "0x13e3b4",
+  "ram": "0x8014dbb4",
+  "group": "exe_sdata",
+  "jp": "特殊",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x391c8",
+    "0x391cc"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e3bc",
+  "off": "0x13e3bc",
+  "ram": "0x8014dbbc",
+  "group": "exe_sdata",
+  "jp": "無し",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x391ec",
+    "0x391f0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e3c4",
+  "off": "0x13e3c4",
+  "ram": "0x8014dbc4",
+  "group": "exe_sdata",
+  "jp": "低",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x39264",
+    "0x39268"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e3c8",
+  "off": "0x13e3c8",
+  "ram": "0x8014dbc8",
+  "group": "exe_sdata",
+  "jp": "高",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x392f8",
+    "0x392fc"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e3cc",
+  "off": "0x13e3cc",
+  "ram": "0x8014dbcc",
+  "group": "exe_sdata",
+  "jp": "回復技",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x3936c",
+    "0x39370"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e3d4",
+  "off": "0x13e3d4",
+  "ram": "0x8014dbd4",
+  "group": "exe_sdata",
+  "jp": "補助技",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x393ac",
+    "0x393b0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e3dc",
+  "off": "0x13e3dc",
+  "ram": "0x8014dbdc",
+  "group": "exe_sdata",
+  "jp": "打撃技",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x393dc",
+    "0x393e0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e3e4",
+  "off": "0x13e3e4",
+  "ram": "0x8014dbe4",
+  "group": "exe_sdata",
+  "jp": "魔法技",
+  "en": "",
+  "max": 6,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x39408",
+    "0x3940c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e3ec",
+  "off": "0x13e3ec",
+  "ram": "0x8014dbec",
+  "group": "exe_sdata",
+  "jp": "　０",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2fb0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e3f4",
+  "off": "0x13e3f4",
+  "ram": "0x8014dbf4",
+  "group": "exe_sdata",
+  "jp": "　１",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2fb4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e3fc",
+  "off": "0x13e3fc",
+  "ram": "0x8014dbfc",
+  "group": "exe_sdata",
+  "jp": "　２",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2fb8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e404",
+  "off": "0x13e404",
+  "ram": "0x8014dc04",
+  "group": "exe_sdata",
+  "jp": "　３",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2fbc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e40c",
+  "off": "0x13e40c",
+  "ram": "0x8014dc0c",
+  "group": "exe_sdata",
+  "jp": "　４",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2fc0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e414",
+  "off": "0x13e414",
+  "ram": "0x8014dc14",
+  "group": "exe_sdata",
+  "jp": "　５",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2fc4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e41c",
+  "off": "0x13e41c",
+  "ram": "0x8014dc1c",
+  "group": "exe_sdata",
+  "jp": "　６",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2fc8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e424",
+  "off": "0x13e424",
+  "ram": "0x8014dc24",
+  "group": "exe_sdata",
+  "jp": "　７",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2fcc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e42c",
+  "off": "0x13e42c",
+  "ram": "0x8014dc2c",
+  "group": "exe_sdata",
+  "jp": "　８",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2fd0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e434",
+  "off": "0x13e434",
+  "ram": "0x8014dc34",
+  "group": "exe_sdata",
+  "jp": "　９",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2fd4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e43c",
+  "off": "0x13e43c",
+  "ram": "0x8014dc3c",
+  "group": "exe_sdata",
+  "jp": "１０",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2fd8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e444",
+  "off": "0x13e444",
+  "ram": "0x8014dc44",
+  "group": "exe_sdata",
+  "jp": "－－",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x2fdc"
+  ],
+  "lui_refs": [
+   [
+    "0x3d078",
+    "0x3d07c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e474",
+  "off": "0x13e474",
+  "ram": "0x8014dc74",
+  "group": "exe_sdata",
+  "jp": "体力が",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x4967c",
+    "0x49680"
+   ],
+   [
+    "0x496c8",
+    "0x496cc"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e47c",
+  "off": "0x13e47c",
+  "ram": "0x8014dc7c",
+  "group": "exe_sdata",
+  "jp": "は",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x49874",
+    "0x49878"
+   ],
+   [
+    "0x4993c",
+    "0x49940"
+   ],
+   [
+    "0x56010",
+    "0x56014"
+   ],
+   [
+    "0x56660",
+    "0x56664"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e480",
+  "off": "0x13e480",
+  "ram": "0x8014dc80",
+  "group": "exe_sdata",
+  "jp": "達は",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x4b3cc",
+    "0x4b3d0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e494",
+  "off": "0x13e494",
+  "ram": "0x8014dc94",
+  "group": "exe_sdata",
+  "jp": "　",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x54060",
+    "0x54064"
+   ],
+   [
+    "0x54bd4",
+    "0x54bd8"
+   ],
+   [
+    "0x5514c",
+    "0x55150"
+   ],
+   [
+    "0x55398",
+    "0x5539c"
+   ],
+   [
+    "0x55bdc",
+    "0x55be0"
+   ],
+   [
+    "0x55e44",
+    "0x55e48"
+   ],
+   [
+    "0x5cbd8",
+    "0x5cbdc"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e498",
+  "off": "0x13e498",
+  "ram": "0x8014dc98",
+  "group": "exe_sdata",
+  "jp": "Ｌｖ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x540fc",
+    "0x54100"
+   ],
+   [
+    "0x5cc84",
+    "0x5cc88"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e4a4",
+  "off": "0x13e4a4",
+  "ram": "0x8014dca4",
+  "group": "exe_sdata",
+  "jp": "ＨＰ　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x54254",
+    "0x54258"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e4ac",
+  "off": "0x13e4ac",
+  "ram": "0x8014dcac",
+  "group": "exe_sdata",
+  "jp": "＋",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x542ac",
+    "0x542b0"
+   ],
+   [
+    "0x54428",
+    "0x5442c"
+   ],
+   [
+    "0x545ac",
+    "0x545b0"
+   ],
+   [
+    "0x54738",
+    "0x5473c"
+   ],
+   [
+    "0x548cc",
+    "0x548d0"
+   ],
+   [
+    "0x55dd0",
+    "0x55dd4"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e4b0",
+  "off": "0x13e4b0",
+  "ram": "0x8014dcb0",
+  "group": "exe_sdata",
+  "jp": "攻撃　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x543d0",
+    "0x543d4"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e4b8",
+  "off": "0x13e4b8",
+  "ram": "0x8014dcb8",
+  "group": "exe_sdata",
+  "jp": "守備　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x5455c",
+    "0x54560"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e4c0",
+  "off": "0x13e4c0",
+  "ram": "0x8014dcc0",
+  "group": "exe_sdata",
+  "jp": "素早さ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x546e8",
+    "0x546ec"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e4c8",
+  "off": "0x13e4c8",
+  "ram": "0x8014dcc8",
+  "group": "exe_sdata",
+  "jp": "魔力　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x54874",
+    "0x54878"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e4d0",
+  "off": "0x13e4d0",
+  "ram": "0x8014dcd0",
+  "group": "exe_sdata",
+  "jp": "　　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x54c08",
+    "0x54c0c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e4d8",
+  "off": "0x13e4d8",
+  "ram": "0x8014dcd8",
+  "group": "exe_sdata",
+  "jp": "Ｇ{nl}",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x55c10",
+    "0x55c14"
+   ],
+   [
+    "0x55dfc",
+    "0x55e00"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e4e0",
+  "off": "0x13e4e0",
+  "ram": "0x8014dce0",
+  "group": "exe_sdata",
+  "jp": "Ｇ",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x55e74",
+    "0x55e78"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e4e4",
+  "off": "0x13e4e4",
+  "ram": "0x8014dce4",
+  "group": "exe_sdata",
+  "jp": "「",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x56034",
+    "0x56038"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e510",
+  "off": "0x13e510",
+  "ram": "0x8014dd10",
+  "group": "exe_sdata",
+  "jp": "０",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x3f10",
+   "0x5c08"
+  ],
+  "lui_refs": [
+   [
+    "0x5fae8",
+    "0x5faec"
+   ],
+   [
+    "0x5fb84",
+    "0x5fb88"
+   ],
+   [
+    "0x5fc20",
+    "0x5fc24"
+   ],
+   [
+    "0x5fca4",
+    "0x5fca8"
+   ],
+   [
+    "0x6f3cc",
+    "0x6f3d0"
+   ],
+   [
+    "0x6f504",
+    "0x6f508"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e514",
+  "off": "0x13e514",
+  "ram": "0x8014dd14",
+  "group": "exe_sdata",
+  "jp": "１",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x3f14",
+   "0x5c0c"
+  ],
+  "lui_refs": [
+   [
+    "0x6f3e4",
+    "0x6f3e8"
+   ],
+   [
+    "0x6f51c",
+    "0x6f520"
+   ],
+   [
+    "0x761a8",
+    "0x761ac"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e518",
+  "off": "0x13e518",
+  "ram": "0x8014dd18",
+  "group": "exe_sdata",
+  "jp": "２",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x3f18",
+   "0x5c10"
+  ],
+  "lui_refs": [
+   [
+    "0x6f3fc",
+    "0x6f400"
+   ],
+   [
+    "0x6f534",
+    "0x6f538"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e51c",
+  "off": "0x13e51c",
+  "ram": "0x8014dd1c",
+  "group": "exe_sdata",
+  "jp": "３",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x3f1c",
+   "0x5c14"
+  ],
+  "lui_refs": [
+   [
+    "0x6f414",
+    "0x6f418"
+   ],
+   [
+    "0x6f54c",
+    "0x6f550"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e520",
+  "off": "0x13e520",
+  "ram": "0x8014dd20",
+  "group": "exe_sdata",
+  "jp": "４",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x3f20",
+   "0x5c18"
+  ],
+  "lui_refs": [
+   [
+    "0x6f42c",
+    "0x6f430"
+   ],
+   [
+    "0x6f564",
+    "0x6f568"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e524",
+  "off": "0x13e524",
+  "ram": "0x8014dd24",
+  "group": "exe_sdata",
+  "jp": "５",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x3f24",
+   "0x5c1c"
+  ],
+  "lui_refs": [
+   [
+    "0x6f444",
+    "0x6f448"
+   ],
+   [
+    "0x6f57c",
+    "0x6f580"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e528",
+  "off": "0x13e528",
+  "ram": "0x8014dd28",
+  "group": "exe_sdata",
+  "jp": "６",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x3f28",
+   "0x5c20"
+  ],
+  "lui_refs": [
+   [
+    "0x6f45c",
+    "0x6f460"
+   ],
+   [
+    "0x6f594",
+    "0x6f598"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e52c",
+  "off": "0x13e52c",
+  "ram": "0x8014dd2c",
+  "group": "exe_sdata",
+  "jp": "７",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x3f2c",
+   "0x5c24"
+  ],
+  "lui_refs": [
+   [
+    "0x6f474",
+    "0x6f478"
+   ],
+   [
+    "0x6f5ac",
+    "0x6f5b0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e530",
+  "off": "0x13e530",
+  "ram": "0x8014dd30",
+  "group": "exe_sdata",
+  "jp": "８",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x3f30",
+   "0x5c28"
+  ],
+  "lui_refs": [
+   [
+    "0x6f48c",
+    "0x6f490"
+   ],
+   [
+    "0x6f5c4",
+    "0x6f5c8"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e534",
+  "off": "0x13e534",
+  "ram": "0x8014dd34",
+  "group": "exe_sdata",
+  "jp": "９",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x3f34",
+   "0x5c2c"
+  ],
+  "lui_refs": [
+   [
+    "0x6f4a4",
+    "0x6f4a8"
+   ],
+   [
+    "0x6f5dc",
+    "0x6f5e0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e538",
+  "off": "0x13e538",
+  "ram": "0x8014dd38",
+  "group": "exe_sdata",
+  "jp": "　",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x5fa48",
+    "0x5fa4c"
+   ],
+   [
+    "0x5fb00",
+    "0x5fb04"
+   ],
+   [
+    "0x5fb9c",
+    "0x5fba0"
+   ],
+   [
+    "0x5fc38",
+    "0x5fc3c"
+   ],
+   [
+    "0x60820",
+    "0x60824"
+   ],
+   [
+    "0x6f4bc",
+    "0x6f4c0"
+   ],
+   [
+    "0x761c8",
+    "0x761cc"
+   ],
+   [
+    "0x7e5c4",
+    "0x7e5c8"
+   ],
+   [
+    "0x83968",
+    "0x8396c"
+   ],
+   [
+    "0x85f40",
+    "0x85f44"
+   ],
+   [
+    "0x8808c",
+    "0x88090"
+   ],
+   [
+    "0x880a4",
+    "0x880a8"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e54c",
+  "off": "0x13e54c",
+  "ram": "0x8014dd4c",
+  "group": "exe_sdata",
+  "jp": "　　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x60848",
+    "0x6084c"
+   ],
+   [
+    "0x8399c",
+    "0x839a0"
+   ],
+   [
+    "0x88074",
+    "0x88078"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e554",
+  "off": "0x13e554",
+  "ram": "0x8014dd54",
+  "group": "exe_sdata",
+  "jp": "　　　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x60900",
+    "0x60904"
+   ],
+   [
+    "0x83750",
+    "0x83754"
+   ],
+   [
+    "0x85d74",
+    "0x85d78"
+   ],
+   [
+    "0x8805c",
+    "0x88060"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e55c",
+  "off": "0x13e55c",
+  "ram": "0x8014dd5c",
+  "group": "exe_sdata",
+  "jp": "{nl}",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x116a4c"
+  ],
+  "lui_refs": [
+   [
+    "0x61898",
+    "0x6189c"
+   ],
+   [
+    "0x61924",
+    "0x61928"
+   ],
+   [
+    "0x61a30",
+    "0x61a34"
+   ],
+   [
+    "0x61ac4",
+    "0x61ac8"
+   ],
+   [
+    "0x61bd0",
+    "0x61bd4"
+   ],
+   [
+    "0x61c64",
+    "0x61c68"
+   ],
+   [
+    "0x64938",
+    "0x6493c"
+   ],
+   [
+    "0x64958",
+    "0x6495c"
+   ],
+   [
+    "0x64978",
+    "0x6497c"
+   ],
+   [
+    "0x64998",
+    "0x6499c"
+   ],
+   [
+    "0x66634",
+    "0x66638"
+   ],
+   [
+    "0x666b4",
+    "0x666b8"
+   ],
+   [
+    "0x67414",
+    "0x67418"
+   ],
+   [
+    "0x67494",
+    "0x67498"
+   ],
+   [
+    "0x6c1b4",
+    "0x6c1b8"
+   ],
+   [
+    "0x6c234",
+    "0x6c238"
+   ],
+   [
+    "0x6f2a0",
+    "0x6f2a4"
+   ],
+   [
+    "0x6f2c0",
+    "0x6f2c4"
+   ],
+   [
+    "0x6f2e0",
+    "0x6f2e4"
+   ],
+   [
+    "0x717a4",
+    "0x717a8"
+   ],
+   [
+    "0x717c4",
+    "0x717c8"
+   ],
+   [
+    "0x717e4",
+    "0x717e8"
+   ],
+   [
+    "0x71804",
+    "0x71808"
+   ],
+   [
+    "0x71824",
+    "0x71828"
+   ],
+   [
+    "0x71844",
+    "0x71848"
+   ],
+   [
+    "0x71b5c",
+    "0x71b60"
+   ],
+   [
+    "0x71b7c",
+    "0x71b80"
+   ],
+   [
+    "0x71b9c",
+    "0x71ba0"
+   ],
+   [
+    "0x71bbc",
+    "0x71bc0"
+   ],
+   [
+    "0x71bdc",
+    "0x71be0"
+   ],
+   [
+    "0x71e94",
+    "0x71e98"
+   ],
+   [
+    "0x71eb4",
+    "0x71eb8"
+   ],
+   [
+    "0x71ed4",
+    "0x71ed8"
+   ],
+   [
+    "0x71ef4",
+    "0x71ef8"
+   ],
+   [
+    "0x71f14",
+    "0x71f18"
+   ],
+   [
+    "0x7219c",
+    "0x721a0"
+   ],
+   [
+    "0x721bc",
+    "0x721c0"
+   ],
+   [
+    "0x721dc",
+    "0x721e0"
+   ],
+   [
+    "0x75f1c",
+    "0x75f20"
+   ],
+   [
+    "0x78108",
+    "0x7810c"
+   ],
+   [
+    "0x78128",
+    "0x7812c"
+   ],
+   [
+    "0x78148",
+    "0x7814c"
+   ],
+   [
+    "0x791f8",
+    "0x791fc"
+   ],
+   [
+    "0x79270",
+    "0x79274"
+   ],
+   [
+    "0x7ca10",
+    "0x7ca14"
+   ],
+   [
+    "0x7ca84",
+    "0x7ca88"
+   ],
+   [
+    "0x7e184",
+    "0x7e188"
+   ],
+   [
+    "0x7e2bc",
+    "0x7e2c0"
+   ],
+   [
+    "0x7e348",
+    "0x7e34c"
+   ],
+   [
+    "0x7e3d4",
+    "0x7e3d8"
+   ],
+   [
+    "0x7e460",
+    "0x7e464"
+   ],
+   [
+    "0x7e4ec",
+    "0x7e4f0"
+   ],
+   [
+    "0x7e638",
+    "0x7e63c"
+   ],
+   [
+    "0x7e720",
+    "0x7e724"
+   ],
+   [
+    "0x7e808",
+    "0x7e80c"
+   ],
+   [
+    "0x7e8f0",
+    "0x7e8f4"
+   ],
+   [
+    "0x7e9d8",
+    "0x7e9dc"
+   ],
+   [
+    "0x811a8",
+    "0x811ac"
+   ],
+   [
+    "0x811f0",
+    "0x811f4"
+   ],
+   [
+    "0x81238",
+    "0x8123c"
+   ],
+   [
+    "0x81280",
+    "0x81284"
+   ],
+   [
+    "0x812c8",
+    "0x812cc"
+   ],
+   [
+    "0x83498",
+    "0x8349c"
+   ],
+   [
+    "0x834b8",
+    "0x834bc"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e56c",
+  "off": "0x13e56c",
+  "ram": "0x8014dd6c",
+  "group": "exe_sdata",
+  "jp": "土",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x116590"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e570",
+  "off": "0x13e570",
+  "ram": "0x8014dd70",
+  "group": "exe_sdata",
+  "jp": "金",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x11658c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e574",
+  "off": "0x13e574",
+  "ram": "0x8014dd74",
+  "group": "exe_sdata",
+  "jp": "木",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x116588"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e578",
+  "off": "0x13e578",
+  "ram": "0x8014dd78",
+  "group": "exe_sdata",
+  "jp": "水",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x116584"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e57c",
+  "off": "0x13e57c",
+  "ram": "0x8014dd7c",
+  "group": "exe_sdata",
+  "jp": "火",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x116580"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e580",
+  "off": "0x13e580",
+  "ram": "0x8014dd80",
+  "group": "exe_sdata",
+  "jp": "月",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x11657c"
+  ],
+  "lui_refs": [
+   [
+    "0x633ec",
+    "0x633f0"
+   ],
+   [
+    "0x88764",
+    "0x88768"
+   ],
+   [
+    "0x8890c",
+    "0x88910"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e584",
+  "off": "0x13e584",
+  "ram": "0x8014dd84",
+  "group": "exe_sdata",
+  "jp": "日",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x116578"
+  ],
+  "lui_refs": [
+   [
+    "0x88780",
+    "0x88784"
+   ],
+   [
+    "0x88928",
+    "0x8892c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e5a0",
+  "off": "0x13e5a0",
+  "ram": "0x8014dda0",
+  "group": "exe_sdata",
+  "jp": "Ｃ",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x4384"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e5a4",
+  "off": "0x13e5a4",
+  "ram": "0x8014dda4",
+  "group": "exe_sdata",
+  "jp": "Ｂ",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x4388"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e5a8",
+  "off": "0x13e5a8",
+  "ram": "0x8014dda8",
+  "group": "exe_sdata",
+  "jp": "Ａ",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x438c",
+   "0x4390",
+   "0x4394",
+   "0x4398",
+   "0x439c",
+   "0x43a0",
+   "0x43a4",
+   "0x43a8",
+   "0x43ac",
+   "0x43b0",
+   "0x43b4",
+   "0x43b8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e5ac",
+  "off": "0x13e5ac",
+  "ram": "0x8014ddac",
+  "group": "exe_sdata",
+  "jp": "Ｓ",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x43bc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e5e8",
+  "off": "0x13e5e8",
+  "ram": "0x8014dde8",
+  "group": "exe_sdata",
+  "jp": "{c1}",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x6e368",
+    "0x6e36c"
+   ],
+   [
+    "0x6e520",
+    "0x6e524"
+   ],
+   [
+    "0x7baa0",
+    "0x7baa4"
+   ],
+   [
+    "0x7bbd8",
+    "0x7bbdc"
+   ],
+   [
+    "0x7bd10",
+    "0x7bd14"
+   ],
+   [
+    "0x7be48",
+    "0x7be4c"
+   ],
+   [
+    "0x7bf80",
+    "0x7bf84"
+   ],
+   [
+    "0x7c0b8",
+    "0x7c0bc"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e5f0",
+  "off": "0x13e5f0",
+  "ram": "0x8014ddf0",
+  "group": "exe_sdata",
+  "jp": "やめる",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x116a30"
+  ],
+  "lui_refs": [
+   [
+    "0x71854",
+    "0x71858"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e5f8",
+  "off": "0x13e5f8",
+  "ram": "0x8014ddf8",
+  "group": "exe_sdata",
+  "jp": "もどる",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x71bec",
+    "0x71bf0"
+   ],
+   [
+    "0x71f24",
+    "0x71f28"
+   ],
+   [
+    "0x721ec",
+    "0x721f0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e608",
+  "off": "0x13e608",
+  "ram": "0x8014de08",
+  "group": "exe_sdata",
+  "jp": "星石　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x76af8",
+    "0x76afc"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e610",
+  "off": "0x13e610",
+  "ram": "0x8014de10",
+  "group": "exe_sdata",
+  "jp": "個",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x76b40",
+    "0x76b44"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e630",
+  "off": "0x13e630",
+  "ram": "0x8014de30",
+  "group": "exe_sdata",
+  "jp": "Ｌｖ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x7c510",
+    "0x7c514"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e638",
+  "off": "0x13e638",
+  "ram": "0x8014de38",
+  "group": "exe_sdata",
+  "jp": "　{c1}",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x7c548",
+    "0x7c54c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e640",
+  "off": "0x13e640",
+  "ram": "0x8014de40",
+  "group": "exe_sdata",
+  "jp": "{c0}",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x7c564",
+    "0x7c568"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e648",
+  "off": "0x13e648",
+  "ram": "0x8014de48",
+  "group": "exe_sdata",
+  "jp": "「",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x7ce18",
+    "0x7ce1c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e64c",
+  "off": "0x13e64c",
+  "ram": "0x8014de4c",
+  "group": "exe_sdata",
+  "jp": "、",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x7ce68",
+    "0x7ce6c"
+   ],
+   [
+    "0x7ceb8",
+    "0x7cebc"
+   ],
+   [
+    "0x7cf08",
+    "0x7cf0c"
+   ],
+   [
+    "0x7cf58",
+    "0x7cf5c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e650",
+  "off": "0x13e650",
+  "ram": "0x8014de50",
+  "group": "exe_sdata",
+  "jp": "」です",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x7cf94",
+    "0x7cf98"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e658",
+  "off": "0x13e658",
+  "ram": "0x8014de58",
+  "group": "exe_sdata",
+  "jp": "Ｇ",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x7d304",
+    "0x7d308"
+   ],
+   [
+    "0x7e620",
+    "0x7e624"
+   ],
+   [
+    "0x7e708",
+    "0x7e70c"
+   ],
+   [
+    "0x7e7f0",
+    "0x7e7f4"
+   ],
+   [
+    "0x7e8d8",
+    "0x7e8dc"
+   ],
+   [
+    "0x7e9c0",
+    "0x7e9c4"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e664",
+  "off": "0x13e664",
+  "ram": "0x8014de64",
+  "group": "exe_sdata",
+  "jp": "は",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x7d524",
+    "0x7d528"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e668",
+  "off": "0x13e668",
+  "ram": "0x8014de68",
+  "group": "exe_sdata",
+  "jp": "出る",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x116a5c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e670",
+  "off": "0x13e670",
+  "ram": "0x8014de70",
+  "group": "exe_sdata",
+  "jp": "を",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x116a3c"
+  ],
+  "lui_refs": [
+   [
+    "0x7ee48",
+    "0x7ee4c"
+   ],
+   [
+    "0x7f5d0",
+    "0x7f5d4"
+   ],
+   [
+    "0x816cc",
+    "0x816d0"
+   ],
+   [
+    "0x818d4",
+    "0x818d8"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e674",
+  "off": "0x13e674",
+  "ram": "0x8014de74",
+  "group": "exe_sdata",
+  "jp": "売る",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x116a2c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e67c",
+  "off": "0x13e67c",
+  "ram": "0x8014de7c",
+  "group": "exe_sdata",
+  "jp": "買う",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x116a28"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e684",
+  "off": "0x13e684",
+  "ram": "0x8014de84",
+  "group": "exe_sdata",
+  "jp": "ここ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x116a18"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e69c",
+  "off": "0x13e69c",
+  "ram": "0x8014de9c",
+  "group": "exe_sdata",
+  "jp": "Ｇ{nl}",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x81378",
+    "0x8137c"
+   ],
+   [
+    "0x813dc",
+    "0x813e0"
+   ],
+   [
+    "0x81440",
+    "0x81444"
+   ],
+   [
+    "0x814a4",
+    "0x814a8"
+   ],
+   [
+    "0x81508",
+    "0x8150c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e6b4",
+  "off": "0x13e6b4",
+  "ram": "0x8014deb4",
+  "group": "exe_sdata",
+  "jp": "　２　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x83790",
+    "0x83794"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e6bc",
+  "off": "0x13e6bc",
+  "ram": "0x8014debc",
+  "group": "exe_sdata",
+  "jp": "　３　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x837d0",
+    "0x837d4"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e6c4",
+  "off": "0x13e6c4",
+  "ram": "0x8014dec4",
+  "group": "exe_sdata",
+  "jp": "　４　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x83810",
+    "0x83814"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e6cc",
+  "off": "0x13e6cc",
+  "ram": "0x8014decc",
+  "group": "exe_sdata",
+  "jp": "　５　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x83850",
+    "0x83854"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e6d4",
+  "off": "0x13e6d4",
+  "ram": "0x8014ded4",
+  "group": "exe_sdata",
+  "jp": "準優　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x85db4",
+    "0x85db8"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e6dc",
+  "off": "0x13e6dc",
+  "ram": "0x8014dedc",
+  "group": "exe_sdata",
+  "jp": "３位　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x85df4",
+    "0x85df8"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e6e4",
+  "off": "0x13e6e4",
+  "ram": "0x8014dee4",
+  "group": "exe_sdata",
+  "jp": "圏外　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x85e34",
+    "0x85e38"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e6ec",
+  "off": "0x13e6ec",
+  "ram": "0x8014deec",
+  "group": "exe_sdata",
+  "jp": "？？",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x8817c",
+    "0x88180"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e6f4",
+  "off": "0x13e6f4",
+  "ram": "0x8014def4",
+  "group": "exe_sdata",
+  "jp": "　１　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x8c084",
+    "0x8c088"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e6fc",
+  "off": "0x13e6fc",
+  "ram": "0x8014defc",
+  "group": "exe_sdata",
+  "jp": "今日は",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x8d230",
+    "0x8d234"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e704",
+  "off": "0x13e704",
+  "ram": "0x8014df04",
+  "group": "exe_sdata",
+  "jp": "／",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x8f600",
+    "0x8f604"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e708",
+  "off": "0x13e708",
+  "ram": "0x8014df08",
+  "group": "exe_sdata",
+  "jp": "１Ｐ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x8fb90",
+    "0x8fb94"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e710",
+  "off": "0x13e710",
+  "ram": "0x8014df10",
+  "group": "exe_sdata",
+  "jp": "２Ｐ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x8fbc0",
+    "0x8fbc4"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e718",
+  "off": "0x13e718",
+  "ram": "0x8014df18",
+  "group": "exe_sdata",
+  "jp": "Ｐ　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x8fc68",
+    "0x8fc6c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e720",
+  "off": "0x13e720",
+  "ram": "0x8014df20",
+  "group": "exe_sdata",
+  "jp": "／６",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x8fcc0",
+    "0x8fcc4"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e728",
+  "off": "0x13e728",
+  "ram": "0x8014df28",
+  "group": "exe_sdata",
+  "jp": "回",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x915e8",
+    "0x915ec"
+   ],
+   [
+    "0x9176c",
+    "0x91770"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e734",
+  "off": "0x13e734",
+  "ram": "0x8014df34",
+  "group": "exe_sdata",
+  "jp": "を選択",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x925a0",
+    "0x925a4"
+   ],
+   [
+    "0x92a34",
+    "0x92a38"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e754",
+  "off": "0x13e754",
+  "ram": "0x8014df54",
+  "group": "exe_sdata",
+  "jp": "ダミー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x11e2f8",
+   "0x11e308"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e75c",
+  "off": "0x13e75c",
+  "ram": "0x8014df5c",
+  "group": "exe_sdata",
+  "jp": "コイン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1220cc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e764",
+  "off": "0x13e764",
+  "ram": "0x8014df64",
+  "group": "exe_sdata",
+  "jp": "骨",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x1220c8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e768",
+  "off": "0x13e768",
+  "ram": "0x8014df68",
+  "group": "exe_sdata",
+  "jp": "虫",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x1220c4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e76c",
+  "off": "0x13e76c",
+  "ram": "0x8014df6c",
+  "group": "exe_sdata",
+  "jp": "果物",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1220c0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e774",
+  "off": "0x13e774",
+  "ram": "0x8014df74",
+  "group": "exe_sdata",
+  "jp": "魚",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x1220bc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e778",
+  "off": "0x13e778",
+  "ram": "0x8014df78",
+  "group": "exe_sdata",
+  "jp": "肉",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x1220b8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e77c",
+  "off": "0x13e77c",
+  "ram": "0x8014df7c",
+  "group": "exe_sdata",
+  "jp": "木の実",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1220b4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e784",
+  "off": "0x13e784",
+  "ram": "0x8014df84",
+  "group": "exe_sdata",
+  "jp": "葉",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x1220b0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e788",
+  "off": "0x13e788",
+  "ram": "0x8014df88",
+  "group": "exe_sdata",
+  "jp": "ＨＰ　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x9c86c",
+    "0x9c870"
+   ],
+   [
+    "0xa171c",
+    "0xa1720"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e790",
+  "off": "0x13e790",
+  "ram": "0x8014df90",
+  "group": "exe_sdata",
+  "jp": "／",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x9c8b8",
+    "0x9c8bc"
+   ],
+   [
+    "0xa1768",
+    "0xa176c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e794",
+  "off": "0x13e794",
+  "ram": "0x8014df94",
+  "group": "exe_sdata",
+  "jp": "{nl}",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x9c8e0",
+    "0x9c8e4"
+   ],
+   [
+    "0x9cde0",
+    "0x9cde4"
+   ],
+   [
+    "0x9cf8c",
+    "0x9cf90"
+   ],
+   [
+    "0x9d770",
+    "0x9d774"
+   ],
+   [
+    "0x9d91c",
+    "0x9d920"
+   ],
+   [
+    "0xa1790",
+    "0xa1794"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e79c",
+  "off": "0x13e79c",
+  "ram": "0x8014df9c",
+  "group": "exe_sdata",
+  "jp": "好物",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x9c8f0",
+    "0x9c8f4"
+   ],
+   [
+    "0xa17a0",
+    "0xa17a4"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e7a4",
+  "off": "0x13e7a4",
+  "ram": "0x8014dfa4",
+  "group": "exe_sdata",
+  "jp": "　",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x9c900",
+    "0x9c904"
+   ],
+   [
+    "0xa1324",
+    "0xa1328"
+   ],
+   [
+    "0xa17b0",
+    "0xa17b4"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e7b4",
+  "off": "0x13e7b4",
+  "ram": "0x8014dfb4",
+  "group": "exe_sdata",
+  "jp": "０",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x9fbb0",
+    "0x9fbb4"
+   ],
+   [
+    "0xa133c",
+    "0xa1340"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e7b8",
+  "off": "0x13e7b8",
+  "ram": "0x8014dfb8",
+  "group": "exe_sdata",
+  "jp": "１",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x9fbc8",
+    "0x9fbcc"
+   ],
+   [
+    "0xa1354",
+    "0xa1358"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e7bc",
+  "off": "0x13e7bc",
+  "ram": "0x8014dfbc",
+  "group": "exe_sdata",
+  "jp": "２",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x9fbe0",
+    "0x9fbe4"
+   ],
+   [
+    "0xa136c",
+    "0xa1370"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e7c0",
+  "off": "0x13e7c0",
+  "ram": "0x8014dfc0",
+  "group": "exe_sdata",
+  "jp": "３",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x9fbf8",
+    "0x9fbfc"
+   ],
+   [
+    "0xa1384",
+    "0xa1388"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e7c4",
+  "off": "0x13e7c4",
+  "ram": "0x8014dfc4",
+  "group": "exe_sdata",
+  "jp": "回",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0x9fc10",
+    "0x9fc14"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e7c8",
+  "off": "0x13e7c8",
+  "ram": "0x8014dfc8",
+  "group": "exe_sdata",
+  "jp": "４",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xa139c",
+    "0xa13a0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e7cc",
+  "off": "0x13e7cc",
+  "ram": "0x8014dfcc",
+  "group": "exe_sdata",
+  "jp": "５",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xa13b4",
+    "0xa13b8"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e7d0",
+  "off": "0x13e7d0",
+  "ram": "0x8014dfd0",
+  "group": "exe_sdata",
+  "jp": "６",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xa13cc",
+    "0xa13d0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e7d4",
+  "off": "0x13e7d4",
+  "ram": "0x8014dfd4",
+  "group": "exe_sdata",
+  "jp": "７",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xa13e4",
+    "0xa13e8"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e7d8",
+  "off": "0x13e7d8",
+  "ram": "0x8014dfd8",
+  "group": "exe_sdata",
+  "jp": "８",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xa13fc",
+    "0xa1400"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e7dc",
+  "off": "0x13e7dc",
+  "ram": "0x8014dfdc",
+  "group": "exe_sdata",
+  "jp": "９",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xa1414",
+    "0xa1418"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e804",
+  "off": "0x13e804",
+  "ram": "0x8014e004",
+  "group": "exe_sdata",
+  "jp": "ヒール",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122b00"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e80c",
+  "off": "0x13e80c",
+  "ram": "0x8014e00c",
+  "group": "exe_sdata",
+  "jp": "マネー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122afc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e814",
+  "off": "0x13e814",
+  "ram": "0x8014e014",
+  "group": "exe_sdata",
+  "jp": "ヒット",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122af4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e81c",
+  "off": "0x13e81c",
+  "ram": "0x8014e01c",
+  "group": "exe_sdata",
+  "jp": "ガード",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122ae8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e824",
+  "off": "0x13e824",
+  "ram": "0x8014e024",
+  "group": "exe_sdata",
+  "jp": "　　土",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122b24"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e82c",
+  "off": "0x13e82c",
+  "ram": "0x8014e02c",
+  "group": "exe_sdata",
+  "jp": "　　金",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122b20"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e834",
+  "off": "0x13e834",
+  "ram": "0x8014e034",
+  "group": "exe_sdata",
+  "jp": "　　木",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122b1c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e83c",
+  "off": "0x13e83c",
+  "ram": "0x8014e03c",
+  "group": "exe_sdata",
+  "jp": "　　水",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122b18"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e844",
+  "off": "0x13e844",
+  "ram": "0x8014e044",
+  "group": "exe_sdata",
+  "jp": "　　火",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122b14"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e84c",
+  "off": "0x13e84c",
+  "ram": "0x8014e04c",
+  "group": "exe_sdata",
+  "jp": "　　月",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122b10"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e854",
+  "off": "0x13e854",
+  "ram": "0x8014e054",
+  "group": "exe_sdata",
+  "jp": "　　日",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122b0c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e85c",
+  "off": "0x13e85c",
+  "ram": "0x8014e05c",
+  "group": "exe_sdata",
+  "jp": "コイン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122b48"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e864",
+  "off": "0x13e864",
+  "ram": "0x8014e064",
+  "group": "exe_sdata",
+  "jp": "骨",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b44"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e868",
+  "off": "0x13e868",
+  "ram": "0x8014e068",
+  "group": "exe_sdata",
+  "jp": "虫",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b40"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e86c",
+  "off": "0x13e86c",
+  "ram": "0x8014e06c",
+  "group": "exe_sdata",
+  "jp": "果物",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122b3c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e874",
+  "off": "0x13e874",
+  "ram": "0x8014e074",
+  "group": "exe_sdata",
+  "jp": "魚",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b38"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e878",
+  "off": "0x13e878",
+  "ram": "0x8014e078",
+  "group": "exe_sdata",
+  "jp": "肉",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b34"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e87c",
+  "off": "0x13e87c",
+  "ram": "0x8014e07c",
+  "group": "exe_sdata",
+  "jp": "木の実",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122b30"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e884",
+  "off": "0x13e884",
+  "ram": "0x8014e084",
+  "group": "exe_sdata",
+  "jp": "葉",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b2c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e888",
+  "off": "0x13e888",
+  "ram": "0x8014e088",
+  "group": "exe_sdata",
+  "jp": "ーーー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122b28"
+  ],
+  "lui_refs": [
+   [
+    "0xbecc8",
+    "0xbeccc"
+   ],
+   [
+    "0xc37e0",
+    "0xc37e4"
+   ],
+   [
+    "0xc3880",
+    "0xc3884"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e890",
+  "off": "0x13e890",
+  "ram": "0x8014e090",
+  "group": "exe_sdata",
+  "jp": "洞窟",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122b60"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e898",
+  "off": "0x13e898",
+  "ram": "0x8014e098",
+  "group": "exe_sdata",
+  "jp": "沼",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b5c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e89c",
+  "off": "0x13e89c",
+  "ram": "0x8014e09c",
+  "group": "exe_sdata",
+  "jp": "海",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b58"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8a0",
+  "off": "0x13e8a0",
+  "ram": "0x8014e0a0",
+  "group": "exe_sdata",
+  "jp": "氷",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b54",
+   "0x122b6c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8a4",
+  "off": "0x13e8a4",
+  "ram": "0x8014e0a4",
+  "group": "exe_sdata",
+  "jp": "遺跡",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x122b50"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8ac",
+  "off": "0x13e8ac",
+  "ram": "0x8014e0ac",
+  "group": "exe_sdata",
+  "jp": "森",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b4c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8b0",
+  "off": "0x13e8b0",
+  "ram": "0x8014e0b0",
+  "group": "exe_sdata",
+  "jp": "無",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b80"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8b4",
+  "off": "0x13e8b4",
+  "ram": "0x8014e0b4",
+  "group": "exe_sdata",
+  "jp": "水",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b7c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8b8",
+  "off": "0x13e8b8",
+  "ram": "0x8014e0b8",
+  "group": "exe_sdata",
+  "jp": "風",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b78"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8bc",
+  "off": "0x13e8bc",
+  "ram": "0x8014e0bc",
+  "group": "exe_sdata",
+  "jp": "土",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b74"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8c0",
+  "off": "0x13e8c0",
+  "ram": "0x8014e0c0",
+  "group": "exe_sdata",
+  "jp": "光",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b70"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8c4",
+  "off": "0x13e8c4",
+  "ram": "0x8014e0c4",
+  "group": "exe_sdata",
+  "jp": "火",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b68"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8c8",
+  "off": "0x13e8c8",
+  "ram": "0x8014e0c8",
+  "group": "exe_sdata",
+  "jp": "ー",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b64"
+  ],
+  "lui_refs": [
+   [
+    "0xbd624",
+    "0xbd628"
+   ],
+   [
+    "0xbd79c",
+    "0xbd7a0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8cc",
+  "off": "0x13e8cc",
+  "ram": "0x8014e0cc",
+  "group": "exe_sdata",
+  "jp": "９",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122ba8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8d0",
+  "off": "0x13e8d0",
+  "ram": "0x8014e0d0",
+  "group": "exe_sdata",
+  "jp": "８",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122ba4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8d4",
+  "off": "0x13e8d4",
+  "ram": "0x8014e0d4",
+  "group": "exe_sdata",
+  "jp": "７",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122ba0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8d8",
+  "off": "0x13e8d8",
+  "ram": "0x8014e0d8",
+  "group": "exe_sdata",
+  "jp": "６",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b9c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8dc",
+  "off": "0x13e8dc",
+  "ram": "0x8014e0dc",
+  "group": "exe_sdata",
+  "jp": "５",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b98"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8e0",
+  "off": "0x13e8e0",
+  "ram": "0x8014e0e0",
+  "group": "exe_sdata",
+  "jp": "４",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b94"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8e4",
+  "off": "0x13e8e4",
+  "ram": "0x8014e0e4",
+  "group": "exe_sdata",
+  "jp": "３",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b90"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8e8",
+  "off": "0x13e8e8",
+  "ram": "0x8014e0e8",
+  "group": "exe_sdata",
+  "jp": "２",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b8c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8ec",
+  "off": "0x13e8ec",
+  "ram": "0x8014e0ec",
+  "group": "exe_sdata",
+  "jp": "１",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b88"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e8f0",
+  "off": "0x13e8f0",
+  "ram": "0x8014e0f0",
+  "group": "exe_sdata",
+  "jp": "０",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x122b84"
+  ],
+  "lui_refs": [
+   [
+    "0xbd04c",
+    "0xbd050"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e908",
+  "off": "0x13e908",
+  "ram": "0x8014e108",
+  "group": "exe_sdata",
+  "jp": "　",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xaa93c",
+    "0xaa940"
+   ],
+   [
+    "0xaa9a8",
+    "0xaa9ac"
+   ],
+   [
+    "0xaa9f8",
+    "0xaa9fc"
+   ],
+   [
+    "0xb1fb4",
+    "0xb1fb8"
+   ],
+   [
+    "0xb21e0",
+    "0xb21e4"
+   ],
+   [
+    "0xb221c",
+    "0xb2220"
+   ],
+   [
+    "0xb2414",
+    "0xb2418"
+   ],
+   [
+    "0xb24a4",
+    "0xb24a8"
+   ],
+   [
+    "0xc3e0c",
+    "0xc3e10"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e914",
+  "off": "0x13e914",
+  "ram": "0x8014e114",
+  "group": "exe_sdata",
+  "jp": "{nl}",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xb34f8",
+    "0xb34fc"
+   ],
+   [
+    "0xb3594",
+    "0xb3598"
+   ],
+   [
+    "0xb37b4",
+    "0xb37b8"
+   ],
+   [
+    "0xb3850",
+    "0xb3854"
+   ],
+   [
+    "0xb3aa4",
+    "0xb3aa8"
+   ],
+   [
+    "0xb3b40",
+    "0xb3b44"
+   ],
+   [
+    "0xb3d68",
+    "0xb3d6c"
+   ],
+   [
+    "0xb3e04",
+    "0xb3e08"
+   ],
+   [
+    "0xb658c",
+    "0xb6590"
+   ],
+   [
+    "0xbbc48",
+    "0xbbc4c"
+   ],
+   [
+    "0xc4410",
+    "0xc4414"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e91c",
+  "off": "0x13e91c",
+  "ram": "0x8014e11c",
+  "group": "exe_sdata",
+  "jp": "Ｐ、",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xb4010",
+    "0xb4014"
+   ],
+   [
+    "0xb4088",
+    "0xb408c"
+   ],
+   [
+    "0xbbd10",
+    "0xbbd14"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e924",
+  "off": "0x13e924",
+  "ram": "0x8014e124",
+  "group": "exe_sdata",
+  "jp": "／６",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xb404c",
+    "0xb4050"
+   ],
+   [
+    "0xb40c4",
+    "0xb40c8"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e940",
+  "off": "0x13e940",
+  "ram": "0x8014e140",
+  "group": "exe_sdata",
+  "jp": "ＨＰ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xb6924",
+    "0xb6928"
+   ],
+   [
+    "0xb9ed4",
+    "0xb9ed8"
+   ],
+   [
+    "0xbeef4",
+    "0xbeef8"
+   ],
+   [
+    "0xc36e0",
+    "0xc36e4"
+   ],
+   [
+    "0xc38d0",
+    "0xc38d4"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e948",
+  "off": "0x13e948",
+  "ram": "0x8014e148",
+  "group": "exe_sdata",
+  "jp": "ＬＶ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xb6944",
+    "0xb6948"
+   ],
+   [
+    "0xbeed8",
+    "0xbeedc"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e960",
+  "off": "0x13e960",
+  "ram": "0x8014e160",
+  "group": "exe_sdata",
+  "jp": "Ｃ",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xb992c",
+    "0xb9930"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e964",
+  "off": "0x13e964",
+  "ram": "0x8014e164",
+  "group": "exe_sdata",
+  "jp": "Ｂ",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xb9944",
+    "0xb9948"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e968",
+  "off": "0x13e968",
+  "ram": "0x8014e168",
+  "group": "exe_sdata",
+  "jp": "Ａ",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xb995c",
+    "0xb9960"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e96c",
+  "off": "0x13e96c",
+  "ram": "0x8014e16c",
+  "group": "exe_sdata",
+  "jp": "／",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xb9f44",
+    "0xb9f48"
+   ],
+   [
+    "0xbbd7c",
+    "0xbbd80"
+   ],
+   [
+    "0xbef10",
+    "0xbef14"
+   ],
+   [
+    "0xc3630",
+    "0xc3634"
+   ],
+   [
+    "0xc3830",
+    "0xc3834"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e970",
+  "off": "0x13e970",
+  "ram": "0x8014e170",
+  "group": "exe_sdata",
+  "jp": "シュビ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xb9fec",
+    "0xb9ff0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e988",
+  "off": "0x13e988",
+  "ram": "0x8014e188",
+  "group": "exe_sdata",
+  "jp": "月",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbafb8",
+    "0xbafbc"
+   ],
+   [
+    "0xbd7b4",
+    "0xbd7b8"
+   ],
+   [
+    "0xc3e4c",
+    "0xc3e50"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e98c",
+  "off": "0x13e98c",
+  "ram": "0x8014e18c",
+  "group": "exe_sdata",
+  "jp": "　Ａ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbb044",
+    "0xbb048"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e994",
+  "off": "0x13e994",
+  "ram": "0x8014e194",
+  "group": "exe_sdata",
+  "jp": "　Ｂ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbb05c",
+    "0xbb060"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e99c",
+  "off": "0x13e99c",
+  "ram": "0x8014e19c",
+  "group": "exe_sdata",
+  "jp": "　Ｏ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbb074",
+    "0xbb078"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e9a4",
+  "off": "0x13e9a4",
+  "ram": "0x8014e1a4",
+  "group": "exe_sdata",
+  "jp": "ＡＢ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbb08c",
+    "0xbb090"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e9ac",
+  "off": "0x13e9ac",
+  "ram": "0x8014e1ac",
+  "group": "exe_sdata",
+  "jp": "Ｇ",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbb438",
+    "0xbb43c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e9b0",
+  "off": "0x13e9b0",
+  "ram": "0x8014e1b0",
+  "group": "exe_sdata",
+  "jp": "　１、",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbb5e0",
+    "0xbb5e4"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e9b8",
+  "off": "0x13e9b8",
+  "ram": "0x8014e1b8",
+  "group": "exe_sdata",
+  "jp": "　２、",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbb618",
+    "0xbb61c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e9c0",
+  "off": "0x13e9c0",
+  "ram": "0x8014e1c0",
+  "group": "exe_sdata",
+  "jp": "　３、",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbb650",
+    "0xbb654"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e9c8",
+  "off": "0x13e9c8",
+  "ram": "0x8014e1c8",
+  "group": "exe_sdata",
+  "jp": "１８",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbbdb4",
+    "0xbbdb8"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e9d0",
+  "off": "0x13e9d0",
+  "ram": "0x8014e1d0",
+  "group": "exe_sdata",
+  "jp": "ＮＯ、",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbcfac",
+    "0xbcfb0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e9d8",
+  "off": "0x13e9d8",
+  "ram": "0x8014e1d8",
+  "group": "exe_sdata",
+  "jp": "００",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbd0b4",
+    "0xbd0b8"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e9e0",
+  "off": "0x13e9e0",
+  "ram": "0x8014e1e0",
+  "group": "exe_sdata",
+  "jp": "不明",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbd1f8",
+    "0xbd1fc"
+   ],
+   [
+    "0xbd2a8",
+    "0xbd2ac"
+   ],
+   [
+    "0xbd970",
+    "0xbd974"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e9e8",
+  "off": "0x13e9e8",
+  "ram": "0x8014e1e8",
+  "group": "exe_sdata",
+  "jp": "約",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbd210",
+    "0xbd214"
+   ],
+   [
+    "0xbd2c0",
+    "0xbd2c4"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e9ec",
+  "off": "0x13e9ec",
+  "ram": "0x8014e1ec",
+  "group": "exe_sdata",
+  "jp": "ｃｍ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbd250",
+    "0xbd254"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e9f4",
+  "off": "0x13e9f4",
+  "ram": "0x8014e1f4",
+  "group": "exe_sdata",
+  "jp": "ｋｇ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbd300",
+    "0xbd304"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13e9fc",
+  "off": "0x13e9fc",
+  "ram": "0x8014e1fc",
+  "group": "exe_sdata",
+  "jp": "クール",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbd450",
+    "0xbd454"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ea04",
+  "off": "0x13ea04",
+  "ram": "0x8014e204",
+  "group": "exe_sdata",
+  "jp": "くらい",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbd468",
+    "0xbd46c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ea0c",
+  "off": "0x13ea0c",
+  "ram": "0x8014e20c",
+  "group": "exe_sdata",
+  "jp": "？？？",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbd480",
+    "0xbd484"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ea14",
+  "off": "0x13ea14",
+  "ram": "0x8014e214",
+  "group": "exe_sdata",
+  "jp": "属性：",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbd594",
+    "0xbd598"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ea2c",
+  "off": "0x13ea2c",
+  "ram": "0x8014e22c",
+  "group": "exe_sdata",
+  "jp": "　ーー",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbecb0",
+    "0xbecb4"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ea34",
+  "off": "0x13ea34",
+  "ram": "0x8014e234",
+  "group": "exe_sdata",
+  "jp": "に",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xbfe48",
+    "0xbfe4c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ea38",
+  "off": "0x13ea38",
+  "ram": "0x8014e238",
+  "group": "exe_sdata",
+  "jp": "日",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xc3e74",
+    "0xc3e78"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ea3c",
+  "off": "0x13ea3c",
+  "ram": "0x8014e23c",
+  "group": "exe_sdata",
+  "jp": "{nl}　",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xc3e84",
+    "0xc3e88"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ea68",
+  "off": "0x13ea68",
+  "ram": "0x8014e268",
+  "group": "exe_sdata",
+  "jp": "２",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x13ea64"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ea6c",
+  "off": "0x13ea6c",
+  "ram": "0x8014e26c",
+  "group": "exe_sdata",
+  "jp": "１",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x13ea60"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ea70",
+  "off": "0x13ea70",
+  "ram": "0x8014e270",
+  "group": "exe_sdata",
+  "jp": "　",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x1240a8",
+   "0x1240ac",
+   "0x1240fc",
+   "0x124100",
+   "0x124184",
+   "0x124188",
+   "0x12418c",
+   "0x124190"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ea78",
+  "off": "0x13ea78",
+  "ram": "0x8014e278",
+  "group": "exe_sdata",
+  "jp": "に{nl}",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xd6428",
+    "0xd642c"
+   ],
+   [
+    "0xd8c5c",
+    "0xd8c60"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ea94",
+  "off": "0x13ea94",
+  "ram": "0x8014e294",
+  "group": "exe_sdata",
+  "jp": "ナマエ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xd89cc",
+    "0xd89d0"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ea9c",
+  "off": "0x13ea9c",
+  "ram": "0x8014e29c",
+  "group": "exe_sdata",
+  "jp": "チーム",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xd8a08",
+    "0xd8a0c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eaa4",
+  "off": "0x13eaa4",
+  "ram": "0x8014e2a4",
+  "group": "exe_sdata",
+  "jp": "ＬＶ",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [],
+  "gp_refs": [
+   "0xd8ad0"
+  ],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eab4",
+  "off": "0x13eab4",
+  "ram": "0x8014e2b4",
+  "group": "exe_sdata",
+  "jp": "トン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124864"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eabc",
+  "off": "0x13eabc",
+  "ram": "0x8014e2bc",
+  "group": "exe_sdata",
+  "jp": "カズキ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124860"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eac4",
+  "off": "0x13eac4",
+  "ram": "0x8014e2c4",
+  "group": "exe_sdata",
+  "jp": "リル",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12485c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eacc",
+  "off": "0x13eacc",
+  "ram": "0x8014e2cc",
+  "group": "exe_sdata",
+  "jp": "イク",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124858"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ead4",
+  "off": "0x13ead4",
+  "ram": "0x8014e2d4",
+  "group": "exe_sdata",
+  "jp": "リテ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124854"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eadc",
+  "off": "0x13eadc",
+  "ram": "0x8014e2dc",
+  "group": "exe_sdata",
+  "jp": "ピッ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124850"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eae4",
+  "off": "0x13eae4",
+  "ram": "0x8014e2e4",
+  "group": "exe_sdata",
+  "jp": "ホン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12484c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eaec",
+  "off": "0x13eaec",
+  "ram": "0x8014e2ec",
+  "group": "exe_sdata",
+  "jp": "イツ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124848"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eaf4",
+  "off": "0x13eaf4",
+  "ram": "0x8014e2f4",
+  "group": "exe_sdata",
+  "jp": "ラオー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124840"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eafc",
+  "off": "0x13eafc",
+  "ram": "0x8014e2fc",
+  "group": "exe_sdata",
+  "jp": "ホクブ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12483c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb04",
+  "off": "0x13eb04",
+  "ram": "0x8014e304",
+  "group": "exe_sdata",
+  "jp": "ナンブ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124838"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb0c",
+  "off": "0x13eb0c",
+  "ram": "0x8014e30c",
+  "group": "exe_sdata",
+  "jp": "セイブ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124834"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb14",
+  "off": "0x13eb14",
+  "ram": "0x8014e314",
+  "group": "exe_sdata",
+  "jp": "トウブ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124830"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb1c",
+  "off": "0x13eb1c",
+  "ram": "0x8014e31c",
+  "group": "exe_sdata",
+  "jp": "ジャン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12482c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb24",
+  "off": "0x13eb24",
+  "ram": "0x8014e324",
+  "group": "exe_sdata",
+  "jp": "サイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124828"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb2c",
+  "off": "0x13eb2c",
+  "ram": "0x8014e32c",
+  "group": "exe_sdata",
+  "jp": "バロイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124824"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb34",
+  "off": "0x13eb34",
+  "ram": "0x8014e334",
+  "group": "exe_sdata",
+  "jp": "バル",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124820"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb3c",
+  "off": "0x13eb3c",
+  "ram": "0x8014e33c",
+  "group": "exe_sdata",
+  "jp": "バキュ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12481c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb44",
+  "off": "0x13eb44",
+  "ram": "0x8014e344",
+  "group": "exe_sdata",
+  "jp": "スザク",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124818"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb4c",
+  "off": "0x13eb4c",
+  "ram": "0x8014e34c",
+  "group": "exe_sdata",
+  "jp": "コラ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124814"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb54",
+  "off": "0x13eb54",
+  "ram": "0x8014e354",
+  "group": "exe_sdata",
+  "jp": "ショ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124810"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb5c",
+  "off": "0x13eb5c",
+  "ram": "0x8014e35c",
+  "group": "exe_sdata",
+  "jp": "ルーガ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12480c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb64",
+  "off": "0x13eb64",
+  "ram": "0x8014e364",
+  "group": "exe_sdata",
+  "jp": "ダンス",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124808"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb6c",
+  "off": "0x13eb6c",
+  "ram": "0x8014e36c",
+  "group": "exe_sdata",
+  "jp": "トシ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124804"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb74",
+  "off": "0x13eb74",
+  "ram": "0x8014e374",
+  "group": "exe_sdata",
+  "jp": "ジェイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124800"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb7c",
+  "off": "0x13eb7c",
+  "ram": "0x8014e37c",
+  "group": "exe_sdata",
+  "jp": "ガン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247fc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb84",
+  "off": "0x13eb84",
+  "ram": "0x8014e384",
+  "group": "exe_sdata",
+  "jp": "トップ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247f8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb8c",
+  "off": "0x13eb8c",
+  "ram": "0x8014e38c",
+  "group": "exe_sdata",
+  "jp": "レネン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247f4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb94",
+  "off": "0x13eb94",
+  "ram": "0x8014e394",
+  "group": "exe_sdata",
+  "jp": "サス",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247f0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eb9c",
+  "off": "0x13eb9c",
+  "ram": "0x8014e39c",
+  "group": "exe_sdata",
+  "jp": "ペガ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247ec"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eba4",
+  "off": "0x13eba4",
+  "ram": "0x8014e3a4",
+  "group": "exe_sdata",
+  "jp": "アン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247e8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ebac",
+  "off": "0x13ebac",
+  "ram": "0x8014e3ac",
+  "group": "exe_sdata",
+  "jp": "ブライ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247e4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ebb4",
+  "off": "0x13ebb4",
+  "ram": "0x8014e3b4",
+  "group": "exe_sdata",
+  "jp": "ニング",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247e0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ebbc",
+  "off": "0x13ebbc",
+  "ram": "0x8014e3bc",
+  "group": "exe_sdata",
+  "jp": "ウイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247dc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ebc4",
+  "off": "0x13ebc4",
+  "ram": "0x8014e3c4",
+  "group": "exe_sdata",
+  "jp": "タッチ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247d8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ebcc",
+  "off": "0x13ebcc",
+  "ram": "0x8014e3cc",
+  "group": "exe_sdata",
+  "jp": "ヤル",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247d4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ebd4",
+  "off": "0x13ebd4",
+  "ram": "0x8014e3d4",
+  "group": "exe_sdata",
+  "jp": "ロイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247d0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ebdc",
+  "off": "0x13ebdc",
+  "ram": "0x8014e3dc",
+  "group": "exe_sdata",
+  "jp": "ワタ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247cc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ebe4",
+  "off": "0x13ebe4",
+  "ram": "0x8014e3e4",
+  "group": "exe_sdata",
+  "jp": "マー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247c8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ebec",
+  "off": "0x13ebec",
+  "ram": "0x8014e3ec",
+  "group": "exe_sdata",
+  "jp": "パー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247c4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ebf4",
+  "off": "0x13ebf4",
+  "ram": "0x8014e3f4",
+  "group": "exe_sdata",
+  "jp": "ボー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247bc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ebfc",
+  "off": "0x13ebfc",
+  "ram": "0x8014e3fc",
+  "group": "exe_sdata",
+  "jp": "ソブ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247b8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec04",
+  "off": "0x13ec04",
+  "ram": "0x8014e404",
+  "group": "exe_sdata",
+  "jp": "ティヴ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247b4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec0c",
+  "off": "0x13ec0c",
+  "ram": "0x8014e40c",
+  "group": "exe_sdata",
+  "jp": "ネイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247b0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec14",
+  "off": "0x13ec14",
+  "ram": "0x8014e414",
+  "group": "exe_sdata",
+  "jp": "シェン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247ac"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec1c",
+  "off": "0x13ec1c",
+  "ram": "0x8014e41c",
+  "group": "exe_sdata",
+  "jp": "デルタ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247a8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec24",
+  "off": "0x13ec24",
+  "ram": "0x8014e424",
+  "group": "exe_sdata",
+  "jp": "ズー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247a4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec2c",
+  "off": "0x13ec2c",
+  "ram": "0x8014e42c",
+  "group": "exe_sdata",
+  "jp": "シュウ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1247a0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec34",
+  "off": "0x13ec34",
+  "ram": "0x8014e434",
+  "group": "exe_sdata",
+  "jp": "リデラ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12479c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec3c",
+  "off": "0x13ec3c",
+  "ram": "0x8014e43c",
+  "group": "exe_sdata",
+  "jp": "ヤワ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124798"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec44",
+  "off": "0x13ec44",
+  "ram": "0x8014e444",
+  "group": "exe_sdata",
+  "jp": "アケ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124794"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec4c",
+  "off": "0x13ec4c",
+  "ram": "0x8014e44c",
+  "group": "exe_sdata",
+  "jp": "パイン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124790"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec54",
+  "off": "0x13ec54",
+  "ram": "0x8014e454",
+  "group": "exe_sdata",
+  "jp": "ヨイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12478c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec5c",
+  "off": "0x13ec5c",
+  "ram": "0x8014e45c",
+  "group": "exe_sdata",
+  "jp": "ラネ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124788"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec64",
+  "off": "0x13ec64",
+  "ram": "0x8014e464",
+  "group": "exe_sdata",
+  "jp": "ハナ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124784"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec6c",
+  "off": "0x13ec6c",
+  "ram": "0x8014e46c",
+  "group": "exe_sdata",
+  "jp": "エスリ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124780"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec74",
+  "off": "0x13ec74",
+  "ram": "0x8014e474",
+  "group": "exe_sdata",
+  "jp": "キザ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12477c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec7c",
+  "off": "0x13ec7c",
+  "ram": "0x8014e47c",
+  "group": "exe_sdata",
+  "jp": "ミール",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124778"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec84",
+  "off": "0x13ec84",
+  "ram": "0x8014e484",
+  "group": "exe_sdata",
+  "jp": "フゼ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124774"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec8c",
+  "off": "0x13ec8c",
+  "ram": "0x8014e48c",
+  "group": "exe_sdata",
+  "jp": "ニザン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124770"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec94",
+  "off": "0x13ec94",
+  "ram": "0x8014e494",
+  "group": "exe_sdata",
+  "jp": "ウー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12476c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ec9c",
+  "off": "0x13ec9c",
+  "ram": "0x8014e49c",
+  "group": "exe_sdata",
+  "jp": "ガイツ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124768"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eca4",
+  "off": "0x13eca4",
+  "ram": "0x8014e4a4",
+  "group": "exe_sdata",
+  "jp": "ハープ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124764"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ecac",
+  "off": "0x13ecac",
+  "ram": "0x8014e4ac",
+  "group": "exe_sdata",
+  "jp": "ヘキ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124760"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ecb4",
+  "off": "0x13ecb4",
+  "ram": "0x8014e4b4",
+  "group": "exe_sdata",
+  "jp": "トジム",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12475c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ecbc",
+  "off": "0x13ecbc",
+  "ram": "0x8014e4bc",
+  "group": "exe_sdata",
+  "jp": "ヘドル",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124758"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ecc4",
+  "off": "0x13ecc4",
+  "ram": "0x8014e4c4",
+  "group": "exe_sdata",
+  "jp": "モケギ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124754"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eccc",
+  "off": "0x13eccc",
+  "ram": "0x8014e4cc",
+  "group": "exe_sdata",
+  "jp": "ニゾ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124750"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ecd4",
+  "off": "0x13ecd4",
+  "ram": "0x8014e4d4",
+  "group": "exe_sdata",
+  "jp": "モロ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12474c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ecdc",
+  "off": "0x13ecdc",
+  "ram": "0x8014e4dc",
+  "group": "exe_sdata",
+  "jp": "ヒルエ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124748"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ece4",
+  "off": "0x13ece4",
+  "ram": "0x8014e4e4",
+  "group": "exe_sdata",
+  "jp": "ラサイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124744"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ecec",
+  "off": "0x13ecec",
+  "ram": "0x8014e4ec",
+  "group": "exe_sdata",
+  "jp": "メニ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124740"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ecf4",
+  "off": "0x13ecf4",
+  "ram": "0x8014e4f4",
+  "group": "exe_sdata",
+  "jp": "ゲレ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12473c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ecfc",
+  "off": "0x13ecfc",
+  "ram": "0x8014e4fc",
+  "group": "exe_sdata",
+  "jp": "タセ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124738"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed04",
+  "off": "0x13ed04",
+  "ram": "0x8014e504",
+  "group": "exe_sdata",
+  "jp": "ボホー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124734"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed0c",
+  "off": "0x13ed0c",
+  "ram": "0x8014e50c",
+  "group": "exe_sdata",
+  "jp": "ヒセン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124730"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed14",
+  "off": "0x13ed14",
+  "ram": "0x8014e514",
+  "group": "exe_sdata",
+  "jp": "レガ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12472c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed1c",
+  "off": "0x13ed1c",
+  "ram": "0x8014e51c",
+  "group": "exe_sdata",
+  "jp": "ダロ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124724"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed24",
+  "off": "0x13ed24",
+  "ram": "0x8014e524",
+  "group": "exe_sdata",
+  "jp": "メケェ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124720"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed2c",
+  "off": "0x13ed2c",
+  "ram": "0x8014e52c",
+  "group": "exe_sdata",
+  "jp": "シタニ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12471c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed34",
+  "off": "0x13ed34",
+  "ram": "0x8014e534",
+  "group": "exe_sdata",
+  "jp": "リラル",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124718"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed3c",
+  "off": "0x13ed3c",
+  "ram": "0x8014e53c",
+  "group": "exe_sdata",
+  "jp": "ブウ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124714"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed44",
+  "off": "0x13ed44",
+  "ram": "0x8014e544",
+  "group": "exe_sdata",
+  "jp": "ムエ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124710"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed4c",
+  "off": "0x13ed4c",
+  "ram": "0x8014e54c",
+  "group": "exe_sdata",
+  "jp": "ミオ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12470c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed54",
+  "off": "0x13ed54",
+  "ram": "0x8014e554",
+  "group": "exe_sdata",
+  "jp": "ベナ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124708"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed5c",
+  "off": "0x13ed5c",
+  "ram": "0x8014e55c",
+  "group": "exe_sdata",
+  "jp": "ラーヤ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124704"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed64",
+  "off": "0x13ed64",
+  "ram": "0x8014e564",
+  "group": "exe_sdata",
+  "jp": "サイズ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124700"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed6c",
+  "off": "0x13ed6c",
+  "ram": "0x8014e56c",
+  "group": "exe_sdata",
+  "jp": "ビユ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246fc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed74",
+  "off": "0x13ed74",
+  "ram": "0x8014e574",
+  "group": "exe_sdata",
+  "jp": "トヌ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246f8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed7c",
+  "off": "0x13ed7c",
+  "ram": "0x8014e57c",
+  "group": "exe_sdata",
+  "jp": "ダイス",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246f4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed84",
+  "off": "0x13ed84",
+  "ram": "0x8014e584",
+  "group": "exe_sdata",
+  "jp": "バーゼ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246f0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed8c",
+  "off": "0x13ed8c",
+  "ram": "0x8014e58c",
+  "group": "exe_sdata",
+  "jp": "キャツ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246ec"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed94",
+  "off": "0x13ed94",
+  "ram": "0x8014e594",
+  "group": "exe_sdata",
+  "jp": "ユガ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246e8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ed9c",
+  "off": "0x13ed9c",
+  "ram": "0x8014e59c",
+  "group": "exe_sdata",
+  "jp": "トノ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246e4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eda4",
+  "off": "0x13eda4",
+  "ram": "0x8014e5a4",
+  "group": "exe_sdata",
+  "jp": "ハウル",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246e0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13edac",
+  "off": "0x13edac",
+  "ram": "0x8014e5ac",
+  "group": "exe_sdata",
+  "jp": "ラス",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246dc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13edb4",
+  "off": "0x13edb4",
+  "ram": "0x8014e5b4",
+  "group": "exe_sdata",
+  "jp": "ユチ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246d8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13edbc",
+  "off": "0x13edbc",
+  "ram": "0x8014e5bc",
+  "group": "exe_sdata",
+  "jp": "ホエ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246d4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13edc4",
+  "off": "0x13edc4",
+  "ram": "0x8014e5c4",
+  "group": "exe_sdata",
+  "jp": "カノ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246d0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13edcc",
+  "off": "0x13edcc",
+  "ram": "0x8014e5cc",
+  "group": "exe_sdata",
+  "jp": "クワ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246cc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13edd4",
+  "off": "0x13edd4",
+  "ram": "0x8014e5d4",
+  "group": "exe_sdata",
+  "jp": "ケイト",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246c8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eddc",
+  "off": "0x13eddc",
+  "ram": "0x8014e5dc",
+  "group": "exe_sdata",
+  "jp": "シャズ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246c4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ede4",
+  "off": "0x13ede4",
+  "ram": "0x8014e5e4",
+  "group": "exe_sdata",
+  "jp": "ベイス",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246c0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13edec",
+  "off": "0x13edec",
+  "ram": "0x8014e5ec",
+  "group": "exe_sdata",
+  "jp": "リュー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246bc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13edf4",
+  "off": "0x13edf4",
+  "ram": "0x8014e5f4",
+  "group": "exe_sdata",
+  "jp": "トユタ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246b8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13edfc",
+  "off": "0x13edfc",
+  "ram": "0x8014e5fc",
+  "group": "exe_sdata",
+  "jp": "ゼニ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246b4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee04",
+  "off": "0x13ee04",
+  "ram": "0x8014e604",
+  "group": "exe_sdata",
+  "jp": "エリフ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246b0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee0c",
+  "off": "0x13ee0c",
+  "ram": "0x8014e60c",
+  "group": "exe_sdata",
+  "jp": "ガケ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246a8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee14",
+  "off": "0x13ee14",
+  "ram": "0x8014e614",
+  "group": "exe_sdata",
+  "jp": "ペム",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246a4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee1c",
+  "off": "0x13ee1c",
+  "ram": "0x8014e61c",
+  "group": "exe_sdata",
+  "jp": "マッツ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1246a0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee24",
+  "off": "0x13ee24",
+  "ram": "0x8014e624",
+  "group": "exe_sdata",
+  "jp": "リリユ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12469c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee2c",
+  "off": "0x13ee2c",
+  "ram": "0x8014e62c",
+  "group": "exe_sdata",
+  "jp": "ノユ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124698"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee34",
+  "off": "0x13ee34",
+  "ram": "0x8014e634",
+  "group": "exe_sdata",
+  "jp": "ミカ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124694"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee3c",
+  "off": "0x13ee3c",
+  "ram": "0x8014e63c",
+  "group": "exe_sdata",
+  "jp": "ショウ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124690"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee44",
+  "off": "0x13ee44",
+  "ram": "0x8014e644",
+  "group": "exe_sdata",
+  "jp": "ネラ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12468c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee4c",
+  "off": "0x13ee4c",
+  "ram": "0x8014e64c",
+  "group": "exe_sdata",
+  "jp": "ゲン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124688"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee54",
+  "off": "0x13ee54",
+  "ram": "0x8014e654",
+  "group": "exe_sdata",
+  "jp": "ヤバ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124684"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee5c",
+  "off": "0x13ee5c",
+  "ram": "0x8014e65c",
+  "group": "exe_sdata",
+  "jp": "ヤボ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124680"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee64",
+  "off": "0x13ee64",
+  "ram": "0x8014e664",
+  "group": "exe_sdata",
+  "jp": "ブモォ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12467c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee6c",
+  "off": "0x13ee6c",
+  "ram": "0x8014e66c",
+  "group": "exe_sdata",
+  "jp": "ポヨン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124678"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee74",
+  "off": "0x13ee74",
+  "ram": "0x8014e674",
+  "group": "exe_sdata",
+  "jp": "チィコ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124674"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee7c",
+  "off": "0x13ee7c",
+  "ram": "0x8014e67c",
+  "group": "exe_sdata",
+  "jp": "ハッサ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124670"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee84",
+  "off": "0x13ee84",
+  "ram": "0x8014e684",
+  "group": "exe_sdata",
+  "jp": "ジャス",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12466c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee8c",
+  "off": "0x13ee8c",
+  "ram": "0x8014e68c",
+  "group": "exe_sdata",
+  "jp": "アカ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124668"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee94",
+  "off": "0x13ee94",
+  "ram": "0x8014e694",
+  "group": "exe_sdata",
+  "jp": "モノレ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124664"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ee9c",
+  "off": "0x13ee9c",
+  "ram": "0x8014e69c",
+  "group": "exe_sdata",
+  "jp": "タス",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124660"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eea4",
+  "off": "0x13eea4",
+  "ram": "0x8014e6a4",
+  "group": "exe_sdata",
+  "jp": "トヨカ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12465c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eeac",
+  "off": "0x13eeac",
+  "ram": "0x8014e6ac",
+  "group": "exe_sdata",
+  "jp": "ケガ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124658"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eeb4",
+  "off": "0x13eeb4",
+  "ram": "0x8014e6b4",
+  "group": "exe_sdata",
+  "jp": "マウ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124654"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eebc",
+  "off": "0x13eebc",
+  "ram": "0x8014e6bc",
+  "group": "exe_sdata",
+  "jp": "エバ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124650"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eec4",
+  "off": "0x13eec4",
+  "ram": "0x8014e6c4",
+  "group": "exe_sdata",
+  "jp": "ピヨ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12464c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eecc",
+  "off": "0x13eecc",
+  "ram": "0x8014e6cc",
+  "group": "exe_sdata",
+  "jp": "ホノカ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124648"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eed4",
+  "off": "0x13eed4",
+  "ram": "0x8014e6d4",
+  "group": "exe_sdata",
+  "jp": "ツツミ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124644"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eedc",
+  "off": "0x13eedc",
+  "ram": "0x8014e6dc",
+  "group": "exe_sdata",
+  "jp": "コージ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124640"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eee4",
+  "off": "0x13eee4",
+  "ram": "0x8014e6e4",
+  "group": "exe_sdata",
+  "jp": "サム",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12463c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eeec",
+  "off": "0x13eeec",
+  "ram": "0x8014e6ec",
+  "group": "exe_sdata",
+  "jp": "ザム",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124638"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eef4",
+  "off": "0x13eef4",
+  "ram": "0x8014e6f4",
+  "group": "exe_sdata",
+  "jp": "トッキ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124634"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eefc",
+  "off": "0x13eefc",
+  "ram": "0x8014e6fc",
+  "group": "exe_sdata",
+  "jp": "ラビ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124630"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef04",
+  "off": "0x13ef04",
+  "ram": "0x8014e704",
+  "group": "exe_sdata",
+  "jp": "フユク",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12462c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef0c",
+  "off": "0x13ef0c",
+  "ram": "0x8014e70c",
+  "group": "exe_sdata",
+  "jp": "ソファ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124628"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef14",
+  "off": "0x13ef14",
+  "ram": "0x8014e714",
+  "group": "exe_sdata",
+  "jp": "ルファ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124624"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef1c",
+  "off": "0x13ef1c",
+  "ram": "0x8014e71c",
+  "group": "exe_sdata",
+  "jp": "カンリ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124620"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef24",
+  "off": "0x13ef24",
+  "ram": "0x8014e724",
+  "group": "exe_sdata",
+  "jp": "ナイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12461c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef2c",
+  "off": "0x13ef2c",
+  "ram": "0x8014e72c",
+  "group": "exe_sdata",
+  "jp": "ガイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124618"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef34",
+  "off": "0x13ef34",
+  "ram": "0x8014e734",
+  "group": "exe_sdata",
+  "jp": "データ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124614"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef3c",
+  "off": "0x13ef3c",
+  "ram": "0x8014e73c",
+  "group": "exe_sdata",
+  "jp": "ソーサ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124610"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef44",
+  "off": "0x13ef44",
+  "ram": "0x8014e744",
+  "group": "exe_sdata",
+  "jp": "セージ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12460c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef4c",
+  "off": "0x13ef4c",
+  "ram": "0x8014e74c",
+  "group": "exe_sdata",
+  "jp": "トキミ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124608"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef54",
+  "off": "0x13ef54",
+  "ram": "0x8014e754",
+  "group": "exe_sdata",
+  "jp": "ミンク",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124604"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef5c",
+  "off": "0x13ef5c",
+  "ram": "0x8014e75c",
+  "group": "exe_sdata",
+  "jp": "ニジ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124600"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef64",
+  "off": "0x13ef64",
+  "ram": "0x8014e764",
+  "group": "exe_sdata",
+  "jp": "クイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245fc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef6c",
+  "off": "0x13ef6c",
+  "ram": "0x8014e76c",
+  "group": "exe_sdata",
+  "jp": "アプル",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245f4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef74",
+  "off": "0x13ef74",
+  "ram": "0x8014e774",
+  "group": "exe_sdata",
+  "jp": "ティー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245f0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef7c",
+  "off": "0x13ef7c",
+  "ram": "0x8014e77c",
+  "group": "exe_sdata",
+  "jp": "カナメ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245ec"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef84",
+  "off": "0x13ef84",
+  "ram": "0x8014e784",
+  "group": "exe_sdata",
+  "jp": "オーガ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245e8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef8c",
+  "off": "0x13ef8c",
+  "ram": "0x8014e78c",
+  "group": "exe_sdata",
+  "jp": "アード",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245e4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef94",
+  "off": "0x13ef94",
+  "ram": "0x8014e794",
+  "group": "exe_sdata",
+  "jp": "ドライ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245e0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13ef9c",
+  "off": "0x13ef9c",
+  "ram": "0x8014e79c",
+  "group": "exe_sdata",
+  "jp": "エム",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245dc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13efa4",
+  "off": "0x13efa4",
+  "ram": "0x8014e7a4",
+  "group": "exe_sdata",
+  "jp": "コン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245d8",
+   "0x124844"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13efac",
+  "off": "0x13efac",
+  "ram": "0x8014e7ac",
+  "group": "exe_sdata",
+  "jp": "モン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245d4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13efb4",
+  "off": "0x13efb4",
+  "ram": "0x8014e7b4",
+  "group": "exe_sdata",
+  "jp": "ノーム",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245d0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13efbc",
+  "off": "0x13efbc",
+  "ram": "0x8014e7bc",
+  "group": "exe_sdata",
+  "jp": "ロンド",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245cc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13efc4",
+  "off": "0x13efc4",
+  "ram": "0x8014e7c4",
+  "group": "exe_sdata",
+  "jp": "ネオ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245c8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13efcc",
+  "off": "0x13efcc",
+  "ram": "0x8014e7cc",
+  "group": "exe_sdata",
+  "jp": "ネチ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245c4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13efd4",
+  "off": "0x13efd4",
+  "ram": "0x8014e7d4",
+  "group": "exe_sdata",
+  "jp": "コマ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245c0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13efdc",
+  "off": "0x13efdc",
+  "ram": "0x8014e7dc",
+  "group": "exe_sdata",
+  "jp": "トド",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245bc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13efe4",
+  "off": "0x13efe4",
+  "ram": "0x8014e7e4",
+  "group": "exe_sdata",
+  "jp": "コケ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245b8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13efec",
+  "off": "0x13efec",
+  "ram": "0x8014e7ec",
+  "group": "exe_sdata",
+  "jp": "ラルド",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245b4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13eff4",
+  "off": "0x13eff4",
+  "ram": "0x8014e7f4",
+  "group": "exe_sdata",
+  "jp": "エメ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245b0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13effc",
+  "off": "0x13effc",
+  "ram": "0x8014e7fc",
+  "group": "exe_sdata",
+  "jp": "ダイヤ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245ac"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f004",
+  "off": "0x13f004",
+  "ram": "0x8014e804",
+  "group": "exe_sdata",
+  "jp": "エース",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245a8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f00c",
+  "off": "0x13f00c",
+  "ram": "0x8014e80c",
+  "group": "exe_sdata",
+  "jp": "セーフ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245a4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f014",
+  "off": "0x13f014",
+  "ram": "0x8014e814",
+  "group": "exe_sdata",
+  "jp": "ミリオ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1245a0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f01c",
+  "off": "0x13f01c",
+  "ram": "0x8014e81c",
+  "group": "exe_sdata",
+  "jp": "アウト",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12459c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f024",
+  "off": "0x13f024",
+  "ram": "0x8014e824",
+  "group": "exe_sdata",
+  "jp": "アウル",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124598"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f02c",
+  "off": "0x13f02c",
+  "ram": "0x8014e82c",
+  "group": "exe_sdata",
+  "jp": "ムール",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124594"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f034",
+  "off": "0x13f034",
+  "ram": "0x8014e834",
+  "group": "exe_sdata",
+  "jp": "アザ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124590"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f03c",
+  "off": "0x13f03c",
+  "ram": "0x8014e83c",
+  "group": "exe_sdata",
+  "jp": "コバ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124588"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f044",
+  "off": "0x13f044",
+  "ram": "0x8014e844",
+  "group": "exe_sdata",
+  "jp": "ルーン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124584"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f04c",
+  "off": "0x13f04c",
+  "ram": "0x8014e84c",
+  "group": "exe_sdata",
+  "jp": "ルナ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124580"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f054",
+  "off": "0x13f054",
+  "ram": "0x8014e854",
+  "group": "exe_sdata",
+  "jp": "ジッポ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12457c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f05c",
+  "off": "0x13f05c",
+  "ram": "0x8014e85c",
+  "group": "exe_sdata",
+  "jp": "オメガ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124578"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f064",
+  "off": "0x13f064",
+  "ram": "0x8014e864",
+  "group": "exe_sdata",
+  "jp": "ガンマ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124574"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f06c",
+  "off": "0x13f06c",
+  "ram": "0x8014e86c",
+  "group": "exe_sdata",
+  "jp": "ゴー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124570"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f074",
+  "off": "0x13f074",
+  "ram": "0x8014e874",
+  "group": "exe_sdata",
+  "jp": "ラリ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12456c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f07c",
+  "off": "0x13f07c",
+  "ram": "0x8014e87c",
+  "group": "exe_sdata",
+  "jp": "ルンバ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124568"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f084",
+  "off": "0x13f084",
+  "ram": "0x8014e884",
+  "group": "exe_sdata",
+  "jp": "サンバ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124564"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f08c",
+  "off": "0x13f08c",
+  "ram": "0x8014e88c",
+  "group": "exe_sdata",
+  "jp": "バクチ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124560"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f094",
+  "off": "0x13f094",
+  "ram": "0x8014e894",
+  "group": "exe_sdata",
+  "jp": "ゴール",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12455c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f09c",
+  "off": "0x13f09c",
+  "ram": "0x8014e89c",
+  "group": "exe_sdata",
+  "jp": "レール",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124558"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f0a4",
+  "off": "0x13f0a4",
+  "ram": "0x8014e8a4",
+  "group": "exe_sdata",
+  "jp": "ヴァル",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124554"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f0ac",
+  "off": "0x13f0ac",
+  "ram": "0x8014e8ac",
+  "group": "exe_sdata",
+  "jp": "シンバ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124550"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f0b4",
+  "off": "0x13f0b4",
+  "ram": "0x8014e8b4",
+  "group": "exe_sdata",
+  "jp": "ダート",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12454c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f0bc",
+  "off": "0x13f0bc",
+  "ram": "0x8014e8bc",
+  "group": "exe_sdata",
+  "jp": "シバ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124548",
+   "0x1246ac"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f0c4",
+  "off": "0x13f0c4",
+  "ram": "0x8014e8c4",
+  "group": "exe_sdata",
+  "jp": "カー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124544"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f0cc",
+  "off": "0x13f0cc",
+  "ram": "0x8014e8cc",
+  "group": "exe_sdata",
+  "jp": "ブリン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124540"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f0d4",
+  "off": "0x13f0d4",
+  "ram": "0x8014e8d4",
+  "group": "exe_sdata",
+  "jp": "ロール",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12453c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f0dc",
+  "off": "0x13f0dc",
+  "ram": "0x8014e8dc",
+  "group": "exe_sdata",
+  "jp": "メンコ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124538"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f0e4",
+  "off": "0x13f0e4",
+  "ram": "0x8014e8e4",
+  "group": "exe_sdata",
+  "jp": "ハミ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124534"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f0ec",
+  "off": "0x13f0ec",
+  "ram": "0x8014e8ec",
+  "group": "exe_sdata",
+  "jp": "ルス",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124530"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f0f4",
+  "off": "0x13f0f4",
+  "ram": "0x8014e8f4",
+  "group": "exe_sdata",
+  "jp": "フィー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12452c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f0fc",
+  "off": "0x13f0fc",
+  "ram": "0x8014e8fc",
+  "group": "exe_sdata",
+  "jp": "アップ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124528"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f104",
+  "off": "0x13f104",
+  "ram": "0x8014e904",
+  "group": "exe_sdata",
+  "jp": "ネット",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124524"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f10c",
+  "off": "0x13f10c",
+  "ram": "0x8014e90c",
+  "group": "exe_sdata",
+  "jp": "カット",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124520"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f114",
+  "off": "0x13f114",
+  "ram": "0x8014e914",
+  "group": "exe_sdata",
+  "jp": "チョウ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12451c",
+   "0x1245f8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f11c",
+  "off": "0x13f11c",
+  "ram": "0x8014e91c",
+  "group": "exe_sdata",
+  "jp": "バン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124518"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f124",
+  "off": "0x13f124",
+  "ram": "0x8014e924",
+  "group": "exe_sdata",
+  "jp": "レイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124514"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f12c",
+  "off": "0x13f12c",
+  "ram": "0x8014e92c",
+  "group": "exe_sdata",
+  "jp": "セイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124510"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f134",
+  "off": "0x13f134",
+  "ram": "0x8014e934",
+  "group": "exe_sdata",
+  "jp": "テツ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12450c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f13c",
+  "off": "0x13f13c",
+  "ram": "0x8014e93c",
+  "group": "exe_sdata",
+  "jp": "ゼコ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124508"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f144",
+  "off": "0x13f144",
+  "ram": "0x8014e944",
+  "group": "exe_sdata",
+  "jp": "ラン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124504"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f14c",
+  "off": "0x13f14c",
+  "ram": "0x8014e94c",
+  "group": "exe_sdata",
+  "jp": "ルン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124500"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f154",
+  "off": "0x13f154",
+  "ram": "0x8014e954",
+  "group": "exe_sdata",
+  "jp": "ギャイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244fc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f15c",
+  "off": "0x13f15c",
+  "ram": "0x8014e95c",
+  "group": "exe_sdata",
+  "jp": "シミ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244f8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f164",
+  "off": "0x13f164",
+  "ram": "0x8014e964",
+  "group": "exe_sdata",
+  "jp": "クル",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244f4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f16c",
+  "off": "0x13f16c",
+  "ram": "0x8014e96c",
+  "group": "exe_sdata",
+  "jp": "ネバー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244f0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f174",
+  "off": "0x13f174",
+  "ram": "0x8014e974",
+  "group": "exe_sdata",
+  "jp": "セット",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244ec"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f17c",
+  "off": "0x13f17c",
+  "ram": "0x8014e97c",
+  "group": "exe_sdata",
+  "jp": "リア",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244e8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f184",
+  "off": "0x13f184",
+  "ram": "0x8014e984",
+  "group": "exe_sdata",
+  "jp": "ウーズ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244e4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f18c",
+  "off": "0x13f18c",
+  "ram": "0x8014e98c",
+  "group": "exe_sdata",
+  "jp": "ドル",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244e0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f194",
+  "off": "0x13f194",
+  "ram": "0x8014e994",
+  "group": "exe_sdata",
+  "jp": "ゾン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244dc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f19c",
+  "off": "0x13f19c",
+  "ram": "0x8014e99c",
+  "group": "exe_sdata",
+  "jp": "アマ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244d8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f1a4",
+  "off": "0x13f1a4",
+  "ram": "0x8014e9a4",
+  "group": "exe_sdata",
+  "jp": "ヒシ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244d4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f1ac",
+  "off": "0x13f1ac",
+  "ram": "0x8014e9ac",
+  "group": "exe_sdata",
+  "jp": "タイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244cc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f1b4",
+  "off": "0x13f1b4",
+  "ram": "0x8014e9b4",
+  "group": "exe_sdata",
+  "jp": "ソード",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244c8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f1bc",
+  "off": "0x13f1bc",
+  "ram": "0x8014e9bc",
+  "group": "exe_sdata",
+  "jp": "ヒデ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244c4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f1c4",
+  "off": "0x13f1c4",
+  "ram": "0x8014e9c4",
+  "group": "exe_sdata",
+  "jp": "ハヤ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244c0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f1cc",
+  "off": "0x13f1cc",
+  "ram": "0x8014e9cc",
+  "group": "exe_sdata",
+  "jp": "ボーニ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244b8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f1d4",
+  "off": "0x13f1d4",
+  "ram": "0x8014e9d4",
+  "group": "exe_sdata",
+  "jp": "コーギ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244b4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f1dc",
+  "off": "0x13f1dc",
+  "ram": "0x8014e9dc",
+  "group": "exe_sdata",
+  "jp": "キース",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244b0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f1e4",
+  "off": "0x13f1e4",
+  "ram": "0x8014e9e4",
+  "group": "exe_sdata",
+  "jp": "オー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244ac"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f1ec",
+  "off": "0x13f1ec",
+  "ram": "0x8014e9ec",
+  "group": "exe_sdata",
+  "jp": "テイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244a8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f1f4",
+  "off": "0x13f1f4",
+  "ram": "0x8014e9f4",
+  "group": "exe_sdata",
+  "jp": "カイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244a4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f1fc",
+  "off": "0x13f1fc",
+  "ram": "0x8014e9fc",
+  "group": "exe_sdata",
+  "jp": "トウ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1244a0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f204",
+  "off": "0x13f204",
+  "ram": "0x8014ea04",
+  "group": "exe_sdata",
+  "jp": "ルフ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12449c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f20c",
+  "off": "0x13f20c",
+  "ram": "0x8014ea0c",
+  "group": "exe_sdata",
+  "jp": "ルド",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124498",
+   "0x1247c0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f214",
+  "off": "0x13f214",
+  "ram": "0x8014ea14",
+  "group": "exe_sdata",
+  "jp": "ボリ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124494"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f21c",
+  "off": "0x13f21c",
+  "ram": "0x8014ea1c",
+  "group": "exe_sdata",
+  "jp": "シン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124490",
+   "0x1244d0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f224",
+  "off": "0x13f224",
+  "ram": "0x8014ea24",
+  "group": "exe_sdata",
+  "jp": "リー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12448c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f22c",
+  "off": "0x13f22c",
+  "ram": "0x8014ea2c",
+  "group": "exe_sdata",
+  "jp": "ホー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124488"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f234",
+  "off": "0x13f234",
+  "ram": "0x8014ea34",
+  "group": "exe_sdata",
+  "jp": "ビッグ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124484"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f23c",
+  "off": "0x13f23c",
+  "ram": "0x8014ea3c",
+  "group": "exe_sdata",
+  "jp": "プチ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124480",
+   "0x124728"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f244",
+  "off": "0x13f244",
+  "ram": "0x8014ea44",
+  "group": "exe_sdata",
+  "jp": "メテオ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12447c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f24c",
+  "off": "0x13f24c",
+  "ram": "0x8014ea4c",
+  "group": "exe_sdata",
+  "jp": "ベル",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124478"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f254",
+  "off": "0x13f254",
+  "ram": "0x8014ea54",
+  "group": "exe_sdata",
+  "jp": "ペー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124474"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f25c",
+  "off": "0x13f25c",
+  "ram": "0x8014ea5c",
+  "group": "exe_sdata",
+  "jp": "リャン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124470"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f264",
+  "off": "0x13f264",
+  "ram": "0x8014ea64",
+  "group": "exe_sdata",
+  "jp": "イペキ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12446c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f26c",
+  "off": "0x13f26c",
+  "ram": "0x8014ea6c",
+  "group": "exe_sdata",
+  "jp": "トイ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124468"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f274",
+  "off": "0x13f274",
+  "ram": "0x8014ea74",
+  "group": "exe_sdata",
+  "jp": "チー",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124464"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f27c",
+  "off": "0x13f27c",
+  "ram": "0x8014ea7c",
+  "group": "exe_sdata",
+  "jp": "シャン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124460"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f284",
+  "off": "0x13f284",
+  "ram": "0x8014ea84",
+  "group": "exe_sdata",
+  "jp": "リン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12445c",
+   "0x12458c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f28c",
+  "off": "0x13f28c",
+  "ram": "0x8014ea8c",
+  "group": "exe_sdata",
+  "jp": "イッツ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124458"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f294",
+  "off": "0x13f294",
+  "ram": "0x8014ea94",
+  "group": "exe_sdata",
+  "jp": "ムソウ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124454"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f29c",
+  "off": "0x13f29c",
+  "ram": "0x8014ea9c",
+  "group": "exe_sdata",
+  "jp": "コクシ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124450"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f2a4",
+  "off": "0x13f2a4",
+  "ram": "0x8014eaa4",
+  "group": "exe_sdata",
+  "jp": "シキ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12444c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f2ac",
+  "off": "0x13f2ac",
+  "ram": "0x8014eaac",
+  "group": "exe_sdata",
+  "jp": "ヤオ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124444"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f2b4",
+  "off": "0x13f2b4",
+  "ram": "0x8014eab4",
+  "group": "exe_sdata",
+  "jp": "タン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124440"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f2bc",
+  "off": "0x13f2bc",
+  "ram": "0x8014eabc",
+  "group": "exe_sdata",
+  "jp": "ピンフ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12443c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f2c4",
+  "off": "0x13f2c4",
+  "ram": "0x8014eac4",
+  "group": "exe_sdata",
+  "jp": "ロン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124438"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f2cc",
+  "off": "0x13f2cc",
+  "ram": "0x8014eacc",
+  "group": "exe_sdata",
+  "jp": "サラ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124434"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f2d4",
+  "off": "0x13f2d4",
+  "ram": "0x8014ead4",
+  "group": "exe_sdata",
+  "jp": "シルフ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124430"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f2dc",
+  "off": "0x13f2dc",
+  "ram": "0x8014eadc",
+  "group": "exe_sdata",
+  "jp": "ビワ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12442c",
+   "0x1244bc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f2e4",
+  "off": "0x13f2e4",
+  "ram": "0x8014eae4",
+  "group": "exe_sdata",
+  "jp": "イーン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124428"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f2ec",
+  "off": "0x13f2ec",
+  "ram": "0x8014eaec",
+  "group": "exe_sdata",
+  "jp": "クリオ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124424"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f2f4",
+  "off": "0x13f2f4",
+  "ram": "0x8014eaf4",
+  "group": "exe_sdata",
+  "jp": "マジク",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124420"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f2fc",
+  "off": "0x13f2fc",
+  "ram": "0x8014eafc",
+  "group": "exe_sdata",
+  "jp": "オーフ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12441c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f304",
+  "off": "0x13f304",
+  "ram": "0x8014eb04",
+  "group": "exe_sdata",
+  "jp": "ゼル",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124418"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f30c",
+  "off": "0x13f30c",
+  "ram": "0x8014eb0c",
+  "group": "exe_sdata",
+  "jp": "アメリ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124414"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f314",
+  "off": "0x13f314",
+  "ram": "0x8014eb14",
+  "group": "exe_sdata",
+  "jp": "ガウリ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124410"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f31c",
+  "off": "0x13f31c",
+  "ram": "0x8014eb1c",
+  "group": "exe_sdata",
+  "jp": "リナ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12440c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f324",
+  "off": "0x13f324",
+  "ram": "0x8014eb24",
+  "group": "exe_sdata",
+  "jp": "レイス",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124408"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f32c",
+  "off": "0x13f32c",
+  "ram": "0x8014eb2c",
+  "group": "exe_sdata",
+  "jp": "バリス",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124404"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f334",
+  "off": "0x13f334",
+  "ram": "0x8014eb34",
+  "group": "exe_sdata",
+  "jp": "バッケ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124400"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f33c",
+  "off": "0x13f33c",
+  "ram": "0x8014eb3c",
+  "group": "exe_sdata",
+  "jp": "リーヴ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243fc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f344",
+  "off": "0x13f344",
+  "ram": "0x8014eb44",
+  "group": "exe_sdata",
+  "jp": "サン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243f8",
+   "0x124448"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f34c",
+  "off": "0x13f34c",
+  "ram": "0x8014eb4c",
+  "group": "exe_sdata",
+  "jp": "ドラ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243f4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f354",
+  "off": "0x13f354",
+  "ram": "0x8014eb54",
+  "group": "exe_sdata",
+  "jp": "ゲイル",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243f0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f35c",
+  "off": "0x13f35c",
+  "ram": "0x8014eb5c",
+  "group": "exe_sdata",
+  "jp": "ライト",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243ec"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f364",
+  "off": "0x13f364",
+  "ram": "0x8014eb64",
+  "group": "exe_sdata",
+  "jp": "ムーン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243e8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f36c",
+  "off": "0x13f36c",
+  "ram": "0x8014eb6c",
+  "group": "exe_sdata",
+  "jp": "ゲイツ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243e4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f374",
+  "off": "0x13f374",
+  "ram": "0x8014eb74",
+  "group": "exe_sdata",
+  "jp": "ゼロス",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243e0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f37c",
+  "off": "0x13f37c",
+  "ram": "0x8014eb7c",
+  "group": "exe_sdata",
+  "jp": "レノン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243dc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f384",
+  "off": "0x13f384",
+  "ram": "0x8014eb84",
+  "group": "exe_sdata",
+  "jp": "ミリア",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243d8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f38c",
+  "off": "0x13f38c",
+  "ram": "0x8014eb8c",
+  "group": "exe_sdata",
+  "jp": "シルス",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243d4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f394",
+  "off": "0x13f394",
+  "ram": "0x8014eb94",
+  "group": "exe_sdata",
+  "jp": "サシャ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243d0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f39c",
+  "off": "0x13f39c",
+  "ram": "0x8014eb9c",
+  "group": "exe_sdata",
+  "jp": "ユーナ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243cc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f3a4",
+  "off": "0x13f3a4",
+  "ram": "0x8014eba4",
+  "group": "exe_sdata",
+  "jp": "アレン",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243c8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f3ac",
+  "off": "0x13f3ac",
+  "ram": "0x8014ebac",
+  "group": "exe_sdata",
+  "jp": "セイズ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243c4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f3b4",
+  "off": "0x13f3b4",
+  "ram": "0x8014ebb4",
+  "group": "exe_sdata",
+  "jp": "ライア",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243c0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f3bc",
+  "off": "0x13f3bc",
+  "ram": "0x8014ebbc",
+  "group": "exe_sdata",
+  "jp": "ペッツ",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243bc"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f3c4",
+  "off": "0x13f3c4",
+  "ram": "0x8014ebc4",
+  "group": "exe_sdata",
+  "jp": "クロス",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1243b8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f3cc",
+  "off": "0x13f3cc",
+  "ram": "0x8014ebcc",
+  "group": "exe_sdata",
+  "jp": "氷山",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1248ac"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f3d4",
+  "off": "0x13f3d4",
+  "ram": "0x8014ebd4",
+  "group": "exe_sdata",
+  "jp": "氷",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x1248a8"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f3d8",
+  "off": "0x13f3d8",
+  "ram": "0x8014ebd8",
+  "group": "exe_sdata",
+  "jp": "氷原",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x1248a4"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f3e0",
+  "off": "0x13f3e0",
+  "ram": "0x8014ebe0",
+  "group": "exe_sdata",
+  "jp": "沼地",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12489c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f3e8",
+  "off": "0x13f3e8",
+  "ram": "0x8014ebe8",
+  "group": "exe_sdata",
+  "jp": "湿原",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124898",
+   "0x1248a0"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f3f0",
+  "off": "0x13f3f0",
+  "ram": "0x8014ebf0",
+  "group": "exe_sdata",
+  "jp": "遺跡",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12488c",
+   "0x124890",
+   "0x124894"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f3f8",
+  "off": "0x13f3f8",
+  "ram": "0x8014ebf8",
+  "group": "exe_sdata",
+  "jp": "洞穴",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124888"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f400",
+  "off": "0x13f400",
+  "ram": "0x8014ec00",
+  "group": "exe_sdata",
+  "jp": "洞",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x124884"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f404",
+  "off": "0x13f404",
+  "ram": "0x8014ec04",
+  "group": "exe_sdata",
+  "jp": "洞窟",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124880"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f40c",
+  "off": "0x13f40c",
+  "ram": "0x8014ec0c",
+  "group": "exe_sdata",
+  "jp": "洋",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x12487c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f410",
+  "off": "0x13f410",
+  "ram": "0x8014ec10",
+  "group": "exe_sdata",
+  "jp": "海",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x124878"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f414",
+  "off": "0x13f414",
+  "ram": "0x8014ec14",
+  "group": "exe_sdata",
+  "jp": "海岸",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124874"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f41c",
+  "off": "0x13f41c",
+  "ram": "0x8014ec1c",
+  "group": "exe_sdata",
+  "jp": "林",
+  "en": "",
+  "max": 3,
+  "ptrs": [
+   "0x124870"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f420",
+  "off": "0x13f420",
+  "ram": "0x8014ec20",
+  "group": "exe_sdata",
+  "jp": "森林",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x12486c"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f428",
+  "off": "0x13f428",
+  "ram": "0x8014ec28",
+  "group": "exe_sdata",
+  "jp": "の森",
+  "en": "",
+  "max": 7,
+  "ptrs": [
+   "0x124868"
+  ],
+  "lui_refs": [],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f434",
+  "off": "0x13f434",
+  "ram": "0x8014ec34",
+  "group": "exe_sdata",
+  "jp": "所持金",
+  "en": "",
+  "max": 7,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xda604",
+    "0xda608"
+   ],
+   [
+    "0xda8d8",
+    "0xda8dc"
+   ],
+   [
+    "0xdac28",
+    "0xdac2c"
+   ],
+   [
+    "0xdaf58",
+    "0xdaf5c"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_13f43c",
+  "off": "0x13f43c",
+  "ram": "0x8014ec3c",
+  "group": "exe_sdata",
+  "jp": "Ｇ",
+  "en": "",
+  "max": 3,
+  "ptrs": [],
+  "lui_refs": [
+   [
+    "0xda64c",
+    "0xda650"
+   ],
+   [
+    "0xda91c",
+    "0xda920"
+   ],
+   [
+    "0xdac70",
+    "0xdac74"
+   ],
+   [
+    "0xdaf9c",
+    "0xdafa0"
+   ],
+   [
+    "0xdb6c4",
+    "0xdb6c8"
+   ]
+  ],
+  "gp_refs": [],
+  "status": "todo",
+  "notes": ""
+ }
+]

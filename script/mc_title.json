@@ -1,0 +1,14 @@
+[
+ {
+  "id": "mc_title_1329",
+  "file": "SBAT_CHR.DAT",
+  "entry": 1329,
+  "off": "0x4",
+  "group": "mc_title",
+  "jp": "モンスターコンプリワールド　　　ダウンロードデータ　　　　　　　",
+  "en": "",
+  "max": 64,
+  "status": "todo",
+  "notes": "SC\\x11\\x06 PocketStation download title (64-byte SJIS slot)"
+ }
+]

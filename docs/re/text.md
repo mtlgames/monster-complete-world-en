@@ -4,37 +4,50 @@ Plain Shift-JIS (cp932) everywhere, NUL-terminated or CSV-quoted. No compression
 
 ## Control codes
 
-| Code | Bytes | Meaning | State |
-|---|---|---|---|
-| `￥ｎ` | 818F 828E (full-width) | newline | verified (draw routine returns 1/5) |
-| `#H` `#S` `#I` | ASCII | names put in at run time (hero and others) | guess |
-| `￥` + letter/digit, `＾ ＠` | full-width | colour or insert codes (`＠０`, `＠１` in the EXE) | guess; list in phase 4 |
+Verified by disassembling draw routine `0x80028ED0`, caller `0x80023DC8..0x80023F5C`, and `#` substitution `0x800EAD8C`.
+
+| Code | Bytes | Table token | Meaning | State |
+|---|---|---|---|---|
+| `￥ｎ` | `818F 828E` | `{nl}` | newline (draw routine returns 1, then 5) | verified |
+| `＠０`..`＠９`, `＠ａ`..`＠ｆ` | `8197 824F`..`8286` | `{c0}`..`{cf}` | text colour index (returns 3, then `0x0A..0x19` -> `$fp`) | verified (`＠０`, `＠１` used) |
+| `#H` | `23 48` | `{hero}` | hero name at `0x80126D0C` | verified (398x in EVE) |
+| `#I` | `23 49` | `{item}` | item name at `0x8012DB4D + idx * 0x1A` | verified (91x in EVE) |
+| `#S` | `23 53` | `{var_s}` | integer at `*(i16*)(0x8012DB5E + idx * 0x1A)` + `0x8014EC3C` | verified (95x in EVE) |
+| `#D` / `#K` / `#M` / `#n` | `23 44/4B/4D/6E` | `{var_d/k/m/n}` | other substitution slots (`0x800EAD8C`; unknown `#X` prints `＃エラー`) | verified (0x in corpus) |
+
+No other `￥`, `＠`, `＾`, or `#` codes appear anywhere in the extracted corpus.
 
 ## Font and drawing (EXE)
 
 - **Verified** (rendered; title-menu patch `はじめから` -> `ＴＥＳＴａ` showed in-game): 1bpp font in the EXE,
-  22 bytes per glyph (11 rows of big-endian u16). Non-kanji (SJIS 0x8140-0x84BE) at 0x8010E3C4, 524 glyphs incl.
-  full-width Latin; JIS level 1 kanji (0x889F-0x9872) at 0x801110CC.
-- Draw routine 0x80028ED0 (SJIS -> glyph pointer or control class), index function 0x80029238, callers from
-  0x80023DA0.
+  22 bytes per glyph (11 rows of big-endian u16). Non-kanji (SJIS `0x8140-0x84BE`) at `0x8010E3C4` (file `0x0FEBC4`),
+  524 glyphs (`0x2D08` B). JIS level 1 kanji (`0x889F-0x9872`) at `0x801110CC` (file `0x1018CC`), 2965 glyphs
+  (`0xFEE6` B, ending at `0x1117B2`).
+- Draw routine `0x80028ED0` (SJIS -> glyph pointer or control class), index function `0x80029238`, callers
+  `0x80023DA0`, `0x80023E0C`, `0x80023E98`.
 - Advance width, box sizes and ASCII support: unknown, phase 5.
 
-## Where the text is
+## Where the text is (all verified by phase 4 extraction + roundtrip tests)
 
-| Source | Format | Amount (>=3 kana filter, so a floor) | State |
+| Source | Format | Extracted (`script/`) | State |
 |---|---|---|---|
-| IV_DAT.EVE | block `n` at `n * 0x1000` (2500 blocks, 1390 with text); u16 opcode stream (`0005 0002` before a string, `0005 0006` ends) with inline NUL-terminated strings | 6273 strings, ~100k chars | format **guess**: needs the interpreter (phase 4) |
-| SLPS_018.70 | NUL-terminated, or fixed-width name records | 1207 strings, ~11k chars | see pointers |
-| M_ID.DAT entry 900 | CSV: `/*000,name*/` CRLF `"description";`, names only in comments | item descriptions | guess that the game parses it (only copy found) |
-| M_ID.DAT entries 1-735 | binary record, map name at offset 4 | 139 strings | verified by dump |
-| M_MONS.DAT entry 300 | same CSV | monster descriptions | same guess |
-| SBAT.DAT, SBAT_CHR.DAT (ids ~361-499) | CSV: `"quote"/*N*/` | battle voice lines | verified by dump |
-| M_CHR.DAT, other SBAT entries | developer CSV with Japanese comments | not shown (guess) | |
+| `IV_DAT.EVE` blocks `0..1500` | u16 opcode stream (12 opcodes: `02` str, `03` u32 jump, `05` wait, `06` end, `07`/`08` u16, `09` 4 inline strs, `0A` 0, `0B` u16+u32 block id, `0C` 2 u16, `10` choice str + 3 u32 jumps, `11` 0) + `IDEA FACTORY CdMixFile by Minku ` filler | `eve_0000_0499.json`, `eve_0500_0999.json`, `eve_1000_1500.json` (6,656 strs, 6,556 non-empty) | verified: 1501/1501 blocks roundtrip, 0 bad jumps; blocks `1501..2499` have 0 JP |
+| `SLPS_018.70` rodata `0x00800..0x0C600` | NUL-terminated SJIS (32-bit ptrs + `lui`/`addiu` pairs; excludes font `0x0FEBC4..0x1117B2` false ptrs; includes 2 unreffed strings `0x032B8`, `0x08888`) | `exe_rodata.json` (740 strs, 0 overlaps) | verified |
+| `SLPS_018.70` sdata `0x13E134..0x13F440` | NUL-terminated SJIS (`$gp = 0x8014D934` relative refs) | `exe_sdata.json` (581 strs, 0 overlaps) | verified |
+| `SLPS_018.70` fixed-width tables | quiz grid `0x111A98` (9x21), save defaults `0x11750C` (3x0x50), monsters `0x117639` (181x0x3C, cap 16), init party `0x11D3F9` (1), init items `0x11DFBD` (3x0x1A), item template `0x11E2C9` (1), items `0x11E34D` (99x0x1A, cap 16), skills `0x11F27C` (141x0x1C, cap 16), default team `0x1202D2` (1), teams `0x12033A` (20x0x68: name/leader/title/partner), last team name `0x120B5B` (1), announcer `0x120F35` (60x0x29, cap 39), titles `0x121A40` (23x0x11, cap 16) | `exe_tables.json` (608 strs) | verified |
+| `M_ID.DAT` entries `1..365` | binary map record, NUL-terminated name at offset 4 | `mid_maps.json` (365 strs) | verified |
+| `M_ID.DAT` entry `900` | CSV `"desc"; /*NNN,name*/` CRLF (137-byte trailing leftover preserved) | `mid_items.json` (97 strs, 96 non-empty) | verified; parsed at runtime (`0x800C3B54`/`0x800CD040`) |
+| `M_MONS.DAT` entry `300` | CSV `"desc"; /*NNN,name*/` CRLF | `mmons_desc.json` (181 strs, 180 non-empty) | verified |
+| `SBAT_CHR.DAT` entries `361..508` | CSV `"quote"/*0..2*/` CRLF (3 per entry; `SBAT.DAT` has identical 361..508 plus unused 360, EXE never references `\SBAT.DAT;1`) | `sbat_quotes.json` (444 strs, 433 non-empty) | verified |
+| `SBAT_CHR.DAT` entry `1329` | `SC\x11\x06` memory-card / PocketStation title (64 B SJIS) | `mc_title.json` (1 str) | verified |
+
+Total: **9,673** extracted entries (**9,560** non-empty), **1,814** EXE references verified, **0** coverage issues, **0** escapes or control chars.
 
 ## Pointers (EXE)
 
-Of 1207 strings: 325 have a 32-bit absolute pointer word, 469 are built by `lui` + `addiu`, 413 neither: mostly
-fixed-width records indexed by id (monster names from ~0x117500, quiz kana grid 0x111A98). **guess** for the
-split until the phase-4 extractor accounts for every string.
+Verified by `tools/mcw_text.py` (`verify_exe_refs`): all 32-bit pointer words (outside the font bitmap),
+`lui`+`addiu`/`ori`/load/store pairs, and `$gp`-relative (`0x8014D934`) loads decode to their entry's exact RAM
+address. Fixed-width tables are indexed by id/stride with no per-string pointers.
 
-Event strings are inline in the block; whether any opcode jumps by offset inside a block is unknown.
+`IV_DAT.EVE` opcodes `0x0003` (1 u32) and `0x0010` (3 u32) hold intra-block byte offsets; `build_eve_block()`
+relocates all of them automatically when strings change length.

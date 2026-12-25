@@ -1,0 +1,972 @@
+[
+ {
+  "id": "mid_item_000",
+  "idx": 0,
+  "group": "item_desc",
+  "jp": "",
+  "en": "",
+  "max": null,
+  "status": "empty",
+  "notes": ";\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t/*000,ダミー*/"
+ },
+ {
+  "id": "mid_item_001",
+  "idx": 1,
+  "group": "item_desc",
+  "jp": "少しだけＨＰが回復する水{nl}体力が減った時に使おう",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*001,元気水*/"
+ },
+ {
+  "id": "mid_item_002",
+  "idx": 2,
+  "group": "item_desc",
+  "jp": "かなりＨＰが回復する水{nl}体力が大きく減った時に使おう",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*002,超元気水*/"
+ },
+ {
+  "id": "mid_item_003",
+  "idx": 3,
+  "group": "item_desc",
+  "jp": "完全にＨＰが回復する水{nl}体力がすごく少ない時に使おう",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*003,超元気水スーパー*/"
+ },
+ {
+  "id": "mid_item_004",
+  "idx": 4,
+  "group": "item_desc",
+  "jp": "体の中の毒を消し去る水{nl}毒を受けている時に使おう",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*004,毒消しの薬*/"
+ },
+ {
+  "id": "mid_item_005",
+  "idx": 5,
+  "group": "item_desc",
+  "jp": "完全に眠気をなくす水{nl}戦闘で眠ってしまったら使おう",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*005,眠気覚ましの薬*/"
+ },
+ {
+  "id": "mid_item_006",
+  "idx": 6,
+  "group": "item_desc",
+  "jp": "石の状態から元に戻す水{nl}石化したら使おう",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*006,やわらかくなる薬*/"
+ },
+ {
+  "id": "mid_item_007",
+  "idx": 7,
+  "group": "item_desc",
+  "jp": "毒、眠り、石化を完全に治す水{nl}ステータス異常の時に使おう",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*007,神秘の水*/"
+ },
+ {
+  "id": "mid_item_008",
+  "idx": 8,
+  "group": "item_desc",
+  "jp": "ＨＰの最大値を上げる水{nl}弱点の強化などに使おう",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*008,長寿の霊水*/"
+ },
+ {
+  "id": "mid_item_009",
+  "idx": 9,
+  "group": "item_desc",
+  "jp": "コウゲキの最大値を上げる水{nl}弱点の強化などに使おう",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*009,増強の霊水*/"
+ },
+ {
+  "id": "mid_item_010",
+  "idx": 10,
+  "group": "item_desc",
+  "jp": "シュビの最大値を上げる水{nl}弱点の強化などに使おう",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*010,守護の霊水*/"
+ },
+ {
+  "id": "mid_item_011",
+  "idx": 11,
+  "group": "item_desc",
+  "jp": "スバヤサの最大値を上げる水{nl}弱点の強化などに使おう",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*011,速動の霊水*/"
+ },
+ {
+  "id": "mid_item_012",
+  "idx": 12,
+  "group": "item_desc",
+  "jp": "マリョクの最大値を上げる水{nl}弱点の強化などに使おう",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*012,魔法の霊水*/"
+ },
+ {
+  "id": "mid_item_013",
+  "idx": 13,
+  "group": "item_desc",
+  "jp": "一瞬で町へ戻る事ができる{nl}ボス攻略後などに使おう",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*013,スカラベ*/"
+ },
+ {
+  "id": "mid_item_014",
+  "idx": 14,
+  "group": "item_desc",
+  "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*014,謎の紋章*/"
+ },
+ {
+  "id": "mid_item_015",
+  "idx": 15,
+  "group": "item_desc",
+  "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*015,謎の紋章*/"
+ },
+ {
+  "id": "mid_item_016",
+  "idx": 16,
+  "group": "item_desc",
+  "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*016,謎の紋章*/"
+ },
+ {
+  "id": "mid_item_017",
+  "idx": 17,
+  "group": "item_desc",
+  "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*017,謎の紋章*/"
+ },
+ {
+  "id": "mid_item_018",
+  "idx": 18,
+  "group": "item_desc",
+  "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*018,謎の紋章*/"
+ },
+ {
+  "id": "mid_item_019",
+  "idx": 19,
+  "group": "item_desc",
+  "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*019,謎の紋章*/"
+ },
+ {
+  "id": "mid_item_020",
+  "idx": 20,
+  "group": "item_desc",
+  "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*020,謎の紋章*/"
+ },
+ {
+  "id": "mid_item_021",
+  "idx": 21,
+  "group": "item_desc",
+  "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*021,謎の紋章*/"
+ },
+ {
+  "id": "mid_item_022",
+  "idx": 22,
+  "group": "item_desc",
+  "jp": "淡い青の光を放つキレイな指輪{nl}おこづかいの足しになる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*022,青く光る指輪*/"
+ },
+ {
+  "id": "mid_item_023",
+  "idx": 23,
+  "group": "item_desc",
+  "jp": "うすい輝きを放つキレイな指輪{nl}おこづかいの足しになる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*023,白く光る指輪*/"
+ },
+ {
+  "id": "mid_item_024",
+  "idx": 24,
+  "group": "item_desc",
+  "jp": "まばゆい光を放つ神々しい指輪{nl}おこづかいの足しになる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*024,神秘の指輪*/"
+ },
+ {
+  "id": "mid_item_025",
+  "idx": 25,
+  "group": "item_desc",
+  "jp": "傷がつき、変形し、サビている指輪{nl}価値はあまりない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*025,変な指輪*/"
+ },
+ {
+  "id": "mid_item_026",
+  "idx": 26,
+  "group": "item_desc",
+  "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*026,謎の紋章*/"
+ },
+ {
+  "id": "mid_item_027",
+  "idx": 27,
+  "group": "item_desc",
+  "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*027,謎の紋章*/"
+ },
+ {
+  "id": "mid_item_028",
+  "idx": 28,
+  "group": "item_desc",
+  "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*028,謎の紋章*/"
+ },
+ {
+  "id": "mid_item_029",
+  "idx": 29,
+  "group": "item_desc",
+  "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*029,謎の紋章*/"
+ },
+ {
+  "id": "mid_item_030",
+  "idx": 30,
+  "group": "item_desc",
+  "jp": "効果がわからない紋章{nl}何が出るかは使ってからのお楽しみ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*030,修行の心得*/"
+ },
+ {
+  "id": "mid_item_031",
+  "idx": 31,
+  "group": "item_desc",
+  "jp": "モンコン技を覚えさせる紋章{nl}紋章には聖なる紋様が刻まれてる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*031,聖の紋章*/"
+ },
+ {
+  "id": "mid_item_032",
+  "idx": 32,
+  "group": "item_desc",
+  "jp": "モンコン技を覚えさせる紋章{nl}紋章には死の紋様が刻まれてる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*032,死の紋章*/"
+ },
+ {
+  "id": "mid_item_033",
+  "idx": 33,
+  "group": "item_desc",
+  "jp": "モンコン技を覚えさせる紋章{nl}紋章には瞬を表す紋様が刻まれてる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*033,瞬の紋章*/"
+ },
+ {
+  "id": "mid_item_034",
+  "idx": 34,
+  "group": "item_desc",
+  "jp": "モンコン技を覚えさせる紋章{nl}紋章には天を表す紋様が刻まれてる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*034,天の紋章*/"
+ },
+ {
+  "id": "mid_item_035",
+  "idx": 35,
+  "group": "item_desc",
+  "jp": "モンコン技を覚えさせる紋章{nl}紋章には邪なる紋様が刻まれてる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*035,邪の紋章*/"
+ },
+ {
+  "id": "mid_item_036",
+  "idx": 36,
+  "group": "item_desc",
+  "jp": "モンコン技を覚えさせる紋章{nl}紋章には炎が描かれてる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*036,紅蓮の紋章*/"
+ },
+ {
+  "id": "mid_item_037",
+  "idx": 37,
+  "group": "item_desc",
+  "jp": "モンコン技を覚えさせる紋章{nl}紋章には氷が描かれてる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*037,極寒の紋章*/"
+ },
+ {
+  "id": "mid_item_038",
+  "idx": 38,
+  "group": "item_desc",
+  "jp": "モンコン技を覚えさせる紋章{nl}紋章には光が描かれてる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*038,天光の紋章*/"
+ },
+ {
+  "id": "mid_item_039",
+  "idx": 39,
+  "group": "item_desc",
+  "jp": "モンコン技を覚えさせる紋章{nl}紋章には地が描かれてる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*039,大地の紋章*/"
+ },
+ {
+  "id": "mid_item_040",
+  "idx": 40,
+  "group": "item_desc",
+  "jp": "モンコン技を覚えさせる紋章{nl}紋章には風が描かれてる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*040,風牙の紋章*/"
+ },
+ {
+  "id": "mid_item_041",
+  "idx": 41,
+  "group": "item_desc",
+  "jp": "モンコン技を覚えさせる紋章{nl}紋章には水が描かれてる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*041,水神の紋章*/"
+ },
+ {
+  "id": "mid_item_042",
+  "idx": 42,
+  "group": "item_desc",
+  "jp": "モンコン技を覚えさせる紋章{nl}紋章には無を司る紋様が刻まれてる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*042,無の紋章*/"
+ },
+ {
+  "id": "mid_item_043",
+  "idx": 43,
+  "group": "item_desc",
+  "jp": "モンコン技を覚えさせる紋章{nl}紋章には真を表す文字が刻まれてる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*043,真の紋章*/"
+ },
+ {
+  "id": "mid_item_044",
+  "idx": 44,
+  "group": "item_desc",
+  "jp": "モンコン技を覚えさせる紋章{nl}紋章には空のイメージが描かれてる",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*044,空の紋章*/"
+ },
+ {
+  "id": "mid_item_045",
+  "idx": 45,
+  "group": "item_desc",
+  "jp": "特定モンスターを進化させる水{nl}レベルが２０以上ないと使えない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*045,赤い薬*/"
+ },
+ {
+  "id": "mid_item_046",
+  "idx": 46,
+  "group": "item_desc",
+  "jp": "特定モンスターを進化させる水{nl}レベルが２０以上ないと使えない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*046,青い薬*/"
+ },
+ {
+  "id": "mid_item_047",
+  "idx": 47,
+  "group": "item_desc",
+  "jp": "特定モンスターを進化させる水{nl}レベルが２０以上ないと使えない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*047,白い薬*/"
+ },
+ {
+  "id": "mid_item_048",
+  "idx": 48,
+  "group": "item_desc",
+  "jp": "性別を変えるといわれる木の実{nl}レベルが２０以上ないと使えない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*048,禁断の実*/"
+ },
+ {
+  "id": "mid_item_049",
+  "idx": 49,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる葉{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*049,虫食いの葉*/"
+ },
+ {
+  "id": "mid_item_050",
+  "idx": 50,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる葉{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*050,青き葉*/"
+ },
+ {
+  "id": "mid_item_051",
+  "idx": 51,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる葉{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*051,理想的な葉*/"
+ },
+ {
+  "id": "mid_item_052",
+  "idx": 52,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる葉{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*52,厄介な葉*/"
+ },
+ {
+  "id": "mid_item_053",
+  "idx": 53,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる葉{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*53,スジ付きの葉*/"
+ },
+ {
+  "id": "mid_item_054",
+  "idx": 54,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる葉{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*54,みずみずしい葉*/"
+ },
+ {
+  "id": "mid_item_055",
+  "idx": 55,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる実{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*055,木の実のカケラ*/"
+ },
+ {
+  "id": "mid_item_056",
+  "idx": 56,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる実{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*056,赤い木の実*/"
+ },
+ {
+  "id": "mid_item_057",
+  "idx": 57,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる実{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*057,輝く木の実*/"
+ },
+ {
+  "id": "mid_item_058",
+  "idx": 58,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる実{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*058,ミニミニナッツ*/"
+ },
+ {
+  "id": "mid_item_059",
+  "idx": 59,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる実{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t\t/*059,ナッツ*/"
+ },
+ {
+  "id": "mid_item_060",
+  "idx": 60,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる実{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*060,ビッグナッツ*/"
+ },
+ {
+  "id": "mid_item_061",
+  "idx": 61,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる肉{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*061,食べかけの肉*/"
+ },
+ {
+  "id": "mid_item_062",
+  "idx": 62,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる肉{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*062,人気の肉*/"
+ },
+ {
+  "id": "mid_item_063",
+  "idx": 63,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる肉{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*063,黄金色の肉*/"
+ },
+ {
+  "id": "mid_item_064",
+  "idx": 64,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる肉{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*064,くさい肉*/"
+ },
+ {
+  "id": "mid_item_065",
+  "idx": 65,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる肉{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*065,肉*/"
+ },
+ {
+  "id": "mid_item_066",
+  "idx": 66,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる肉{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*066,すばらしい肉*/"
+ },
+ {
+  "id": "mid_item_067",
+  "idx": 67,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる魚{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*067,雑魚*/"
+ },
+ {
+  "id": "mid_item_068",
+  "idx": 68,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる魚{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*068,魚*/"
+ },
+ {
+  "id": "mid_item_069",
+  "idx": 69,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる魚{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*069,おおきい魚*/"
+ },
+ {
+  "id": "mid_item_070",
+  "idx": 70,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる魚{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*070,くさった魚*/"
+ },
+ {
+  "id": "mid_item_071",
+  "idx": 71,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる魚{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*071,生きた魚*/"
+ },
+ {
+  "id": "mid_item_072",
+  "idx": 72,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる魚{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*072,うまい魚*/"
+ },
+ {
+  "id": "mid_item_073",
+  "idx": 73,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる果物{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*073,におう果物*/"
+ },
+ {
+  "id": "mid_item_074",
+  "idx": 74,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる果物{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*074,うれた果物*/"
+ },
+ {
+  "id": "mid_item_075",
+  "idx": 75,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる果物{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*075,デカイ果物*/"
+ },
+ {
+  "id": "mid_item_076",
+  "idx": 76,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる果物{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*076,きたない果実*/"
+ },
+ {
+  "id": "mid_item_077",
+  "idx": 77,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる果物{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*077,青い果実*/"
+ },
+ {
+  "id": "mid_item_078",
+  "idx": 78,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる果物{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*078,甘い果実*/"
+ },
+ {
+  "id": "mid_item_079",
+  "idx": 79,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる虫{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*079,ヘナヘナ虫*/"
+ },
+ {
+  "id": "mid_item_080",
+  "idx": 80,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる虫{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*080,クルクル虫*/"
+ },
+ {
+  "id": "mid_item_081",
+  "idx": 81,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる虫{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*081,シャキシャキ虫*/"
+ },
+ {
+  "id": "mid_item_082",
+  "idx": 82,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる虫{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*082,ゴキゴキ虫*/"
+ },
+ {
+  "id": "mid_item_083",
+  "idx": 83,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる虫{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*083,カナカナ虫*/"
+ },
+ {
+  "id": "mid_item_084",
+  "idx": 84,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる虫{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*084,カブカブ虫*/"
+ },
+ {
+  "id": "mid_item_085",
+  "idx": 85,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる骨{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*085,ミニボーン*/"
+ },
+ {
+  "id": "mid_item_086",
+  "idx": 86,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる骨{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t\t/*086,ボンボンボーン*/"
+ },
+ {
+  "id": "mid_item_087",
+  "idx": 87,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる骨{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*087,デリシャスボーン*/"
+ },
+ {
+  "id": "mid_item_088",
+  "idx": 88,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる骨{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*088,呪いの骨*/"
+ },
+ {
+  "id": "mid_item_089",
+  "idx": 89,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる骨{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*089,骨*/"
+ },
+ {
+  "id": "mid_item_090",
+  "idx": 90,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる骨{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*090,かがやく骨*/"
+ },
+ {
+  "id": "mid_item_091",
+  "idx": 91,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる金属{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t/*091,鉛のコイン*/"
+ },
+ {
+  "id": "mid_item_092",
+  "idx": 92,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる金属{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*092,鋼のコイン*/"
+ },
+ {
+  "id": "mid_item_093",
+  "idx": 93,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる金属{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t/*093,白銀のコイン*/"
+ },
+ {
+  "id": "mid_item_094",
+  "idx": 94,
+  "group": "item_desc",
+  "jp": "少しお腹をふくれさせる金属{nl}好物なら仲間に出来るかもしれない",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t/*094,不幸のコイン*/"
+ },
+ {
+  "id": "mid_item_095",
+  "idx": 95,
+  "group": "item_desc",
+  "jp": "かなりお腹をふくれさせる金属{nl}好物なら仲間に出来る可能性は半々",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*095,運命のコイン*/"
+ },
+ {
+  "id": "mid_item_096",
+  "idx": 96,
+  "group": "item_desc",
+  "jp": "すごくお腹をふくれさせる金属{nl}好物なら仲間に出来る可能性は大",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ";\t\t\t\t/*096,幸福のコイン*/"
+ }
+]
