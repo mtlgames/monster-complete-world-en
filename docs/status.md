@@ -8,7 +8,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   the build. `tools/translation_done.py` checks all of it; the story verdicts it reads are in `work/` (not in git).
   Phases 0-5: setup, recon, debug warps, identity build, extraction, English text engine.
 - **Next:** phase 7: `romdiff.py`-style check that nothing outside the allowed files and ranges changes (the movies now
-  change too), `docs/polish.md` ticked, then phase 8. A text change re-opens its story chapter:
+  change too), the 61 Minors in `docs/polish.md` applied or waived (one shows on screen: `exe_000be8`, the 29-30 row of
+  the birthday picker, doesn't line up in 30-day months), then phase 8. A text change re-opens its story chapter:
   `batches.py chapters`, `qa_gate.py init`, `tools/review.py story`, `qa_gate.py verdict`.
 - **Open bugs:** none known.
 - **Shortcuts to replace:** `warp.lua` VIEW_TEXT cuts to the length of the original line; `build.py --set ID=TEXT` has no limit.

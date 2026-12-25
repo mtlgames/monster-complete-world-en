@@ -40,7 +40,7 @@ def main(argv):
     print("graphics: " + ("every row redrawn or ruled" if not bad else "\n  ".join([f"{len(bad)} problems", *bad])), flush=True)
     runs = [["tools/batches.py", "check"], ["tools/widths.py"]]
     if "--no-story" not in argv:
-        runs.append([str(SKILL / "scripts/qa_gate.py"), "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts"])
+        runs.append([f"{SKILL}/scripts/qa_gate.py", "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts"])
     failed = [r for r in runs if subprocess.run([sys.executable, "-X", "utf8", *r], cwd=ROOT).returncode]
     for r in failed:
         print("FAILED:", " ".join(r))
