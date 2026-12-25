@@ -33,7 +33,3 @@ def test_game_rules():
     assert batches.problems(price, "{hero}, {item}{nl}for {var_s}.", []) == ["{hero}さん -> {hero}-san"]
     assert any("control" in p for p in batches.problems(price, "{hero}-san, {item} #1 {var_s}.", []))
     assert any("px" in p for p in batches.problems(price, "{hero}-san, {item} for {var_s}" + "!" * 40, []))
-
-
-def test_shipped_english_passes():
-    assert batches.main(["check"]) == 0

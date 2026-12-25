@@ -6,7 +6,6 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
-import build  # noqa: E402
 import gfx  # noqa: E402
 from skill import SCRIPTS  # noqa: E402
 
@@ -14,8 +13,7 @@ sys.path.append(SCRIPTS)
 import rectcover  # noqa: E402
 
 
-def test_labels_redraw_only_their_rects():
-    tree, _ = build.extract()
+def test_labels_redraw_only_their_rects(tree):
     files = {}
     for name, places, rows in gfx.load():
         for f, at in places[:1]:
@@ -29,9 +27,8 @@ def test_labels_redraw_only_their_rects():
             assert not changed.any(), f"{name}: {np.argwhere(changed)[:3]} outside every rect"
 
 
-def test_rects_cover_the_whole_original_text():
+def test_rects_cover_the_whole_original_text(tree):
     """Text that touches the artwork around it can't be told from it: spill() says so, and those are checked by eye."""
-    tree, _ = build.extract()
     short = []
     for name, places, rows in gfx.load():
         f, at = places[0]
@@ -43,10 +40,9 @@ def test_rects_cover_the_whole_original_text():
     assert not short, "\n".join(short)
 
 
-def test_copies_are_the_same_texture():
+def test_copies_are_the_same_texture(tree):
     """One list of rects serves every copy, so the copies must hold the same letters there (cups differ elsewhere)."""
     files = {}
-    tree, _ = build.extract()
     for name, places, rows in gfx.load():
         if len(places) == 1 or name in ("1178_arena_sign", "1260_cups"):  # four seasons; the glow differs by dither
             continue

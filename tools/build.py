@@ -117,6 +117,8 @@ def main(argv=None):
         if not args.marker:
             movie.apply(tree)
         exe = insert.apply(tree, text)
+        (args.work / "writes.txt").write_text(  # for romdiff --writes (tools/insert_check.py)
+            "".join(f"{off:x} {orig.hex()} {new.hex()}\n" for (off, new), orig in exe.writes.items()))
         if args.marker:
             # for tools/boxlog.py: number -> string id, stand-in name -> the bytes it stands for
             (ROOT / "work/marker.json").write_text(json.dumps(

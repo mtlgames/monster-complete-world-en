@@ -5,6 +5,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 8. QA in the emulator (not started). Last build: `build/monster-complete-world_en.cue`, cold-boot smoke ok (2026-12-26), all 32 debug scenes reached and looked at (2026-12-25, before the review fixes).
 - **Phase 7 done:** `tools/insert_check.py` (build, tests, lint, no writes outside allowed disc ranges, polish
   ticked). Polish Minors applied; second-round story Minors waived, one Important overruled (see the verdict).
+  The phase 7 review's 3 Important findings are fixed (lint in the check; tests unpack their own disc and insert the
+  shipped English; `romdiff` checks logged EXE writes, narrow name fields, movie sub-headers/audio, asm hooks). Its 4
+  Minors are open (`../.harness/reviews/monster-complete-world-en-phase7.md`). Not checked: movie frames without text
+  being byte-identical.
   Phase 8 must look at the birthday picker's 29-30 row (`exe_000be8`, not seen in game since the change).
 - **Phase 6 review:** its 4 Important findings are fixed (OP3's subtitle and title times, the label rects that left Japanese pixels, Karasumaru's
   full name); its Minors are in `docs/polish.md`.

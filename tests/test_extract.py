@@ -8,20 +8,11 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
-import build  # noqa: E402
 import extract  # noqa: E402
 import mcw  # noqa: E402
 import mcw_text  # noqa: E402
 
-TREE = ROOT / "work/disc/tree"
 SCRIPT_DIR = ROOT / "script"
-
-
-@pytest.fixture(scope="module")
-def tree():
-    if not TREE.exists():
-        build.extract()
-    return TREE
 
 
 @pytest.fixture(scope="module")
@@ -66,8 +57,8 @@ def test_eve_block_roundtrip_all_1501(tree, table):
     assert str_count == 6656
 
 
-def test_eve_jump_relocation():
-    eve = (TREE / "IV_DAT.EVE").read_bytes()
+def test_eve_jump_relocation(tree):
+    eve = (tree / "IV_DAT.EVE").read_bytes()
     # Block 41 has opcode 0x0010 (choice) with 3 intra-block jump offsets.
     blk = eve[41 * mcw_text.EVE_BLOCK_SIZE:42 * mcw_text.EVE_BLOCK_SIZE]
     parsed = mcw_text.parse_eve_block(blk)
@@ -166,7 +157,8 @@ def test_script_files_match_extraction(extracted, table):
             table.encode(a["jp"])
 
 
-def test_dump_does_not_clobber_existing(tmp_path, monkeypatch):
+def test_dump_does_not_clobber_existing(tree, tmp_path, monkeypatch):
+    monkeypatch.setattr(extract, "TREE", tree)
     monkeypatch.setattr(extract, "SCRIPT_DIR", tmp_path)
     sentinel = tmp_path / "exe_rodata.json"
     sentinel.write_text('[{"id": "exe_0008d0", "en": "DO NOT CLOBBER"}]\n', encoding="utf-8")

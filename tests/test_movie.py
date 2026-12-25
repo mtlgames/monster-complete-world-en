@@ -7,26 +7,24 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import bs3  # noqa: E402
-import build  # noqa: E402
 import movie  # noqa: E402
 
 
-def frames(name, picks):
-    tree, _ = build.extract()
+def frames(tree, name, picks):
     data = (Path(tree) / "MOV" / f"{name}.STR").read_bytes()
     where = movie.video(data)
     order = sorted(where)
     return [movie.frame_bytes(data, where[order[t]]) for t in picks]
 
 
-def test_frame_roundtrip():
-    for data in frames("OP2", (175, 820)) + frames("ED", (552,)):
+def test_frame_roundtrip(tree):
+    for data in frames(tree, "OP2", (175, 820)) + frames(tree, "ED", (552,)):
         new = bs3.Frame(data).pack()
         assert new == data[:len(new)] and not any(data[len(new):])
 
 
-def test_paint_changes_only_its_blocks():
-    data, = frames("OP2", (175,))
+def test_paint_changes_only_its_blocks(tree):
+    data, = frames(tree, "OP2", (175,))
     f = bs3.Frame(data)
     before = f.rgb().astype(int)
     mask = np.zeros((240, 320), bool)

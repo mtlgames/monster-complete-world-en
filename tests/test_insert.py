@@ -10,13 +10,15 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import boxlog  # noqa: E402
+import build  # noqa: E402
 import copies  # noqa: E402
 import fonts  # noqa: E402
 import insert  # noqa: E402
+import insert_check  # noqa: E402
 import marker  # noqa: E402
+import mcw  # noqa: E402
 import mcw_text  # noqa: E402
 
-TREE = ROOT / "work/disc/tree"
 TORTURE = "".join(map(chr, range(0x20, 0x7F))).replace("#", "") + "  two  spaces"
 
 
@@ -25,18 +27,80 @@ def table():
     return mcw_text.load_table()
 
 
-@pytest.fixture(scope="module")
-def built(tmp_path_factory):
-    """A tree with the marker text in: (Exe, tree, {id: text})"""
-    if not (TREE / "SLPS_018.70").is_file():
-        pytest.skip("no unpacked disc in work/disc/tree")
-    if not list((ROOT / "tools/armips").rglob("armips*")):
-        pytest.skip("no armips")
-    tree = tmp_path_factory.mktemp("tree")
+@pytest.fixture(scope="module", params=("marker", "english"))
+def built(request, tree, tmp_path_factory):
+    """A tree with the marker text or the shipped English in: (Exe, tree, {id: text})"""
+    out = tmp_path_factory.mktemp("tree")
     for name in ("SLPS_018.70", "IV_DAT.EVE", "M_ID.DAT", "M_MONS.DAT", "SBAT_CHR.DAT"):
-        shutil.copyfile(TREE / name, tree / name)
-    text, _ = marker.build()
-    return insert.apply(tree, text), tree, text
+        shutil.copyfile(tree / name, out / name)
+    text = marker.build()[0] if request.param == "marker" else build.english()
+    return insert.apply(out, text), out, text
+
+
+def test_every_string_is_written(built, table):
+    """Every table of the script lands in the disc's files, and no reader of an EXE string is left on the old one."""
+    exe, out, text = built
+    script, seen = insert.load_script(), 0
+    for name in ("exe_rodata.json", "exe_sdata.json"):
+        for e in script[name]:
+            if e["id"] not in text:
+                continue
+            want, other = insert.encode(text[e["id"]], table), insert.OTHER_USE.get(e["id"], {})
+            for hi, lo in ((int(a, 16), int(b, 16)) for a, b in e["lui_refs"]):
+                if hi in other:
+                    continue
+                high, low = exe.word(hi) & 0xFFFF, exe.word(lo)
+                addr = high << 16 | low & 0xFFFF if low >> 26 == 0x0D else (high << 16) + copies.s16(low & 0xFFFF)
+                assert cstr(exe, addr) == want, (e["id"], hex(lo))
+            if not (e["ptrs"] or e["lui_refs"]):
+                assert cstr(exe, insert.EXE_BASE + int(e["off"], 16)) == want, e["id"]
+            seen += 1
+    for e in script["exe_tables.json"]:
+        if e["id"] in text:
+            off = int(e["off"], 16)
+            field = bytes(exe.data[off:off + e["max"]]).rstrip(b"\0")
+            assert boxlog.expand(field, list(exe.refs)) == insert.encode(text[e["id"]], table), e["id"]
+            seen += 1
+    eve = (out / "IV_DAT.EVE").read_bytes()
+    size, blocks = mcw_text.EVE_BLOCK_SIZE, {}
+    for name in script:
+        for e in script[name] if name.startswith("eve_") else ():
+            if e["id"] in text:
+                b = e["block"]
+                if b not in blocks:
+                    ops = mcw_text.parse_eve_block(eve[b * size:(b + 1) * size])["ops"]
+                    blocks[b] = {(i, j): s[1] for i, op in enumerate(ops) for j, s in enumerate(op.get("strs", ()))}
+                assert blocks[b][e["op_idx"], e["sub_idx"]] == insert.encode(text[e["id"]], table), e["id"]
+                seen += 1
+    files = {n: dict(mcw.unpack((out / n).read_bytes())[0]) for n in ("M_ID.DAT", "M_MONS.DAT", "SBAT_CHR.DAT")}
+    for name, file, ident, parse in (("mid_items.json", "M_ID.DAT", 900, mcw_text.parse_desc_csv),
+                                     ("mmons_desc.json", "M_MONS.DAT", 300, mcw_text.parse_desc_csv),
+                                     ("sbat_quotes.json", "SBAT_CHR.DAT", None, mcw_text.parse_quote_csv)):
+        for e in script[name]:
+            if e["id"] in text:
+                raw = parse(files[file][ident or e["entry"]])["records"][e["idx"]]["raw"]
+                assert boxlog.expand(raw, list(exe.refs)) == insert.encode(text[e["id"]], table, True), e["id"]
+                seen += 1
+    for e in script["mid_maps.json"]:
+        if e["id"] in text:
+            field = files["M_ID.DAT"][e["entry"]][4:4 + e["max"]].rstrip(b"\0")
+            assert boxlog.expand(field, list(exe.refs)) == insert.encode(text[e["id"]], table), e["id"]
+            seen += 1
+    title = script["mc_title.json"][0]
+    if title["id"] in text:
+        want = insert.wide(text[title["id"]])
+        assert files["SBAT_CHR.DAT"][title["entry"]][4:4 + len(want)] == want
+        seen += 1
+    assert seen == len(text)
+
+
+def test_swallowed_branch():
+    code = bytearray(32)
+    struct.pack_into("<I", code, 0, 0x10000004)  # b 0x14
+    hook = list(range(16, 24))
+    assert insert_check.swallowed(bytes(code), hook, (0, 32)) == [(0, 20)]
+    struct.pack_into("<I", code, 0, 0x10000003)  # b 0x10, the hook's first instruction
+    assert insert_check.swallowed(bytes(code), hook, (0, 32)) == []
 
 
 def test_encode(table):
@@ -48,11 +112,8 @@ def test_encode(table):
             insert.encode(bad, table, csv)
 
 
-def test_every_literal_copy_is_known():
-    exe = (TREE / "SLPS_018.70")
-    if not exe.is_file():
-        pytest.skip("no unpacked disc in work/disc/tree")
-    exe = exe.read_bytes()
+def test_every_literal_copy_is_known(tree):
+    exe = (tree / "SLPS_018.70").read_bytes()
     targets, good, bad = copies.jump_targets(exe), 0, set()
     for name in ("exe_rodata.json", "exe_sdata.json"):
         for e in json.loads((ROOT / "script" / name).read_text(encoding="utf-8")):
@@ -136,9 +197,9 @@ def test_engine_measures_like_the_tools(built, table):
 
 def test_only_the_expected_code_changes(built):
     """In the code, text only changes the instructions that load or copy a string; the rest is the engine's hooks."""
-    exe, tree, _ = built
-    shutil.copyfile(TREE / "SLPS_018.70", tree / "bare")
-    bare = insert.Exe(exe.original, tree / "bare")
+    exe, out, _ = built
+    (out / "bare").write_bytes(exe.original)
+    bare = insert.Exe(exe.original, out / "bare")
     assert bare.layout_strlen() == 113  # of 118; the others are string and memory code
     allowed = set()
     for name in ("exe_rodata.json", "exe_sdata.json"):

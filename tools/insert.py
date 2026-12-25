@@ -111,18 +111,28 @@ class Exe:
         self.at, self.stubs = self.sym["free_end"], {}
         self.targets = copies.jump_targets(original)
         self.pool, self.refs = {}, {}
+        self.writes, self.table = {}, mcw_text.load_table()  # writes: {(offset, new): what the dump must hold there}
 
         # text styles 2 and 3 take the ink colour from a 16x16 table per cell, with the outline's colour outside a 13 px
         # character and a left-to-right gradient. English letters cross cells: one colour per row, all the way
         for table in INK_TABLES:
             for row in range(1, 12):
                 at = table - EXE_BASE + row * 16
-                self.data[at:at + 16] = bytes([self.data[at + 7]]) * 16
+                self.put(at, bytes([self.data[at + 7]]) * 16)
 
-    def word(self, off, value=None):
+    def put(self, off, new, orig=None):
+        """Every write to the EXE goes through here, so romdiff can check it (tools/insert_check.py)."""
+        self.writes[off, bytes(new)] = orig or self.original[off:off + len(new)]
+        self.data[off:off + len(new)] = new
+
+    def held(self, off, jp, n):
+        """The n bytes the dump must hold at off for a write over the string jp."""
+        return (self.table.encode(jp) + b"\0" + self.original[off:off + n][len(self.table.encode(jp)) + 1:])[:n]
+
+    def word(self, off, value=None, orig=None):
         if value is None:
             return struct.unpack_from("<I", self.data, off)[0]
-        struct.pack_into("<I", self.data, off, value)
+        self.put(off, struct.pack("<I", value), orig and struct.pack("<I", orig))
 
     def alloc(self, blob, align=1):
         self.at = (self.at + align - 1) // align * align
@@ -130,7 +140,7 @@ class Exe:
         self.at += len(blob)
         if self.at > FREE_END:
             raise SystemExit(f"text pool full: {self.at - FREE_END} bytes over")
-        self.data[addr - EXE_BASE:self.at - EXE_BASE] = blob
+        self.put(addr - EXE_BASE, blob)
         return addr
 
     def name(self, raw, limit):
@@ -155,7 +165,7 @@ class Exe:
         n = 0
         for off in range(UI_CODE[0] - EXE_BASE, UI_CODE[1] - EXE_BASE, 4):
             if self.word(off) == jal(STRLEN):
-                self.word(off, jal(self.sym["vlen"]))
+                self.word(off, jal(self.sym["vlen"]), jal(STRLEN))
                 n += 1
         return n
 
@@ -188,7 +198,7 @@ class Exe:
                     why = copies.check(self.original, c, len(old), self.targets)
                     assert not why, f"{e['id']}: fixed-length copy at {site:#x}: {why}"
                     self.unroll(c)
-                self.point(self.alloc(other + b"\0"), [] if pair else [site], [pair] if pair else [])
+                self.point(self.alloc(other + b"\0"), [] if pair else [site], [pair] if pair else [], off)
         if e["id"] in OTHER_USE and not (sites or ptrs or e["gp_refs"]):
             return  # every use has its own text
         found = []
@@ -205,16 +215,16 @@ class Exe:
             if len(raw) > len(old):
                 raise ValueError(f"{e['id']}: {len(raw)} bytes, only {len(old)} fit (string can't move)")
             # the game copies a fixed count: keep the length, NULs after the text
-            self.data[off:off + len(old)] = raw.ljust(len(old), b"\0")
+            self.put(off, raw.ljust(len(old), b"\0"), self.held(off, e["jp"], len(old)))
             return
         for c in found:
             self.unroll(c)
         if len(raw) <= e["max"]:
-            self.data[off:off + e["max"] + 1] = raw.ljust(e["max"] + 1, b"\0")
+            self.put(off, raw.ljust(e["max"] + 1, b"\0"), self.held(off, e["jp"], e["max"] + 1))
             return
         if raw not in self.pool:
             self.pool[raw] = self.alloc(raw + b"\0")
-        self.point(self.pool[raw], ptrs, sites)
+        self.point(self.pool[raw], ptrs, sites, off)
 
     def unroll(self, c):
         """A fixed-length inline copy becomes a call that copies up to the NUL."""
@@ -223,9 +233,9 @@ class Exe:
         for o in rest:
             self.word(o, 0)
 
-    def point(self, addr, ptrs, sites):
+    def point(self, addr, ptrs, sites, was):
         for p in ptrs:
-            self.word(p, addr)
+            self.word(p, addr, EXE_BASE + was)
         for hi, lo in sites:
             ori = dec(self.word(lo))[0] == 0x0D
             high = addr >> 16 if ori else (addr + 0x8000) >> 16
@@ -272,7 +282,7 @@ def apply(tree, text, script=None):
         raw = attempt(raw_of, e)
         if raw is not None:
             off = int(e["off"], 16)
-            exe.data[off:off + e["max"]] = exe.name(raw, e["max"])
+            exe.put(off, exe.name(raw, e["max"]), exe.held(off, e["jp"], e["max"]))
 
     eve_path = tree / "IV_DAT.EVE"
     eve = bytearray(eve_path.read_bytes())

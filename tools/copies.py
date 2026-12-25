@@ -126,15 +126,18 @@ def find(exe, src, lo_site):
 
 def jump_targets(exe):
     """File offsets every branch and jump in the code can land on."""
-    out = set()
-    for off in range(CODE[0], CODE[1], 4):
-        w = struct.unpack_from("<I", exe, off)[0]
-        op, _, _, _, _, imm = dec(w)
-        if op in (2, 3):
-            out.add((((w & 0x3FFFFFF) << 2) | 0x80000000) - EXE_BASE)
-        elif op in (1, 4, 5, 6, 7):
-            out.add(off + 4 + imm * 4)
-    return out
+    return {target(exe, off) for off in range(CODE[0], CODE[1], 4)} - {None}
+
+
+def target(exe, off):
+    """File offset the branch or jump at off lands on; None for any other instruction."""
+    w = struct.unpack_from("<I", exe, off)[0]
+    op, _, _, _, _, imm = dec(w)
+    if op in (2, 3):
+        return (((w & 0x3FFFFFF) << 2) | 0x80000000) - EXE_BASE
+    if op in (1, 4, 5, 6, 7):
+        return off + 4 + imm * 4
+    return None
 
 
 def check(exe, c, strlen, targets):

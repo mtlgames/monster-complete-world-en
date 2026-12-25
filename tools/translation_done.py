@@ -1,6 +1,6 @@
 """translation_done.py: phase 6's done-when in one command. Exits 0 only if all of it holds.
 
-- `batches.py check` and `widths.py`: every line in English, nothing breaks the glossary, every line fits its box
+- `batches.py lint` and `widths.py`: every line in English, nothing breaks the glossary, every line fits its box
 - the story pass: every chapter has an ok/fixed verdict for the text as it is now (`qa_gate.py check`)
 - every row of docs/re/graphics.md is redrawn, or says why it stays Japanese
 
@@ -38,7 +38,7 @@ def main(argv):
     drawn = {n for n, _, rows in gfx.load() if any(r[-1] for r in rows)} | {n for n, cues in movie.load().items() if cues}
     bad = graphics((ROOT / "docs/re/graphics.md").read_text(encoding="utf-8"), drawn)
     print("graphics: " + ("every row redrawn or ruled" if not bad else "\n  ".join([f"{len(bad)} problems", *bad])), flush=True)
-    runs = [["tools/batches.py", "check"], ["tools/widths.py"]]
+    runs = [["tools/batches.py", "lint"], ["tools/widths.py"]]
     if "--no-story" not in argv:
         runs.append([f"{SKILL}/scripts/qa_gate.py", "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts"])
     failed = [r for r in runs if subprocess.run([sys.executable, "-X", "utf8", *r], cwd=ROOT).returncode]

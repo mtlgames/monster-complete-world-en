@@ -64,6 +64,7 @@ LINE_MAX    equ 272         ; last pen position that still draws
     addiu a0,a0,lo(TEXT_BUFFER)
     b    0x80080BCC
     nop
+    .fill 0x80080BCC - 0x80080BAC, 0    ; the old loop's dead tail: it branched back into the lines above
 .org 0x800C1D64             ; ... and the box around a dungeon's name
     lui  a0,hi(MAP_NAME)
     jal  vlen
