@@ -25,7 +25,48 @@ No other `￥`, `＠`, `＾`, or `#` codes appear anywhere in the extracted corp
   (`0xFEE6` B, ending at `0x1117B2`).
 - Draw routine `0x80028ED0` (SJIS -> glyph pointer or control class), index function `0x80029238`, callers
   `0x80023DA0`, `0x80023E0C`, `0x80023E98`.
-- Advance width, box sizes and ASCII support: unknown, phase 5.
+- Every line goes through `text_open` `0x80023BDC`: one 16x16 cell per character, 13 px apart, up to 16 cells per slot
+  (slots `0x801EB684` stride 248, longer lines spill into the next slots). Windows `0x801E780C` stride 100 (10).
+  Screen coordinates are centred (x -160..160).
+
+## English engine (`asm/text.asm`, phase 5)
+
+- Proportional: the hook draws the whole line into a 1bpp bitmap, then cuts it into the game's 13 px cells, so colours,
+  outline and typewriter still work. Text is ASCII (1 byte), Shift-JIS still works (letters and digits take the English
+  glyphs, kana the original ones, kanji a bar). Font: `fonts/en.txt`. Pen limit 272 px per line.
+- Room: code and long text live where the kanji font was (`0x801110CC-0x80120F9A`); nothing else reads that font.
+- Names longer than their fixed field, and the longest CSV descriptions, are stored as `0E lo hi`, a reference into
+  `ref_table`. `tools/insert.py` does this by itself.
+- Inline literals: the compiler copied 546 short strings with fixed-length load/store runs, which cut a longer string.
+  `tools/copies.py` finds them, `insert.py` turns each into a call that copies up to the NUL.
+- Layout code measured text with `strlen` (2 bytes = 13 px): 113 calls and two inlined loops now call `vlen`.
+- Battle bar and command labels use the 8x8 menu font (`small_text` `0x800E8E5C`): ASCII about 6 px each, no `[` `]`.
+- Name entry keeps one character per cell. For the team and for a new monster the field opens empty instead of holding
+  a suggested name (the editor only handles 2-byte letters); leaving it empty gives that name, as in the original.
+- References can reach a save (a monster keeps its species name, the bag keeps item records). Before a second release,
+  keep the order of `ref_table` or old saves show other names. Names of 16 characters or fewer use none.
+
+Rules for the English text (`insert.py` or a test fails on the first three):
+
+- `#` is not allowed: it starts a substitution code. `;` is not allowed in CSV text (item and monster descriptions):
+  the game finds a record by counting them.
+- Keep the Japanese line's number of colour codes: window code subtracts 8 bytes per `{c1}...{c0}` pair.
+- The keyboard and default names (`marker.FIXED`), `mc_title` and `exe_00bf04` stay full-width.
+- "`" draws the name entry's OK key.
+
+## Box sizes
+
+`docs/rooms.tsv`: px and lines each string has where it was seen in the marker build. `tools/widths.py` turns that and
+the Japanese widths into a budget per string, and is the gate. A budget covers one string: where the game glues several
+together (`は{nl}...` after a monster's name) the sum has to be looked at in game (phase 8). Rooms in `rooms.tsv` that
+are smaller than the Japanese width come from such lines, where a long marker name took the space.
+
+### Never drawn
+
+- `battle_quote` (`SBAT_CHR` entries 361-508): none of the 69 disc requests in the EXE asks for these entries
+  (static search of every request's constant and computed ids), and no text of theirs showed in the random runs.
+- `tbl_titles` (`0x80131240`): no code address or pointer leads to the table.
+- `mc_title`: the memory card manager shows it, not the game.
 
 ## Where the text is (all verified by phase 4 extraction + roundtrip tests)
 

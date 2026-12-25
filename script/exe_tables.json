@@ -8,7 +8,7 @@
   "ram": "0x80121298",
   "group": "tbl_quiz_grid",
   "jp": "アイウエオワ　ヲヴン",
-  "en": "",
+  "en": "ＡＢＣＤＥＦＧＨＩＪ",
   "max": 20,
   "status": "todo",
   "notes": "stride=0x15 cap=21"
@@ -22,7 +22,7 @@
   "ram": "0x801212ad",
   "group": "tbl_quiz_grid",
   "jp": "カキクケコガギグゲゴ",
-  "en": "",
+  "en": "ＫＬＭＮＯＰＱＲＳＴ",
   "max": 20,
   "status": "todo",
   "notes": "stride=0x15 cap=21"
@@ -36,7 +36,7 @@
   "ram": "0x801212c2",
   "group": "tbl_quiz_grid",
   "jp": "サシスセソザジズゼゾ",
-  "en": "",
+  "en": "ＵＶＷＸＹＺ　　　　",
   "max": 20,
   "status": "todo",
   "notes": "stride=0x15 cap=21"
@@ -50,7 +50,7 @@
   "ram": "0x801212d7",
   "group": "tbl_quiz_grid",
   "jp": "タチツテトダヂヅデド",
-  "en": "",
+  "en": "ａｂｃｄｅｆｇｈｉｊ",
   "max": 20,
   "status": "todo",
   "notes": "stride=0x15 cap=21"
@@ -64,7 +64,7 @@
   "ram": "0x801212ec",
   "group": "tbl_quiz_grid",
   "jp": "ナニヌネノバビブベボ",
-  "en": "",
+  "en": "ｋｌｍｎｏｐｑｒｓｔ",
   "max": 20,
   "status": "todo",
   "notes": "stride=0x15 cap=21"
@@ -78,7 +78,7 @@
   "ram": "0x80121301",
   "group": "tbl_quiz_grid",
   "jp": "ハヒフヘホパピプペポ",
-  "en": "",
+  "en": "ｕｖｗｘｙｚ　　　　",
   "max": 20,
   "status": "todo",
   "notes": "stride=0x15 cap=21"
@@ -92,7 +92,7 @@
   "ram": "0x80121316",
   "group": "tbl_quiz_grid",
   "jp": "マミムメモァィゥェォ",
-  "en": "",
+  "en": "０１２３４５６７８９",
   "max": 20,
   "status": "todo",
   "notes": "stride=0x15 cap=21"
@@ -106,7 +106,7 @@
   "ram": "0x8012132b",
   "group": "tbl_quiz_grid",
   "jp": "ヤ　ユ　ヨャュョッー",
-  "en": "",
+  "en": "－．，’！？＆・／＋",
   "max": 20,
   "status": "todo",
   "notes": "stride=0x15 cap=21"
@@ -120,7 +120,7 @@
   "ram": "0x80121340",
   "group": "tbl_quiz_grid",
   "jp": "ラリルレロ　　　　終",
-  "en": "",
+  "en": "　　　　　　　　　終",
   "max": 20,
   "status": "todo",
   "notes": "stride=0x15 cap=21"

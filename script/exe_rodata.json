@@ -5,7 +5,7 @@
   "ram": "0x800100d0",
   "group": "exe_rodata",
   "jp": "ブレイク",
-  "en": "",
+  "en": "Ｂｌａｋｅ",
   "max": 11,
   "ptrs": [
    "0xfe97c"
@@ -21,7 +21,7 @@
   "ram": "0x800100dc",
   "group": "exe_rodata",
   "jp": "カラスマル",
-  "en": "",
+  "en": "Ｋａｒａｓｕｍａ",
   "max": 11,
   "ptrs": [
    "0xfe974"
@@ -37,7 +37,7 @@
   "ram": "0x800100e8",
   "group": "exe_rodata",
   "jp": "シフォン",
-  "en": "",
+  "en": "Ｃｈｉｆｆｏｎ",
   "max": 11,
   "ptrs": [
    "0xfe970"
@@ -495,7 +495,7 @@
   "ram": "0x800110c8",
   "group": "exe_rodata",
   "jp": "アイウエオ{nl}カキクケコ{nl}サシスセソ　",
-  "en": "",
+  "en": "ABCDE{nl}KLMNO{nl}UVWXY",
   "max": 43,
   "ptrs": [],
   "lui_refs": [
@@ -514,7 +514,7 @@
   "ram": "0x800110f4",
   "group": "exe_rodata",
   "jp": "タチツテト{nl}ナニヌネノ{nl}ハヒフヘホ",
-  "en": "",
+  "en": "abcde{nl}klmno{nl}uvwxy",
   "max": 39,
   "ptrs": [],
   "lui_refs": [
@@ -533,7 +533,7 @@
   "ram": "0x8001111c",
   "group": "exe_rodata",
   "jp": "マミムメモ{nl}ヤ　ユ　ヨ{nl}ラリルレロ",
-  "en": "",
+  "en": "01234{nl}－．，’！{nl} ",
   "max": 39,
   "ptrs": [],
   "lui_refs": [
@@ -552,7 +552,7 @@
   "ram": "0x80011144",
   "group": "exe_rodata",
   "jp": "ワ　ヲヴン{nl}ガギグゲゴ{nl}ザジズゼゾ",
-  "en": "",
+  "en": "FGHIJ{nl}PQRST{nl}Z",
   "max": 39,
   "ptrs": [],
   "lui_refs": [
@@ -571,7 +571,7 @@
   "ram": "0x8001116c",
   "group": "exe_rodata",
   "jp": "ダヂヅデド{nl}バビブベボ{nl}パピプペポ",
-  "en": "",
+  "en": "fghij{nl}pqrst{nl}z",
   "max": 39,
   "ptrs": [],
   "lui_refs": [
@@ -590,7 +590,7 @@
   "ram": "0x80011194",
   "group": "exe_rodata",
   "jp": "ァィゥェォ{nl}ャュョッー{nl}　　　　終",
-  "en": "",
+  "en": "56789{nl}？＆・／＋{nl}    `",
   "max": 39,
   "ptrs": [],
   "lui_refs": [

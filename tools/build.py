@@ -3,12 +3,15 @@
 Refuses any dump not listed in rom.sha1.
 """
 import argparse
+import json
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 import check_rom
+import insert
+import marker
 
 ROOT = check_rom.ROOT
 SRC_BIN = ROOT / "rom/Monster Complete World (Japan).bin"
@@ -87,12 +90,35 @@ def build(out_bin=OUT, work_dir=WORK, patch=None):
     return repack(layout, out_bin)
 
 
+def english():
+    """{id: English} for every string that has any."""
+    return {e["id"]: e["en"] for entries in insert.load_script().values() for e in entries if e["en"]}
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Build Monster Complete World (EN) disc image.")
     ap.add_argument("--out", type=Path, default=OUT)
     ap.add_argument("--work", type=Path, default=WORK)
+    ap.add_argument("--marker", action="store_true", help="every line replaced by [number] text (build/marker.bin)")
+    ap.add_argument("--set", action="append", default=[], metavar="ID=TEXT", help="override one string")
     args = ap.parse_args(argv)
-    out_bin, _ = build(out_bin=args.out, work_dir=args.work)
+    if args.marker and args.out == OUT:
+        args.out = OUT.with_name("marker.bin")
+
+    def patch(tree):
+        text = english()
+        if args.marker:
+            text, index = marker.build()
+        text.update(s.split("=", 1) for s in args.set)
+        exe = insert.apply(tree, text)
+        if args.marker:
+            # for tools/boxlog.py: number -> string id, stand-in name -> the bytes it stands for
+            (ROOT / "work/marker.json").write_text(json.dumps(
+                {"ids": {n: [i, text[i]] for n, i in index}, "refs": [raw.hex() for raw in exe.refs]}),
+                encoding="utf-8")
+        print(f"{len(text)} strings in, {exe.left} bytes of text space left")
+
+    out_bin, _ = build(out_bin=args.out, work_dir=args.work, patch=patch)
     try:
         rel = out_bin.relative_to(ROOT)
     except ValueError:

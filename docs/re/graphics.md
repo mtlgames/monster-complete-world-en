@@ -42,6 +42,13 @@ effects; single-character hits (66) were not viewed.
 
 Frames for a look: `tools/sk.py str2352.py MOV/X.STR work/mov/X.STR`, then ffmpeg.
 
+## Seen in game on the marker build (phase 5)
+
+With every string replaced, the Japanese still on screen is graphics: 町へ戻る and ステージ (dungeon, 30),
+モンコン技 (battle, 1568), 前 後 待 (formation and status, 1559), １回戦 and ランクＣ (arena, 1633 and an unlisted
+rank label), 日 月 火 水 木 金 土 (calendar header, 1559), もん魂 (dojo sign). The EXE never
+names `SBAT.DAT`: a row listed under SBAT only needs a redraw if `SBAT_CHR.DAT` holds the same image (not checked).
+
 ## Not covered
 
 Screens reached only in play (title cards, game over, dungeon HUDs) have no tour yet: phase 2's warps and the

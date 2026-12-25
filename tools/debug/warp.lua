@@ -3,7 +3,11 @@
 --   SCENE='ev_<block>'  plays IV_DAT block <block> in the game's own dialogue box (any event string)
 --   VIEW_TEXT='<cp932 bytes>'  with SCENE='ev_932': shows that text in the first dialogue box (string viewer)
 -- scene_states.py also passes SCENE_FLAG/SCENE_VAL: SCENE_OK/SCENE_FAIL is logged each time the check flips.
+--   TEXTLOG='<path of textlog.lua>'  also logs every text drawn, with its place and window
+if TEXTLOG then dofile(TEXTLOG) end
 local MODE, SUB, SCREEN, EV_ID, EV_BUF = 0x14F184, 0x14F1F4, 0x14F354, 0x134274, 0x16C780
+-- dungeon figures, 52 bytes each, the hero first: s16 x, y (0x8000 = none); +0x24 = animation table, enemies use the hero's
+local FIGURES = 0x1E71B8
 local function mem() return PCSX.getMemPtr() end
 local function peek(a) return mem()[a % 0x200000] end
 local function u16(a) return mem()[a] + 256 * mem()[a + 1] end
@@ -17,8 +21,8 @@ local function town() menu(4); press("circle", 200); press("circle", 500) end
 local function place(i) town(); menu(i); press("circle", 200); press("circle", 900) end
 local function home_entry(i) menu(i); press("circle", 400) end
 
-local hunting, DIRS = false, { "up", "down", "down", "left", "right" }  -- the exit to town is up
-math.randomseed(WALK_SEED or 6)  -- a seed whose walk meets an enemy before it leaves the dungeon
+local hunting, DIRS = false, { "down", "left", "right" }  -- not up: that is the exit to town
+math.randomseed(WALK_SEED or 7)
 
 local SCENES = {
   home = function() end,
@@ -40,8 +44,8 @@ local SCENES = {
   dungeon = function() place(7) end,
   shop_buy = function() place(3); press("circle", 400); press("circle", 500) end,
   arena_apply = function() place(6); press("circle", 500) end,
-  -- walk the dungeon on a fixed random seed until an enemy starts a battle (mode 5)
-  battle = function() place(7); hunting = true end,
+  -- walk the dungeon on a fixed random seed, an enemy always one tile ahead, until a battle starts (mode 5)
+  battle = function() place(7); press("-", 2000); hunting = true end,
 }
 -- dungeon command menu (triangle): items, formation, monster, hero, album, map, config
 for i, name in ipairs({ "items", "formation", "monster", "hero", "album", "map", "config" }) do
@@ -59,7 +63,8 @@ end
 
 local stage, ready, last, asked, guild_seen = "boot", nil, nil, false, false
 L.on_frame(function(n)
-  if scene ~= "" then
+  if HUNT and stage == "boot" then stage, hunting = "nav", true end  -- on a loaded dungeon state: walk into a battle
+  if scene ~= "" or HUNT then
     if stage == "boot" and n >= 2400 then press("start", 600); stage = "title" end
     if stage == "title" and L.route_done() then
       if scene == "title" then stage = "done"
@@ -81,7 +86,22 @@ L.on_frame(function(n)
     end
     if stage == "nav" and hunting and L.route_done() then
       if peek(MODE) == 5 then hunting = false; press("-", 600)
-      else L.press(DIRS[math.random(4)], 20 + math.random(60)); press("circle", 10) end
+      else
+        -- put an enemy one tile (32 px) ahead; a floor without one is walked until one turns up
+        local dir = DIRS[math.random(#DIRS)]
+        local step = ({ down = { 0, 32 }, left = { -32, 0 }, right = { 32, 0 } })[dir]
+        for i = 1, 19 do
+          local enemy = FIGURES + i * 52
+          if u16(enemy) ~= 0x8000 and u16(enemy + 0x24) == u16(FIGURES + 0x24) then
+            for axis = 0, 1 do
+              local v = (u16(FIGURES + axis * 2) + step[axis + 1]) % 0x10000
+              mem()[enemy + axis * 2], mem()[enemy + axis * 2 + 1] = v % 256, math.floor(v / 256)
+            end
+            break
+          end
+        end
+        L.press(dir, 30 + math.random(150)); press("circle", 10)
+      end
     end
     if stage == "nav" and not hunting and L.route_done() then stage = "done"; L.log("WARP " .. scene .. " frame " .. n) end
   end
