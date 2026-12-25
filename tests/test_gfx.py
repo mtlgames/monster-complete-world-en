@@ -8,6 +8,10 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import build  # noqa: E402
 import gfx  # noqa: E402
+from skill import SCRIPTS  # noqa: E402
+
+sys.path.append(SCRIPTS)
+import rectcover  # noqa: E402
 
 
 def test_labels_redraw_only_their_rects():
@@ -23,6 +27,20 @@ def test_labels_redraw_only_their_rects():
                 assert changed[y:y + h, x:x + w].any(), f"{name} {x},{y}: nothing drawn"
                 changed[y:y + h, x:x + w] = False
             assert not changed.any(), f"{name}: {np.argwhere(changed)[:3]} outside every rect"
+
+
+def test_rects_cover_the_whole_original_text():
+    """Text that touches the artwork around it can't be told from it: spill() says so, and those are checked by eye."""
+    tree, _ = build.extract()
+    short = []
+    for name, places, rows in gfx.load():
+        f, at = places[0]
+        tim = gfx.Tim((Path(tree) / f).read_bytes(), at)
+        for rect, row, *_ in rows:
+            *past, joins_art = rectcover.spill([list(map(tuple, line)) for line in tim.clut[row][tim.px].tolist()], rect)
+            if any(past) and not joins_art:
+                short.append(f"{name} {rect}: past left, right, top, bottom by {past}")
+    assert not short, "\n".join(short)
 
 
 def test_copies_are_the_same_texture():

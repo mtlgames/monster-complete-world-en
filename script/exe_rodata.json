@@ -21,7 +21,7 @@
   "ram": "0x800100dc",
   "group": "exe_rodata",
   "jp": "カラスマル",
-  "en": "Ｋａｒａｓｕｍａ",
+  "en": "Karasumaru",
   "max": 11,
   "ptrs": [
    "0xfe974"

@@ -71,6 +71,9 @@ LINE_MAX    equ 272         ; last pen position that still draws
     b    0x800C1D90
     move t0,v0
 
+.org 0x800213EC             ; naming the hero: "Karasumaru" is longer than the editor's 8 letters, so it opens empty
+    jal  hero_field         ; was: strcpy. An empty entry still gets the default name
+
 .org 0x80021600             ; naming the team: opens empty for the same reason as the monster's name below
     la   a1,blank_name      ; was: the suggested team's name, which an empty entry still gets
 .org 0x80021614
@@ -107,6 +110,19 @@ LINE_MAX    equ 272         ; last pen position that still draws
 
 ; ---------------------------------------------------------------- code and data in the freed kanji font
 .org FREE
+
+; hero_field(a0 = the editor's text, a1 = default name): strcpy, but blanks for a name in ASCII (the editor holds 2-byte
+; letters)
+hero_field:
+    lbu  t0,0(a1)
+    nop
+    sltiu t0,t0,0x80
+    beqz t0,@@copy
+    nop
+    la   a1,blank_name
+@@copy:
+    j    0x800EB1AC         ; strcpy
+    nop
 
 ; draw_weekday(a0 = day, 0 = Sunday, a3 = sprite placed at the left of the date's box)
 draw_weekday:

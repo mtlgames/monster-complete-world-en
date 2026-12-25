@@ -15,7 +15,7 @@ CELL = 13
 SHARED = re.compile(r"eve_|battle_quote|item_desc|monster_desc")
 # one character per cell, so never prose: the name keyboard and the default names typed into its field
 FIXED = {"exe_0018c8", "exe_0018f4", "exe_00191c", "exe_001944", "exe_00196c", "exe_001994",
-         "exe_0008d0", "exe_0008dc", "exe_0008e8", "exe_13e148"}
+         "exe_0008d0", "exe_0008e8", "exe_13e148"}
 # drawn with the 8x8 font of the menu atlas (small_text), 9 px per Japanese and 6 px per English character
 SMALL = {"exe_0022d0", "exe_0022e4", "exe_0022f0", "exe_00903c", "exe_009378", "exe_009388", "exe_009394",
          "exe_0093a0", "exe_0093ac", "exe_0093b8", "exe_0093c8", "exe_0094ac", "exe_00bf24", "exe_00bf38",

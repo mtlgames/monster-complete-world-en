@@ -43,6 +43,8 @@ No other `￥`, `＠`, `＾`, or `#` codes appear anywhere in the extracted corp
 - Battle bar and command labels use the 8x8 menu font (`small_text` `0x800E8E5C`): ASCII about 6 px each, no `[` `]`.
 - Name entry keeps one character per cell. For the team and for a new monster the field opens empty instead of holding
   a suggested name (the editor only handles 2-byte letters); leaving it empty gives that name, as in the original.
+  The hero's field does the same for a default name in ASCII (`hero_field`): Karasumaru, 10 letters for 8 cells. Chiffon,
+  Tina and Blake stay full-width and are filled in. Hero index: `0x80126D2E`, default names: `0x8010E170`.
 - References can reach a save (a monster keeps its species name, the bag keeps item records). Before a second release,
   keep the order of `ref_table` or old saves show other names. Names of 16 characters or fewer use none.
 
@@ -51,7 +53,7 @@ Rules for the English text (`insert.py` or a test fails on the first three):
 - `#` is not allowed: it starts a substitution code. `;` is not allowed in CSV text (item and monster descriptions):
   the game finds a record by counting them.
 - Keep the Japanese line's number of colour codes: window code subtracts 8 bytes per `{c1}...{c0}` pair.
-- The keyboard and default names (`marker.FIXED`), `mc_title` and `exe_00bf04` stay full-width.
+- The keyboard and the default names that fit it (`marker.FIXED`), `mc_title` and `exe_00bf04` stay full-width.
 - "`" draws the name entry's OK key.
 
 ## Box sizes

@@ -101,7 +101,7 @@
 @ 1567_plate	SBAT_CHR.DAT:ba0800
 26,50,20,12	0	flat	plate	moncom
 @ 1568_commands	SBAT_CHR.DAT:ba8a20
-0,0,72,16	6	flat	command	MonCom Skill
+0,0,73,16	6	flat	command	MonCom Skill
 0,16,72,16	6	flat	command	Swap
 0,32,76,16	6	flat	command	Befriend
 0,48,72,16	6	flat	command	Items
@@ -128,12 +128,12 @@
 188,178,34,13	14	flat	up	Magic
 188,193,34,13	14	flat	down	Magic
 @ 1633_round	SBAT_CHR.DAT:1679000
-0,98,32,28	0	flat	round	SEMI
-32,98,64,28	0	flat	round	FINAL
-96,98,96,28	0	flat	round	ROUND 1
-0,130,32,28	0	flat	round_glow	SEMI
-32,130,64,28	0	flat	round_glow	FINAL
-96,130,96,28	0	flat	round_glow	ROUND 1
+0,98,32,30	0	flat	round	SEMI
+32,98,64,30	0	flat	round	FINAL
+96,98,96,30	0	flat	round	ROUND 1
+0,130,32,30	0	flat	round_glow	SEMI
+32,130,64,30	0	flat	round_glow	FINAL
+96,130,96,30	0	flat	round_glow	ROUND 1
 @ 1260_cups	SBAT_CHR.DAT:1592000 SBAT_CHR.DAT:15a2800 SBAT_CHR.DAT:15b3000 SBAT_CHR.DAT:15c3800 SBAT_CHR.DAT:15d4000 SBAT_CHR.DAT:15e4800 SBAT_CHR.DAT:15f5000 SBAT_CHR.DAT:1605800 SBAT_CHR.DAT:1616000 SBAT_CHR.DAT:1626800 SBAT_CHR.DAT:1637000 SBAT_CHR.DAT:1647800
 192,8,56,16	0	flat	rank	RANK A
 182,107,63,34	0	flat	winner_red	WINNER
@@ -150,38 +150,38 @@
 120,169,48,23	0	flat	place	THIRD
 190,169,52,23	0	flat	place	DEFEAT
 @ 1260_name	SBAT_CHR.DAT:1592000
-0,193,256,31	0	flat	cup_blue	MonCom New Year Cup
-0,225,256,31	0	flat	cup	MonCom New Year Cup
+0,192,256,32	0	flat	cup_blue	MonCom New Year Cup
+0,224,256,32	0	flat	cup	MonCom New Year Cup
 @ 1261_name	SBAT_CHR.DAT:15a2800
-0,193,256,31	0	flat	cup_blue	Galaxy Cup
-0,225,256,31	0	flat	cup	Galaxy Cup
+0,192,256,32	0	flat	cup_blue	Galaxy Cup
+0,224,256,32	0	flat	cup	Galaxy Cup
 @ 1262_name	SBAT_CHR.DAT:15b3000
-0,193,256,31	0	flat	cup_green	King Cup
-0,225,256,31	0	flat	cup	King Cup
+0,192,256,32	0	flat	cup_green	King Cup
+0,224,256,32	0	flat	cup	King Cup
 @ 1263_name	SBAT_CHR.DAT:15c3800
-0,193,256,31	0	flat	cup_green	MonCom Arena Founding Cup
-0,225,256,31	0	flat	cup	MonCom Arena Founding Cup
+0,192,256,32	0	flat	cup_green	MonCom Arena Founding Cup
+0,224,256,32	0	flat	cup	MonCom Arena Founding Cup
 @ 1264_name	SBAT_CHR.DAT:15d4000
-0,193,256,31	0	flat	cup_green	Holy God Memorial, Spring
-0,225,256,31	0	flat	cup	Holy God Memorial, Spring
+0,192,256,32	0	flat	cup_green	Holy God Memorial, Spring
+0,224,256,32	0	flat	cup	Holy God Memorial, Spring
 @ 1265_name	SBAT_CHR.DAT:15e4800
-0,193,256,31	0	flat	cup_gold	MonCom Derby
-0,225,256,31	0	flat	cup	MonCom Derby
+0,192,256,32	0	flat	cup_gold	MonCom Derby
+0,224,256,32	0	flat	cup	MonCom Derby
 @ 1266_name	SBAT_CHR.DAT:15f5000
-0,193,256,31	0	flat	cup_gold	MonCom Dream Stakes
-0,225,256,31	0	flat	cup	MonCom Dream Stakes
+0,192,256,32	0	flat	cup_gold	MonCom Dream Stakes
+0,224,256,32	0	flat	cup	MonCom Dream Stakes
 @ 1267_name	SBAT_CHR.DAT:1605800
-0,193,256,31	0	flat	cup_gold	Peerless Hero Memorial
-0,225,256,31	0	flat	cup	Peerless Hero Memorial
+0,192,256,32	0	flat	cup_gold	Peerless Hero Memorial
+0,224,256,32	0	flat	cup	Peerless Hero Memorial
 @ 1268_name	SBAT_CHR.DAT:1616000
-0,193,256,31	0	flat	cup_pink	MonCom Championship
-0,225,256,31	0	flat	cup	MonCom Championship
+0,192,256,32	0	flat	cup_pink	MonCom Championship
+0,224,256,32	0	flat	cup	MonCom Championship
 @ 1269_name	SBAT_CHR.DAT:1626800
-0,193,256,31	0	flat	cup_pink	Holy God Memorial, Autumn
-0,225,256,31	0	flat	cup	Holy God Memorial, Autumn
+0,192,256,32	0	flat	cup_pink	Holy God Memorial, Autumn
+0,224,256,32	0	flat	cup	Holy God Memorial, Autumn
 @ 1270_name	SBAT_CHR.DAT:1637000
-0,193,256,31	0	flat	cup_pink	MonCom World Cup
-0,225,256,31	0	flat	cup	MonCom World Cup
+0,192,256,32	0	flat	cup_pink	MonCom World Cup
+0,224,256,32	0	flat	cup	MonCom World Cup
 @ 1271_name	SBAT_CHR.DAT:1647800
-0,193,256,31	0	flat	cup_blue	MonCom Dream Cup
-0,225,256,31	0	flat	cup	MonCom Dream Cup
+0,192,256,32	0	flat	cup_blue	MonCom Dream Cup
+0,224,256,32	0	flat	cup	MonCom Dream Cup

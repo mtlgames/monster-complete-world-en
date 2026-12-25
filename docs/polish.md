@@ -58,4 +58,7 @@
 - [ ] eve_0138_003_0 - Jeda says Karasumaru makes him sick and he is leaving - sole contraction and casual "going home" (echoing Jimmy in eve_0127_007_0) slip from Jeda's uncontracted, formal voice across the rest of the chapter - suggested EN: You make me sick...{nl}I am going back.
 - [ ] eve_0149_008_0 - Leila offers to sell the item for {var_s} - uses "ya" (Pyokok and Axel's marker) while Leila uses "you" everywhere else in the chapter - suggested EN: ...and I'll sell it to you for {var_s}!
 - [ ] eve_0151_002_0 - Axel reacts to running into Karasumaru - uses "?!" instead of "!?", inconsistent with the rest of the chapter and glossary punctuation style - suggested EN: What, it's you!?
+- [ ] eve_0708_002_0 - `?!` instead of the glossary's `!?`, the only other one beside eve_0151_002_0 - suggested EN: What's this!?
+- [ ] eve_0584_001_0 - Rookie calls Blake `Dad!`, but `Daddy` in eve_0564_001_0 and eve_0564_027_0 - settle together with eve_0564_015_0
+- [ ] glossary.md, movies.tsv - カイル (Kyle) and モンコン大会 are not in the glossary; the movies write `MonCom Tournament`, eve_0792_000_0, eve_0907_006_0 and eve_1487_016_0 `MonCom tournament` - add both terms and use one spelling
 - [ ] exe_000be8 - days 29-30 row in the birthday picker - left empty so it keeps single full-width spaces, misaligned with exe_000b64/exe_000b90/exe_000bbc and the 31-day row exe_000bf8 on 30-day months - suggested EN: 　　２９　　３０

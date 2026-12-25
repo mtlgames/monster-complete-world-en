@@ -2,13 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check (not started). Last build: `build/monster-complete-world_en.cue`, cold-boot smoke ok, all 32 debug scenes reached and looked at (2026-12-25).
+- **Phase:** 7. Insert, fit, check (not started). Last build: `build/monster-complete-world_en.cue`, cold-boot smoke ok (2026-12-26), all 32 debug scenes reached and looked at (2026-12-25, before the review fixes).
+- **Phase 6 review:** its 4 Important findings are fixed (OP3's subtitle and title times, the label rects that left Japanese pixels, Karasumaru's
+  full name); its Minors are in `docs/polish.md`.
 - **Done:** phase 6: all 9,673 entries are in English (26 batch reviews, story pass over 11 chapters), the graphics
   (`gfx/labels.tsv`, `tools/gfx.py`) and the four movies (`gfx/movies.tsv`, `tools/movie.py`) are redrawn and part of
   the build. `tools/translation_done.py` checks all of it; the story verdicts it reads are in `work/` (not in git).
   Phases 0-5: setup, recon, debug warps, identity build, extraction, English text engine.
 - **Next:** phase 7: `romdiff.py`-style check that nothing outside the allowed files and ranges changes (the movies now
-  change too), the 61 Minors in `docs/polish.md` applied or waived (one shows on screen: `exe_000be8`, the 29-30 row of
+  change too), the 64 Minors in `docs/polish.md` applied or waived (one shows on screen: `exe_000be8`, the 29-30 row of
   the birthday picker, doesn't line up in 30-day months), then phase 8. A text change re-opens its story chapter:
   `batches.py chapters`, `qa_gate.py init`, `tools/review.py story`, `qa_gate.py verdict`.
 - **Open bugs:** none known.
@@ -23,7 +25,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - `battle_quote` (444 strings), `tbl_titles` (23) and the teams' `partner` field: nothing found that draws them.
   - Lines the game glues together from several strings: each part has a budget, the sum was only checked where seen.
   - Keyboard input in the PCSX-Redux window (scripted input works). Dump hash not compared with Redump. Real hardware.
-- **Known change:** the entry fields for the team's name and a new monster's name open blank instead of holding a
-  suggestion. Left blank, the game still uses the suggested name.
+- **Known change:** the entry fields for the team's name, a new monster's name and Karasumaru's name (longer than the 8
+  cells) open blank instead of holding a suggestion. Left blank, the game still uses the suggested name.
 - **Waiting on the user:** nothing blocking. Question: the repainted movies (OP1, OP2, OP3, ED) make the patch carry
   re-encoded game footage (a trial xdelta was 89 MB). Default until told otherwise: accept the size.

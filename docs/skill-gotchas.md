@@ -17,3 +17,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/pipeline.md`: a text given to one single use of a pooled string needs the same inline-copy unrolling as a moved string, or it is cut at the Japanese length ("Blood Typ").
 - `references/translation.md`: story-pass reviewers flip between synonyms round after round ("Hehe"/"Haha"); add an "Already ruled" list to `story-reviewer-brief.md` after round 1 and re-review only chapters with an `issue`.
 - `references/graphics.md`: after repainting movie subtitles, look at the original's text box just outside each cue's span: fades over bright pictures end the tracking early and leave Japanese on screen.
+- `references/graphics.md`: the same tracking also runs on after the text is gone when the picture behind has edges of its own (a ghost title). Correlating each frame's box with the letters' average, 160 frames either way, finds both faults in every movie in under a minute.
+- `references/graphics.md`: run `rectcover.py` on colours, not palette indices (several indices can be the same black), and move a glow rect and its letter rect by the same amount or they no longer line up.
