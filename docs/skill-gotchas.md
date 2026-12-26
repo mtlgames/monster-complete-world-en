@@ -30,4 +30,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/graphics.md`: search effect textures by the ink colour seen in the shot; the survey's montage had missed a placeholder skill's lettering (16 copies).
 - `SKILL.md` (TSV edits): an edit string that ends in a tab loses it too, also in the middle of a line. End edit strings inside a column.
 - `references/platform-ps1.md` / engine hooks: games print memory that holds no text (an item without a description, a save window without data). A custom control code that jumps somewhere must check its arguments, or such junk hangs the game where the original showed nothing.
+- `references/platform-ps1.md`: a redrawn menu font must keep every symbol the game pads with (a full-width minus had no tile and empty slots showed `????`); Latin labels in the EXE may end in their own terminator (`SEISEKI@`), not only NUL.
+- `references/pipeline.md` §Release: `release.py` refuses existing release files, so a phase check that is re-run needs `--force`.
 - `references/emulator-qa.md`: a reviewer's "this view was never shown in English" is a missing test, not a remark to waive: extending that flow by five presses found a freeze.
