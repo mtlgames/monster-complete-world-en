@@ -35,6 +35,7 @@ SBAT only = the image is in `SBAT.DAT`, which the EXE never names, and has no tw
 | 1567 | rank and round plate (arena) | plate | English: 1567_plate |
 | 1568 | モンコン技, 入れ替え, 仲間にする, アイテム, 防御, 逃げる, 大ダメージ, ミス, アタック/ディフェンス/スピード/マジック ↑↓ | battle commands and popups | English: 1568_commands |
 | 1583 | アホー | effect lettering | English: 1583_fool |
+| 1204 | ダミー (16 copies) | what the placeholder skills "Dummy" throw | English: 1204_dummy |
 | 1592 | 危険 | effect lettering | English: 1592_danger |
 | 1595 | 君たちの勇姿は忘れない…, 親 仇 自爆 危険 終 | cut-in captions | English: 1595_farewell |
 | 1598 | 七孔噴血 | cut-in caption | English: 1598_bleed |
@@ -50,7 +51,7 @@ SBAT only = the image is in `SBAT.DAT`, which the EXE never names, and has no tw
 | OP1 | staff names (roles are already English) | opening | English: OP1 (the logo card at the end stays, D5) |
 | OP2 | voiced story intro with Japanese subtitles | story | English: OP2 |
 | OP3 | theme song: title card and karaoke lyrics, logo card | song | English: OP3 (the logo and tiny labels inside game footage stay) |
-| ED | staff roll, contest winners, 制作 アイディアファクトリー | staff roll | English: ED (the arena's sign, filmed with a moving camera, stays: D10) |
+| ED | staff roll, contest winners, 制作 アイディアファクトリー | staff roll | English: ED (with the arena's sign, tracked: `board` row) |
 | AL | - | - | unused: no text seen |
 
 `tools/movie.py` repaints the lines of `gfx/movies.tsv`: it finds the old letters by contrast, follows their fade frame

@@ -58,9 +58,15 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - a new game's name fields open empty on purpose (the names don't fit the letters of the original's default);
 - a HELP window is empty for a moment while its line starts to type out;
 - `home_trophies` shows locked trophies; their Memories are the `award_...` and `dialogue` sheets;
-- films (`movies`, and the end of every `award_...`): text on scenery filmed with a moving camera (the arena's sign)
-  and tiny labels inside filmed gameplay stay Japanese by ruling; where Japanese lines were painted out the picture may
-  be a little soft. An `issue` only if Japanese strokes can still be made out or an English line is hard to read;
+- films (`movies`, and the end of every `award_...`): the names and tiny labels inside OP3's filmed battles and the
+  logo in OP1 and OP3 stay Japanese by ruling; where Japanese lines were painted out the picture may be a little soft.
+  An `issue` only if Japanese strokes can still be made out elsewhere or an English line is hard to read;
+- `items`: Laughing Manju and Tofu Sculpture have an empty description (the original prints garbage there);
+- `new_game_...`: the chosen day ("15") sits a little left in its box; `raise_play` messages start at a fixed place;
+- effects: a big word may run across the whole screen, letter by letter ("We will never forget your courage...");
+- `tbl_quiz_grid_...` is the name keyboard's table, drawn for real on `new_game` (its last key reads OK there, whatever
+  the `strings` sheet shows); `versus_...`: "L1" is cut by the screen's edge, as in
+  the original; "Power: Low None" is what the original shows for Finger Shot Plus; the memory card title is spread out;
 - `use_30` shows a lone "1", as in the original;
 - `strings` sheets show texts from all over the game in one stand-in box: pieces of sentences ("'s HP went up", " is
   poisoned") and leading spaces are normal there. Judge the wording's letters and glyphs, not the place;

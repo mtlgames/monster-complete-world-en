@@ -1,0 +1,1 @@
+exe_00bf38 only dashes and "LV": the long dashes put LV in the same column as in the rows with a monster

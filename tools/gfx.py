@@ -74,6 +74,7 @@ STYLES = {
     "farewell": dict(font=ROUND, cap=9, fill=WHITE),
     "tan": dict(font=BLACK, cap=12, fill=(224, 200, 144), glow=(2, (112, 80, 32))),
     "blood": dict(font=BRUSH, cap=30, fill=(248, 0, 0)),
+    "dummy": dict(font=BLACK, cap=28, fill=(0, 248, 248)),
     "wood": dict(font=BLACK, cap=30, fill=((208, 152, 104), (128, 72, 48)), outline=(2, (72, 40, 24))),
     "ball": dict(font=BRUSH, cap=8, fill=(224, 224, 224), skew=0.1),
     "ball_faint": dict(font=BRUSH, cap=8, fill=(104, 104, 104), skew=0.1),

@@ -31,6 +31,7 @@ OTHER_USE = {
     "exe_13e288": {0x126A8: b""},  # and for the day
     "exe_13e988": {0xBD7B4: b""},  # the slash of a date; "Best month: 5" in the album
     # level-up table: bytes below 0x20 move the pen that many px; every number starts at px 48
+    "exe_13e4ac": {0x55DD0: "＋".encode("cp932") + b"\x1f\x04"},  # the bonus under Gold Earned, in line with the sums around it
     "exe_13e4a4": {0x54254: b"HP\x1f\x05"},
     "exe_13e4b0": {0x543D0: b"Attack\x10"},
     "exe_13e4b8": {0x5455C: b"Defense\x08"},
@@ -164,6 +165,7 @@ class Exe:
             ptrs = [self.alloc(raw + b"\0") for raw in self.refs]
             table = self.alloc(struct.pack(f"<{len(ptrs)}I", *ptrs), 4)
             self.word(self.sym["ref_table"] - EXE_BASE, table)
+            self.word(self.sym["ref_table"] - EXE_BASE + 4, len(ptrs))
         return FREE_END - self.at
 
     def layout_strlen(self):
@@ -339,7 +341,9 @@ def apply(tree, text, script=None):
 
     def edit_mid(ident, payload):
         if ident == 900:
-            return csv_entry(payload, script["mid_items.json"])
+            # items 97 and 98 have no row: the game shows whatever memory follows, and that can hang the English engine
+            return csv_entry(payload, script["mid_items.json"],
+                             build=lambda *a: mcw_text.build_desc_csv(*a) + b'"";\r\n' * 2)
         e = maps.get(ident)
         raw = attempt(raw_of, e) if e else None
         if raw is None:

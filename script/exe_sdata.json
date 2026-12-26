@@ -1723,7 +1723,7 @@
   "ram": "0x8014dcac",
   "group": "exe_sdata",
   "jp": "＋",
-  "en": "",
+  "en": "＋",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -5493,7 +5493,7 @@
   "ram": "0x8014e20c",
   "group": "exe_sdata",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -5531,7 +5531,7 @@
   "ram": "0x8014e22c",
   "group": "exe_sdata",
   "jp": "　ーー",
-  "en": "　－－",
+  "en": "　--",
   "max": 7,
   "ptrs": [],
   "lui_refs": [

@@ -131,8 +131,12 @@ def main():
                             out / "stdout.txt", 600)
         done = "TOUR done" in (out / "log.txt").read_text(encoding="utf-8", errors="replace")
         n = sheets(a.side, flow, out, crop)
-        print(f"{a.side} {flow}: exit {code}, {n} shots" + ("" if done else ", NOT FINISHED"), flush=True)
-        return code or not done
+        # a hung game still draws its last picture and lets the script end with exit 0
+        last = [p.read_bytes() for p in sorted(out.glob("[0-9]*_*.png"))[-6:]]
+        frozen = len(last) == 6 and len(set(last)) == 1
+        print(f"{a.side} {flow}: exit {code}, {n} shots" + ("" if done else ", NOT FINISHED")
+              + (", FAIL: FROZEN (its last 6 shots are the same)" if frozen else ""), flush=True)
+        return code or not done or frozen
 
     flows = a.flows or list(FLOWS)
     unknown = [f for f in flows if f not in FLOWS]

@@ -55,7 +55,7 @@ def main():
     centred = [line.split("\t") for line in (ROOT / "docs/centred.tsv").read_text(encoding="utf-8").splitlines()
                if line and line[0] != "#"]
     for shot, *rects in centred:
-        parts[f"centred: {shot}"] = sk + ["inkbox.py", str(SHOTS / "centred" / shot), *rects]
+        parts[f"centred: {shot}"] = sk + ["inkbox.py", str(ROOT / "work/qa/runs/en" / shot), *rects]
     with ThreadPoolExecutor(4) as ex:
         runs = ex.map(lambda a: subprocess.run([sys.executable, "-X", "utf8", *a], cwd=ROOT, stdin=subprocess.DEVNULL,
                                                capture_output=True, text=True, encoding="utf-8"), parts.values())

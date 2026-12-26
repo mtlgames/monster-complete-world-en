@@ -12,7 +12,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Marker:   `python -X utf8 tools/build.py --marker` -> `build/marker.cue`, every text shows its number (`work/marker.json`: number -> string id). `--set ID=TEXT` tries one line
 - Widths:   `python -X utf8 tools/widths.py` (the width gate; `--budget ID ...` prints a string's px and lines). Text rules: `docs/re/text.md`
 - QA:       `python -X utf8 tools/qa_check.py` (phase 8: smoke, sheet verdicts, every string shown, centring, graphics proof shots)
-- Tours:    after a build, regenerate the states (Warp), then `python -X utf8 tools/tour.py en|jp [flow ...]` (menus, battles, effects) and `python -X utf8 tools/viewer.py en|jp|sheets [--ids ...]` (every string in the game's box); sheets land in `work/qa/tour`, verdicts by the skill's `qa_gate.py`/`vqa.py` with `docs/visual-qa-brief.md`
+- Re-tour:  after any change to the EXE (code, strings): `bash tools/retour.sh > work/retour.log 2>&1` (75 min, all QA evidence again; its header says how to review the changed sheets)
+- Tours:    by hand: after a build, regenerate the states (Warp), then `python -X utf8 tools/tour.py en|jp [flow ...]` (menus, battles, effects) and `python -X utf8 tools/viewer.py en|jp|sheets [--ids ...]` (every string in the game's box); sheets land in `work/qa/tour`, verdicts by the skill's `qa_gate.py`/`vqa.py` with `docs/visual-qa-brief.md`
 - Release:  `python -X utf8 tools/release.py` (written in phase 9: patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

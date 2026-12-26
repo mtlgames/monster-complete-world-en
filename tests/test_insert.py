@@ -200,6 +200,18 @@ def test_engine_measures_like_the_tools(built, table):
             uc.emu_start(exe.sym["half_px"], 0x80001000, count=200000)
             assert uc.reg_read(mc.UC_MIPS_REG_2) == boxlog.width(full, g) // 2, raw
         assert uc.reg_read(mc.UC_MIPS_REG_29) == 0x801FF000
+    # a 0x0E in memory that holds no text is skipped, not followed (it hung the memory card's DATA window)
+    for junk, same in ((b"a\x0e\x0d\x0db", b"a\x0d\x0db"), (b"a\x0e\x90\x05b", b"a\x90\x05b"), (b"a\x0e", b"a"),
+                       (b"a\x0e\xfe\xfeb", b"a\xfe\xfeb")):
+        got = []
+        for raw in (junk, same):
+            uc.mem_write(0x1F0000, raw + b"\0")
+            for reg, v in ((mc.UC_MIPS_REG_4, 0x801F0000), (mc.UC_MIPS_REG_29, 0x801FF000), (mc.UC_MIPS_REG_31, 0x80001000)):
+                uc.reg_write(reg, v)
+            uc.emu_start(exe.sym["vlen"], 0x80001000, count=200000)
+            assert uc.reg_read(mc.UC_MIPS_REG_PC) & 0x1FFFFFFF == 0x1000, junk
+            got.append(uc.reg_read(mc.UC_MIPS_REG_2))
+        assert got[0] == got[1], junk
 
 
 def test_only_the_expected_code_changes(built):

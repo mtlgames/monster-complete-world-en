@@ -67,6 +67,7 @@ OP3	860	6,198,308,18	lyric	c	and now and then you curse the gods, but...
 OP3	1020	6,198,308,18	lyric	c	Don't stop, however far the goal may be!
 OP3	1073:1081-1185:1196	6,198,308,18	lyric	c	Don't lose your dream! Don't run from it!
 OP3	1480	78,150,162,18	caption	c	Monster Complete World
+ED	235	27,75,87,30	board	c	ARENA
 ED	roll	70,393,180,16	roll	c	Shingo Kuwana
 ED	roll	70,519,180,16	roll	c	Tomohiro Uchiyama
 ED	roll	70,641,180,16	roll	c	Noritoshi Tao

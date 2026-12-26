@@ -24,8 +24,8 @@ local function monster(slot, id, skills, strong)
     for s = 0x1A, 0x1D do m[p + s] = 200 end
   end
 end
--- thirty items from id `first` on; 98 (Tofu Sculpture) stays out: it has no description, the original prints garbage too
-local function bag(first, n) for i = 0, (n or 30) - 1 do copy(BAG + i * ITEM, ITEMS + ((first + i - 1) % 97 + 1) * ITEM, ITEM) end end
+-- thirty items from id `first` on; 97 and 98 have no description: the original prints garbage, ours a blank
+local function bag(first, n) for i = 0, (n or 30) - 1 do copy(BAG + i * ITEM, ITEMS + ((first + i - 1) % 98 + 1) * ITEM, ITEM) end end
 
 local FLOWS = {}
 
@@ -338,8 +338,13 @@ local function card(type, taps, name)
   wait(200); shot(name .. "start")
   for _ = 1, taps do tap("circle", 150); shot(name) end
 end
-for t = 0, 5 do FLOWS["card_" .. t] = function() strong_team(); card(t, 12, "") end end
-function FLOWS.card_reload() strong_team(); card(1, 8, "save_"); card(0, 6, "load_") end
+-- 3 stops before the DATA window about the second player, whom only the Summon Hall loads: junk here
+for t = 0, 5 do FLOWS["card_" .. t] = function() strong_team(); card(t, t == 3 and 9 or 12, "") end end
+-- three monsters: the DATA window has full and empty rows
+function FLOWS.card_reload()
+  for i = 0, 2 do monster(i, i + 1, { 2, 15, 48, 75 }, true) end
+  card(1, 8, "save_"); card(0, 6, "load_")
+end
 -- the Summon Hall with card_1's save for both players (onecard.lua): load, then battle or trade
 local function hall(name, downs, taps)
   FLOWS[name] = function()

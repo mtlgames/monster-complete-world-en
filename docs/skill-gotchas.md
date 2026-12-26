@@ -24,3 +24,10 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/platform-ps1.md`: PCSX-Redux scripts have one pad and one card. Second pad: write its buffer in RAM (`00 41 lo hi`). Second card: rewrite the slot argument of the BIOS card calls.
 - `references/emulator-qa.md`: savestates keep the old code: regenerate the scene states after every build with an asm change, or the tour shows the bug you just fixed.
 - `references/platform-ps1.md`: before redrawing a title made of picture cells, look for a cell two titles share (決勝戦 and １回戦 share 戦): the sheet looks right, the game shows FINAL with the end of ROUND 1.
+- `references/emulator-qa.md`: a hung game still ends its tour with exit 0 and all its shots. Fail a flow whose last shots are byte-identical (`tools/tour.py`): 20 shots of a freeze passed as "ok" here.
+- `references/emulator-qa.md`: string-viewer shots over an animated background are never pixel-identical, so every sheet needs a new review after a re-tour. Show strings over a still scene.
+- `references/graphics.md`: text on a flat object in a film with a moving camera can be redrawn: measure the object's box every 10-15 frames, correct with `cv2.findTransformECC`, smooth, warp the English on (`tools/movie.py` `track`).
+- `references/graphics.md`: search effect textures by the ink colour seen in the shot; the survey's montage had missed a placeholder skill's lettering (16 copies).
+- `SKILL.md` (TSV edits): an edit string that ends in a tab loses it too, also in the middle of a line. End edit strings inside a column.
+- `references/platform-ps1.md` / engine hooks: games print memory that holds no text (an item without a description, a save window without data). A custom control code that jumps somewhere must check its arguments, or such junk hangs the game where the original showed nothing.
+- `references/emulator-qa.md`: a reviewer's "this view was never shown in English" is a missing test, not a remark to waive: extending that flow by five presses found a freeze.

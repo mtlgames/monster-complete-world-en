@@ -44,7 +44,8 @@ Code: main 0x8001EA68 (mode table 0x80010048), field state machine 0x800205A8 (u
   answers' ids again too.
 - `tools/textcov.py RUNS...`: every string of `script/` was drawn in some run (`docs/text_unshown.tsv` = waived).
 - The `award_N` flows start from `work/states/scenes/award.sstate`: run `emu.py` with flow `arena_win` from
-  `arena_apply`, `--state-every 1500 --frames 31000`, and copy the last state before the ceremony (about frame 27000).
+  `arena_apply`, `--state-every 500 --frames 27000`, and copy the last state at least 60 frames before the log's first
+  line "The winner is" (its frame moves with every engine change).
   The `versus_...` flows load the card that flow `card_1` saves.
 - PCSX-Redux has one pad and one card here: two-player flows write pad 2 into RAM, `tools/debug/onecard.lua` sends card
   slot 2 to slot 1.
@@ -62,8 +63,13 @@ Code: main 0x8001EA68 (mode table 0x80010048), field state machine 0x800205A8 (u
 | 0x8014EE94, 0x80126D3E | tournament (0 = C rank, 1 = B, 2 = the month's A rank cup), month 0-11 |
 | 0x8010E0B0 | movie records, 24 bytes: path, 0, 1, 320, 240, frames. `tools/debug/movie.lua` plays any movie at the title |
 
-Not our bugs (the original does the same): item 98 (Tofu Sculpture) prints garbage as its description; monsters poked
-into the party by some ids (21, 28, 35 ...) fight as garbled sprites.
+Items 97 (Laughing Manju) and 98 (Tofu Sculpture) have no description row in `M_ID.DAT`: the original prints the memory
+behind the file, which hung the English engine. `insert.py` adds two blank rows. The same junk is printed by the memory
+card's DATA window about a player who was never loaded (only a forced "save trade data" gets there). The engine now
+ignores a 0x0E in junk (`enter_ref` in `asm/text.asm`), so it can print letters there but not hang.
+
+Not our bug (the original does the same): monsters poked into the party by some ids (21, 28, 35 ...) fight as garbled
+sprites.
 
 ## Not reached yet (add when a phase needs them)
 

@@ -127,6 +127,8 @@ LINE_MAX    equ 272         ; last pen position that still draws
     jal  date_num
 .org 0x80097FC4
     addiu a3,zero,-33
+.org 0x800CA7D8             ; the hero's birthday "1/1": the day without padding
+    jal  date_num
 
 .org 0x800213EC             ; naming the hero: "Karasumaru" is longer than the editor's 8 letters, so it opens empty
     jal  hero_field         ; was: strcpy. An empty entry still gets the default name
@@ -194,14 +196,16 @@ LINE_MAX    equ 272         ; last pen position that still draws
     jal  round_title
 .org 0x8009A694
     jal  round_title
-.org 0x800216A0             ; a new game's questions, centred: "Enter your team's name", 121 px
-    addiu a3,zero,-61
+.org 0x800213A0             ; a new game's questions, centred: "Enter the hero's name", 113 px (its box starts later)
+    addiu a3,zero,-33
+.org 0x800216A0             ; "Enter your team's name", 121 px
+    addiu a3,zero,-64
 .org 0x80021938             ; "Enter your birth month", 118 px
-    addiu a3,zero,-59
+    addiu a3,zero,-62
 .org 0x80021CA4             ; "Enter your birth day", 105 px
-    addiu a3,zero,-53
+    addiu a3,zero,-55
 .org 0x80022130             ; "Enter your blood type", 113 px
-    addiu a3,zero,-57
+    addiu a3,zero,-59
 .org 0x8002E2AC             ; the two teams' names in the bar under a battle
     jal  team_name
 .org 0x8002E3B4
@@ -313,16 +317,24 @@ join_name:
     sb   zero,0(t0)
 
 ; text = pointer behind a 0x0E byte -> the name it stands for; ref_ret = where the text goes on
+; Some windows print memory that holds no text (a card's DATA window for trade data): a 0x0E there must not send us off.
 .macro enter_ref,text
     lbu  t0,0(text)
     lbu  t1,1(text)
-    addiu text,text,2
+    addiu t0,t0,-0x80
+    bltz t0,@@no_ref
     addiu t1,t1,-0x80
+    bltz t1,@@no_ref
     sll  t2,t1,7
     subu t2,t2,t1
     addu t0,t0,t2
-    addiu t0,t0,-0x80
+    la   t2,ref_table
+    lw   t2,4(t2)
+    nop
+    sltu t2,t0,t2
+    beqz t2,@@no_ref
     sll  t0,t0,2
+    addiu text,text,2
     la   t2,ref_ret
     sw   text,0(t2)
     la   t2,ref_table
@@ -330,6 +342,7 @@ join_name:
     nop
     addu t2,t2,t0
     lw   text,0(t2)
+@@no_ref:
 .endmacro
 
 ; decode(s1 = text) -> v0 = kind, v1 = value; s1 moves on. Kinds: 0 end, 1 English glyph (v1 = width byte + 11 rows),
@@ -1235,8 +1248,8 @@ stat_bar:                   ; text of the row being drawn (0 = none), its x, its
 stat_rows:                  ; numbers starting before this many bytes, px to move those by, px for the others
     .word 22, 19, -3        ; level (after names of up to 91 px) and HP
     .word 10, 0, 9          ; attack, then defense, speed, magic: at the right of their three cells
-ref_table:                  ; address of the pointer list, written by tools/insert.py
-    .word 0
+ref_table:                  ; address of the pointer list and its length, written by tools/insert.py
+    .word 0, 0
 ref_ret:
     .word 0
 cell_rows:

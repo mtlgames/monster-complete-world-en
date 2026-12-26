@@ -7477,7 +7477,7 @@
   "ram": "0x800153e4",
   "group": "exe_rodata",
   "jp": "順位　エントリーネーム　ポイント",
-  "en": "Rank　Entry Name　　　　Points",
+  "en": "Rank　Entry Name　　　　　Points",
   "max": 35,
   "ptrs": [],
   "lui_refs": [
@@ -8073,7 +8073,7 @@
   "ram": "0x800156ec",
   "group": "exe_rodata",
   "jp": "ランクの大会が開催されます",
-  "en": " rank tournaments are held",
+  "en": "-Rank tournaments are held",
   "max": 27,
   "ptrs": [],
   "lui_refs": [
@@ -11237,7 +11237,7 @@
   "ram": "0x80018c24",
   "group": "exe_rodata",
   "jp": "{nl}仲間モンスター数　　　",
-  "en": "{nl}Monster friends　　　　　",
+  "en": "{nl}Monster friends　　　　",
   "max": 27,
   "ptrs": [],
   "lui_refs": [
@@ -11389,7 +11389,7 @@
   "ram": "0x80018cd8",
   "group": "exe_rodata",
   "jp": "？？？？？？？？",
-  "en": "",
+  "en": "????????",
   "max": 19,
   "ptrs": [],
   "lui_refs": [
@@ -13620,7 +13620,7 @@
   "ram": "0x8001b1c4",
   "group": "exe_rodata",
   "jp": "？？？？？？？？？？？？？？？？？{nl}？？？？？？？？？？？？？？？",
-  "en": "",
+  "en": "?????????????????{nl}???????????????",
   "max": 71,
   "ptrs": [],
   "lui_refs": [
@@ -14029,7 +14029,7 @@
   "ram": "0x8001b738",
   "group": "exe_rodata",
   "jp": "ーーーーーーーー　ＬＶーー",
-  "en": "------------ LV--",
+  "en": "",
   "max": 27,
   "ptrs": [],
   "lui_refs": [
@@ -14039,7 +14039,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "done",
+  "status": "todo",
   "notes": ""
  },
  {

@@ -39,7 +39,14 @@ STYLES = {
     "caption": dict(size=11, pitch=12, soft=0),
     "title": dict(size=14.5, pitch=16),
     "credit": dict(size=11, pitch=15),
+    "board": dict(size=19, pitch=19, soft=0.3),
 }
+# the arena's sign: frame: (left, right, top, bottom) of the board, measured on its right edge; it comes in at the left
+# and goes in a dissolve
+BOARD = {190: (-138, 7, 35, 90), 195: (-118, 20, 40, 91), 205: (-78, 48.5, 48, 95), 215: (-42, 76, 56, 99.5),
+         225: (-7, 101, 64, 103.5), 235: (21, 123.7, 70, 108), 260: (88, 169.5, 85, 115.7), 270: (107.5, 183, 89.7, 119),
+         290: (141, 207.5, 99, 123), 300: (154, 217, 102.5, 126), 325: (182, 236.5, 110, 131.5),
+         340: (196, 245.7, 115.5, 134.5), 355: (204.7, 253, 117.5, 137.5), 366: (209, 256, 119, 138.5)}
 
 
 def offset(t):
@@ -144,11 +151,81 @@ def follow(gray, frame, box, quoted=False):
         alpha.update({t: 0.0 for i in (1, 2, 3) for t in (first - i, last + i) if 0 <= t < len(gray)})
     out = np.zeros((H, W), bool)
     out[cut] = m
-    return grow(out, 3), alpha
+    out = grow(out, 3)
+    if quoted:  # a gap between two letters holds some of their light, and healing would spread it
+        out = cv2.morphologyEx(out.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8)) > 0
+    return out, alpha
+
+
+def track(gray, ref, box, busy):
+    """{frame: 3x3 matrix from frame `ref`} of the flat board in box, and how many were found by looking.
+    busy(t): pixels with credits on them. BOARD gives the place, the picture corrects it by a few pixels."""
+    x, y, w, h = box
+    pad = 9  # the board's frame, a sharper thing to hold on to than the picture on it
+    x0, y0 = max(0, x - pad), y - pad
+    part = gray[ref][y0:y + h + pad, x0:x + w + pad]
+    corners = np.array([[x, y, 1], [x + w, y, 1], [x + w, y + h, 1], [x, y + h, 1]], float).T
+    keys, stop = sorted(BOARD), (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 100, 1e-5)
+    times = np.arange(keys[0], keys[-1] + 1)
+    left, right, top, bottom = (np.interp(times, keys, [BOARD[k][i] for k in keys]) for i in range(4))
+    l0, r0, t0, b0 = BOARD[ref]
+    guess, off = [], np.full((len(times), 6), np.nan)
+    for i, t in enumerate(times):
+        sx, sy = (right[i] - left[i]) / (r0 - l0), (bottom[i] - top[i]) / (b0 - t0)
+        guess.append(np.array([[sx, 0, right[i] - sx * r0], [0, sy, top[i] - sy * t0]]))
+        here = guess[-1] + np.array([[0, 0, guess[-1][0] @ [x0, y0, 0]], [0, 0, guess[-1][1] @ [x0, y0, 0]]])
+        try:
+            score, new = cv2.findTransformECC(part, gray[t], here.astype(np.float32), cv2.MOTION_AFFINE, stop,
+                                              (~busy(t)).astype(np.uint8), 3)
+        except cv2.error:
+            continue
+        new = new - np.array([[0, 0, new[0] @ [x0, y0, 0]], [0, 0, new[1] @ [x0, y0, 0]]])
+        if score > 0.75 and np.abs((new - guess[-1]) @ corners).max() < 7:
+            off[i] = (new - guess[-1]).ravel()
+    good = np.nonzero(~np.isnan(off[:, 0]))[0]
+    for c in range(6):  # no jumps: a smooth correction, carried over the frames where the credits hide the board
+        off[:, c] = cv2.GaussianBlur(np.interp(np.arange(len(times)), good, off[good, c])[None], (0, 0), 1.5,
+                                     borderType=cv2.BORDER_REPLICATE)[0]
+    return {int(t): np.vstack([g + o.reshape(2, 3), [0, 0, 1]]) for t, g, o in zip(times, guess, off)}, len(good)
+
+
+def board(rgb, box, text):
+    """(the board as it is, with the English instead, where they differ 0-1) for the frame the row names."""
+    x, y, w, h = box
+    # the kana are thin outlines, darker or redder than the picture they lie on
+    flat = rgb.astype(np.float32)
+    line = cv2.morphologyEx(flat[..., 1], cv2.MORPH_BLACKHAT, np.ones((5, 5), np.uint8)) > 9
+    old = np.zeros((H, W), bool)
+    old[y:y + h, x:x + w] = line[y:y + h, x:x + w]
+    clean = cv2.inpaint(rgb.copy(), grow(old, 1).astype(np.uint8), 3, cv2.INPAINT_TELEA).astype(np.float32)
+    ink, edge = draw(text, "board", "c", (x, y + h // 2 - 6, w, h))
+    colour = np.percentile(flat[old], 25, 0)
+    new = clean * (1 - edge[..., None] * 0.6) + 255 * edge[..., None] * 0.6
+    new = new * (1 - ink[..., None]) + colour * 0.8 * ink[..., None]
+    area = cv2.GaussianBlur(grow(old | (edge > 0.05), 2).astype(np.float32), (0, 0), 0.8)
+    return flat, new, area
+
+
+def set_board(rgb, mask, layer):
+    """Lay the English board into one frame; credits stay on top of it. (picture, mask still to heal, changed)"""
+    m, old, new, area, keep = layer
+    scale = np.sqrt(abs(np.linalg.det(m[:2, :2])))
+    if scale < 0.9:
+        old, new = (cv2.GaussianBlur(p, (0, 0), 0.4 / scale) for p in (old, new))
+    old, new, area = (cv2.warpPerspective(p.astype(np.float32), m, (W, H)) for p in (old, new, area))
+    area = np.where(keep, 0, area)
+    fit = (area > 0.3) & ~mask
+    pic = rgb.astype(np.float32)
+    if fit.sum() > 60:  # as bright as the board is in this frame, and as faint while the scene dissolves
+        for c in range(3):
+            gain, base = np.polyfit(old[fit, c], pic[fit, c], 1)
+            new[..., c] = new[..., c] * np.clip(gain, 0, 1.3) + (base if 0 <= gain <= 1.3 else pic[fit, c].mean() - old[fit, c].mean() * np.clip(gain, 0, 1.3))
+    pic = pic * (1 - area[..., None]) + new * area[..., None]
+    return pic.clip(0, 255).astype(np.uint8), mask & (area < 0.5), area > 0.02
 
 
 def roll_mask(gray, rows):
-    """The letters of the rows that get replaced, on the unrolled staff roll."""
+    """The letters of the rows that get replaced, on the unrolled staff roll, and the letters that stay."""
     top, end = ROLL_BAND
     total, seen = np.zeros((offset(ROLL_STOP) + H, W), np.float32), np.full((offset(ROLL_STOP) + H, 1), 1e-6, np.float32)
     for t in range(60, ROLL_STOP):
@@ -157,21 +234,22 @@ def roll_mask(gray, rows):
     ink, out = total / seen > 40, np.zeros(total.shape, bool)
     for x, y, w, h in rows:
         out[y:y + h, x:x + w] = ink[y:y + h, x:x + w]
-    return grow(out, 3)
+    return grow(out, 3), grow(ink & ~grow(out, 3), 2)
 
 
 def plan(gray, cues):
-    """{frame: [(mask, ink, outline, opacity)]}"""
-    jobs, rolls = {}, [c for c in cues if c[0] == "roll"]
+    """{frame: [(healing 0-1, ink, outline, opacity)]}, {frame: (homography of the board, letters that stay)}"""
+    jobs, boards, rolls = {}, {}, [c for c in cues if c[0] == "roll"]
     for frame, box, style, anchor, text in cues:
-        if frame != "roll":
+        if frame != "roll" and style != "board":
             rolls_in = frame.endswith("r")
             mask, alpha = follow(gray, frame.rstrip("r"), box, style == "sub")
             ink, edge = draw(text, style, anchor, box)
             print(f"  {frame:>19} {min(alpha)}-{max(alpha)} {text}")
             for t, a in alpha.items():
                 if not (rolls_in and t < CARD_STOP):
-                    jobs.setdefault(t, []).append((mask, ink, edge, a))
+                    # how much to heal. Measured fades miss the faintest letters, so not below 70%; times by hand do not
+                    jobs.setdefault(t, []).append((mask * min(1, 5 * a if ":" in frame else 0.7 + 3 * a), ink, edge, a))
             for t in range(CARD_STOP - 1, 0, -1) if rolls_in else ():
                 down = offset(CARD_STOP - t)
                 if down > ROLL_BAND[1] - box[1]:
@@ -181,7 +259,7 @@ def plan(gray, cues):
                     new[down:ROLL_BAND[1]] = p[:ROLL_BAND[1] - down]
                 jobs.setdefault(t, []).append((*moved, 1.0))
     if rolls:
-        mask = roll_mask(gray, [c[1] for c in rolls])
+        mask, stays = roll_mask(gray, [c[1] for c in rolls])
         ink, edge = np.zeros(mask.shape, np.float32), np.zeros(mask.shape, np.float32)
         for _, (x, y, w, h), style, anchor, text in rolls:
             for whole, part in zip((ink, edge), draw(text, style, anchor, (x, 40, w, h))):
@@ -193,7 +271,14 @@ def plan(gray, cues):
             # it fades with the picture at the end: as bright as the roles that stay
             if (mask[o] & window).any() or (edge[o] * window).any():
                 jobs.setdefault(t, []).append((mask[o] & window, ink[o] * window, edge[o] * window, 1.0))
-    return jobs
+        for frame, box, style, *_ in cues:
+            if style == "board":
+                seen, found = track(gray, int(frame), box, lambda t: (mask | stays)[offset(t):offset(t) + H])
+                print(f"  board: found in {found} of {len(seen)} frames")
+                boards = {t: (seen.get(t), stays[offset(t):offset(t) + H] & window) for t in {*jobs, *seen} if t < ROLL_STOP}
+                for t in seen:
+                    jobs.setdefault(t, [])
+    return jobs, boards
 
 
 def _gray(data):
@@ -201,18 +286,24 @@ def _gray(data):
 
 
 def _paint(job):
-    data, room, layers = job
+    data, room, layers, sign = job
     f = bs3.Frame(data)
     rgb = f.rgb()
-    mask = np.any([m for m, *_ in layers], 0)
-    lit = np.nonzero(np.median(rgb.max(-1), 1) > 8)[0]
+    mask = np.any([m > 0 for m, *_ in layers], 0) if layers else np.zeros((H, W), bool)
+    laid = stay = np.zeros((H, W), bool)
+    if sign:
+        stay = grow(sign[-1], 1)
+        if sign[0] is not None:
+            rgb, mask, laid = set_board(rgb, mask, sign)
+    lit = np.nonzero(np.percentile(rgb.max(-1), 95, 1) > 16)[0]  # not the median: the last scene is mostly black
     top, end = (lit[0], lit[-1] + 1) if len(lit) and lit[0] < 40 and lit[-1] > 190 else (0, H)
     pic = np.where(mask[..., None], 0, rgb).astype(np.float32)  # in a letterboxed picture the black must not bleed in
-    pic[top:end] = cv2.inpaint(rgb[top:end].copy(), mask[top:end].astype(np.uint8), 4, cv2.INPAINT_TELEA)
+    # letters that stay must not bleed in either
+    pic[top:end] = cv2.inpaint(rgb[top:end].copy(), (mask | stay)[top:end].astype(np.uint8), 4, cv2.INPAINT_TELEA)
     # letters almost gone: healing would show more than they do
-    much = np.max([m * min(1, 0.7 + 3 * a) for m, _, _, a in layers], 0)[..., None]
+    much = np.max([m * mask for m, *_ in layers] or [mask], 0)[..., None]
     pic = rgb * (1 - much) + pic * much
-    touched = mask.copy()
+    touched = mask | laid
     for _, ink, edge, a in layers:
         pic = pic * (1 - edge[..., None] * a * 0.9)
         pic = pic * (1 - ink[..., None] * a) + 248 * ink[..., None] * a
@@ -231,10 +322,14 @@ def repaint(data, cues, pool):
     data, frames = bytearray(data), video(data)
     order = sorted(frames)
     gray = np.stack(pool.map(_gray, [frame_bytes(data, frames[n]) for n in order], 32))
-    jobs = plan(gray, cues)
+    jobs, boards = plan(gray, cues)
     del gray
     todo = sorted(jobs)
-    work = ((frame_bytes(data, frames[order[t]]), len(frames[order[t]]) * BODY, jobs[t]) for t in todo)
+    for frame, box, style, _, text in cues:
+        if style == "board":
+            pictures = board(bs3.Frame(frame_bytes(data, frames[order[int(frame)]])).rgb(), box, text)
+            boards = {t: (m, *pictures, keep) for t, (m, keep) in boards.items()}
+    work = ((frame_bytes(data, frames[order[t]]), len(frames[order[t]]) * BODY, jobs[t], boards.get(t)) for t in todo)
     squeezed = []
     for t, (new, dead) in zip(todo, pool.imap(_paint, work, 8)):
         squeezed += [(dead, t)] * (dead > 1)

@@ -1,0 +1,11 @@
+# Texts meant to be centred, measured by inkbox.py in tools/qa_check.py: shot in work/qa/runs/en, inside of the box
+# x,y,w,h (one or more), then options of inkbox.py. --tol: a date and a name change length, their place is fixed.
+new_game/0001_start.png	75,30,216,12	--ink=230,230,230	--diff=90
+new_game/0002_circle.png	16,30,283,12	--ink=230,230,230	--diff=90
+new_game/0003_start.png	16,30,283,12	--ink=230,230,230	--diff=90
+new_game/0005_circle.png	16,30,283,12	--ink=230,230,230	--diff=90
+new_game/0008_circle.png	16,30,283,12	--ink=230,230,230	--diff=90
+fx_10/0003_fx40.png	104,69,112,10	--bg=98,49,41	--diff=65
+battle_defend/0010_ring.png	13,191,106,8	197,191,106,8	13,205,106,10	197,205,106,10	--ink=230,230,230	--diff=90	--tol=5
+cup_967/0009_open.png	89,183,142,11	--ink=230,230,230	--diff=90	--tol=5
+home_calendar/0001_start.png	130,31,62,12	--ink=230,230,230	--diff=90	--tol=4
