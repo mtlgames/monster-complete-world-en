@@ -1,4 +1,4 @@
-"""review.py: independent read-only reviews by the review agent (docs/decisions.md D7), several at a time.
+"""review.py: independent read-only reviews by the review agent (docs/decisions.md D14), several at a time.
 
     python -X utf8 tools/review.py batch work/review/b001-002.txt ...          -> work/review/b001-002.report.md
     python -X utf8 tools/review.py story work/qa/story/chapters/01_*.txt ...   -> work/qa/story/reports/01_*.md
@@ -15,7 +15,7 @@ from pathlib import Path
 from skill import SKILL
 
 ROOT = Path(__file__).resolve().parent.parent
-SPEC = "antigravity:gemini-4-neon-high"
+SPEC = "codex"
 BRIEF = {"batch": "docs/reviewer-brief.md", "story": "docs/story-reviewer-brief.md"}
 PART = 90_000  # bytes: a longer chapter goes out in parts, or the reviewer skims its end
 

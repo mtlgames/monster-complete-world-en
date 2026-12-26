@@ -13,13 +13,17 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue and story | Translated |
+| Menus, items, skills, system messages | Translated |
+| Pictures with text | Translated; the title logo stays Japanese, with the English title under it |
+| Name entry | English letters |
+| Movies (intro subtitles, theme lyrics, staff credits) | English |
+| Voices | Japanese |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Tested in PCSX-Redux with an SCPH-5500 BIOS; not on real hardware. At start-up the screen stays black for about 20
+seconds, as in the original.
+
+Known issues: see [Issues](../../issues).
 
 ## What's here
 
@@ -43,7 +47,8 @@ Needs Python 3.12+ and your own dump of the Japanese game.
 git clone https://github.com/mtlgames/monster-complete-world-en
 cd monster-complete-world-en
 # copy your dump to: rom/Monster Complete World (Japan).bin
-#   (503,158,656 bytes, SHA-1 a73cb63fe9de1d3d0df85edb5e60b2aa04954d24; the build refuses any other dump, see rom.sha1)
+#   (503,158,656 bytes, CRC32 635FBF5D, SHA-1 a73cb63fe9de1d3d0df85edb5e60b2aa04954d24; the build refuses any
+#   other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/monster-complete-world_en.bin + .cue
 python -X utf8 tools/check.py                          # tests + text lint
 ```

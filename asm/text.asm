@@ -127,6 +127,9 @@ LINE_MAX    equ 272         ; last pen position that still draws
     jal  date_num
 .org 0x80097FC4
     addiu a3,zero,-33
+.org 0x80018BDC             ; the hero screen's "SEISEKI@" header (romaji for results; '@' ends it)
+    .asciiz "RECORD@"
+
 .org 0x800CA7D8             ; the hero's birthday "1/1": the day without padding
     jal  date_num
 
@@ -1051,6 +1054,11 @@ small_text:
     ori  t1,zero,0x8140
     beq  t0,t1,@@space
     ori  t3,zero,9
+    ori  t1,zero,0x817C     ; a full-width minus (empty party slots): the long dash's tile
+    bne  t0,t1,@@symbols
+    nop
+    ori  t0,zero,0x815B
+@@symbols:
     la   t2,SMALL_SYMS      ; the symbols, still at their old tiles
     ori  t4,zero,0x48
 @@symbol:

@@ -14048,7 +14048,7 @@
   "ram": "0x8001b754",
   "group": "exe_rodata",
   "jp": "を差し込んで{nl}",
-  "en": ": insert it.{nl}",
+  "en": " not inserted.{nl}",
   "max": 19,
   "ptrs": [],
   "lui_refs": [
