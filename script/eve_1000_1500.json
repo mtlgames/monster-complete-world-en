@@ -204,7 +204,7 @@
   "off": "0x13",
   "group": "eve_dialogue",
   "jp": "キミは{nl}この世界のことを詳しく説明できるかい？",
-  "en": "Hey, can you explain{nl}all about this world, baby?",
+  "en": "Hey, can you explain all about{nl}this world, baby?",
   "max": null,
   "status": "done",
   "notes": "speaker=2"
@@ -2570,7 +2570,7 @@
   "off": "0xae",
   "group": "eve_dialogue",
   "jp": "残る{c1}４魔将{c0}は２匹・・",
-  "en": "...then two of the {c1}Four Demon Generals{c0}{nl}remain...",
+  "en": "...then two of the{nl}{c1}Four Demon Generals{c0} remain...",
   "max": null,
   "status": "done",
   "notes": "speaker=16"
@@ -7960,7 +7960,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "僕はモンスターの{c1}得意月{c0}を説明するダス",
-  "en": "I'm here to explain a monster's {c1}best month{c0},{nl}yessir!",
+  "en": "I'm here to explain{nl}a monster's {c1}best month{c0}, yessir!",
   "max": null,
   "status": "done",
   "notes": "speaker=5"
@@ -9108,7 +9108,7 @@
   "off": "0x21e",
   "group": "eve_dialogue",
   "jp": "病気の治し方、わかってくれたかしら？",
-  "en": "Do you understand how to cure sickness now,{nl}darling?",
+  "en": "Do you understand how to cure sickness{nl}now, darling?",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -10438,7 +10438,7 @@
   "off": "0x506",
   "group": "eve_dialogue",
   "jp": "い、以上が属性の説明です・・{nl}わ、わかりましたか？",
-  "en": "Th-that's all about the elements...{nl}Um, did you understand it?",
+  "en": "Th-that's all about the elements...{nl}D-did you get it?",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -10802,7 +10802,7 @@
   "off": "0x72",
   "group": "eve_dialogue",
   "jp": "聞きたい？{nl}ねぇ、聞きたい？",
-  "en": "Wanna hear it?{nl}Hey, hey, wanna hear it?",
+  "en": "Wanna hear it?{nl}Hey, wanna hear it?",
   "max": null,
   "status": "done",
   "notes": "speaker=8"
@@ -13252,7 +13252,7 @@
   "off": "0x25a",
   "group": "eve_dialogue",
   "jp": "ワタクシの説明・・{nl}理解できましたかな？",
-  "en": "My humble explanation...{nl}Was it quite clear to you?",
+  "en": "My humble explanation...{nl}Was it quite clear?",
   "max": null,
   "status": "done",
   "notes": "speaker=9"
@@ -17172,7 +17172,7 @@
   "off": "0x39",
   "group": "eve_dialogue",
   "jp": "この技は{c1}ジャド{c0}という{nl}モンスターが覚えるぞ",
-  "en": "There's a monster called {c1}Jad{c0}{nl}that learns it.",
+  "en": "There's a monster called {c1}Shado{c0}{nl}that learns it.",
   "max": null,
   "status": "done",
   "notes": "speaker=4"
@@ -17200,7 +17200,7 @@
   "off": "0x8d",
   "group": "eve_dialogue",
   "jp": "{c1}ジャド{c0}なら、{nl}{c1}洞窟{c0}にいると聞いたぞ",
-  "en": "As for {c1}Jad{c0}, I hear tell{nl}it lives in a {c1}cave{c0}.",
+  "en": "As for {c1}Shado{c0}, I hear tell{nl}it lives in a {c1}cave{c0}.",
   "max": null,
   "status": "done",
   "notes": "speaker=4"
@@ -19762,7 +19762,7 @@
   "off": "0x1b",
   "group": "eve_dialogue",
   "jp": "どうだ？{nl}オイラが回復してやろうか？",
-  "en": "How about it?{nl}Want me to heal ya?",
+  "en": "How about it?{nl}Let me heal ya?",
   "max": null,
   "status": "done",
   "notes": "speaker=10"
@@ -24102,7 +24102,7 @@
   "off": "0x1a2",
   "group": "eve_dialogue",
   "jp": "我が名は炎竜{c1}フレアルディアス{c0}！",
-  "en": "I am the Flame Dragon{nl}{c1}Flarealdias{c0}!",
+  "en": "I am the Flame Dragon {c1}Flarealdias{c0}!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -24676,7 +24676,7 @@
   "off": "0x141",
   "group": "eve_dialogue",
   "jp": "我が名は白竜{c1}シルフィード{c0}・・",
-  "en": "I am the White Dragon{nl}{c1}Sylpheed{c0}...",
+  "en": "I am the White Dragon {c1}Sylpheed{c0}...",
   "max": null,
   "status": "done",
   "notes": ""

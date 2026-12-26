@@ -39,8 +39,17 @@ No other `￥`, `＠`, `＾`, or `#` codes appear anywhere in the extracted corp
   `ref_table`. `tools/insert.py` does this by itself.
 - Inline literals: the compiler copied 546 short strings with fixed-length load/store runs, which cut a longer string.
   `tools/copies.py` finds them, `insert.py` turns each into a call that copies up to the NUL.
-- Layout code measured text with `strlen` (2 bytes = 13 px): 113 calls and two inlined loops now call `vlen`.
+- Layout code measured text with `strlen` (2 bytes = 13 px): 112 calls and two inlined loops now call `vlen`, and so do
+  the line buffer's own `strlen` (`0x80070438`, 38 callers) and its 22 hand-written copies (`buf_len`);
+  the skill banner in battle calls `half_px` instead and is centred to the pixel (elsewhere to the 13 px cell).
+- After a full-width space the pen moves on by 7 px for each digit (or `0x81AD` pad, after an optional ＋) that follows:
+  digits are 6 px wide instead of 13, so columns of numbers padded with `　` still end on one line. `boxlog.width` has
+  the same rule. Before a number, pad with `　` as the Japanese line did.
+- `team_name` centres the team names over the battle bar (the original starts them 32 px left of the middle).
+- `date_num` writes a cup's date without padding; the calendar's "Advance to ...?" box is as wide as its text.
 - Battle bar and command labels use the 8x8 menu font (`small_text` `0x800E8E5C`): ASCII about 6 px each, no `[` `]`.
+- The stat bar under the party lists is two lines padded with full-width spaces over labels in one picture (1560):
+  `stat_row` puts each number at its Japanese column plus a shift (`stat_rows`).
 - Name entry keeps one character per cell. For the team and for a new monster the field opens empty instead of holding
   a suggested name (the editor only handles 2-byte letters); leaving it empty gives that name, as in the original.
   The hero's field does the same for a default name in ASCII (`hero_field`): Karasumaru, 10 letters for 8 cells. Chiffon,
@@ -55,6 +64,8 @@ Rules for the English text (`insert.py` or a test fails on the first three):
 - Keep the Japanese line's number of colour codes: window code subtracts 8 bytes per `{c1}...{c0}` pair.
 - The keyboard and the default names that fit it (`marker.FIXED`), `mc_title` and `exe_00bf04` stay full-width.
 - "`" draws the name entry's OK key.
+- A question with Yes/No answers: the answer window opens centred over the text box, so its letters must end before it
+  (`widths.py`, `under_answers`).
 
 ## Box sizes
 

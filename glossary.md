@@ -141,7 +141,7 @@ enforces them, and each batch's `build/terms_<batch>.txt` lists the ones it uses
 | マネー | Money | | support effect | |
 | ヒット | Hit | | support effect | |
 | ガード | Guard | | support effect | |
-| 反抗 | rebel / rebelling / rebellious / rebellion | | status | |
+| 反抗 | rebel / rebelling / rebellious / rebellion (care gauge: Rebel) | | status | |
 | 空腹 | hungry / hunger | | status | |
 | 病気 | sick / sickness / illness | | status | |
 | 石化 | petrified / petrify / petrification / stone | | status | |
@@ -172,7 +172,7 @@ enforces them, and each batch's `build/terms_<batch>.txt` lists the ones it uses
 | トロフィー | trophy / trophies | | | |
 | ステージ | stage | | a floor of a dungeon | |
 | 得意技 | specialty | | | |
-| ジャド | Jad | | | |
+| ジャド | Shado | | the original's slip for monster 143, シャド | |
 | スペクトラルフォース | Spectral Force | | the maker's other games: titles stay | |
 | スペクトラルタワー | Spectral Tower | | | |
 | アイラ降臨 | Aira Descends | | | |
@@ -196,10 +196,11 @@ enforces them, and each batch's `build/terms_<batch>.txt` lists the ones it uses
 
 Elements: 火 fire, 氷 ice, 水 water, 光 light, 土/地 earth, 風 wind, 無 none. Terrains: 森 forest, 沼 swamp, 海 sea,
 氷 ice, 遺跡 ruins, 洞窟 cave. Foods: 葉 leaf, 木の実 nut, 肉 meat, 魚 fish, 虫 bug, 骨 bone, コイン coin, 果物 fruit.
-Sundays, cups and ranks: 日曜日 Sunday, Ｃランク大会 C-Rank Tournament. Partner titles: the affix a trainer glues onto
+Sundays, cups and ranks: 日曜日 Sunday, Ｃランク大会 C-Rank Tournament on a menu entry or
+title, "a C-Rank tournament" inside a sentence. Partner titles: the affix a trainer glues onto
 their monsters' names.
 
-Buttons: ○ button, × button, △ button, □ button, as signs, never "Circle" or "X". Battle commands: 仲間にする Befriend, 食べ物あげる Give Food,
+Buttons: ○ button, × button, △ button, □ button (or just "Press ○" where room is short), as signs, never "Circle" or "X". Battle commands: 仲間にする Befriend, 食べ物あげる Give Food,
 入れ替え Swap, 防御 Defend, アイテム Items, 逃げる Run. Menu labels a line of dialogue names must read as in the menu
 (モンスター編成 Arrange Monsters, 引き取り picking up, 治療 treatment).
 

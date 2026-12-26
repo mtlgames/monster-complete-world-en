@@ -25,7 +25,7 @@ from skill import SKILL
 ROOT = Path(__file__).resolve().parents[1]
 BOXES = ROOT / "docs/boxes.tsv"
 SHOTS = ROOT / "work/qa/shots/boxes"
-CELL, LINE_MAX = 13, 272
+CELL, LINE_MAX = 13, 273  # the text slot is 272 px wide; the last letter's gap may fall outside
 NAME_VARS = {"{hero}": 104, "{item}": 104, "{var_s}": 104}  # 8 full-width letters, the longest name in the original
 
 # where the code that draws a string sits -> the screen it belongs to
@@ -63,6 +63,7 @@ TEAM_BAR = 100
 SAME_PLACE = (
     ("exe_0025b0", "exe_002638", 118),  # what an item does, battle
     ("exe_0043c0", "exe_004544", 246),  # names of tournaments and trophies
+    ("exe_0047f8", "exe_0047f8", 130),  # "3/5: a new day": its box grows with it
     ("exe_004c84", "exe_004d88", 91), ("exe_004dc4", "exe_004e38", 104),  # menus of the guild
     ("exe_0052b8", "exe_0052b8", 78),  # "Star stones: " + n + " to find this dungeon"
     ("exe_005870", "exe_0058ac", 50),  # "Poison,Stone,Sick,Hungry,Rebellious". in one bar of 196 px
@@ -161,6 +162,21 @@ def too_wide(script, budget, g):
     return out
 
 
+def under_answers(entries, g):
+    """Questions whose second row runs under the Yes/No window, which opens over the box, centred on the screen."""
+    out, ask = [], None
+    for e in entries:
+        if e.get("op") == "0x0002":
+            ask = e
+        elif e.get("op") == "0x0010" and ask and ask["block"] == e["block"]:
+            rows = ask["en"].split("{nl}")
+            window = max(en_px(row, False, g) for row in e["en"].split("{nl}")) + 16
+            left = 160 - window // 2 - 7  # the cursor hangs over the frame
+            if len(rows) > 1 and 19 + en_px(rows[1], False, g) > left:
+                out.append(f"{ask['id']}: row 2 runs under the answers, room for {left - 19} px: {ask['en']}")
+    return out
+
+
 def pick_shots(folders, budget):
     """The shot of each group: the run and moment that show its widest string."""
     import json
@@ -220,6 +236,9 @@ def main(argv):
     rc = subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/boxes.py"), str(text), str(BOXES),
                          "--root", str(ROOT)]).returncode
     bad = too_wide(script, budget, fonts.glyphs())
+    for name, entries in script.items():
+        if name.startswith("eve_"):
+            bad += under_answers(entries, fonts.glyphs())
     print("\n".join(bad))
     print(f"{len(bad)} English lines too wide" if bad else "every English line fits its box")
     return 1 if bad or rc else 0

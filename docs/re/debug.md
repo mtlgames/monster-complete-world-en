@@ -35,6 +35,36 @@ Code: main 0x8001EA68 (mode table 0x80010048), field state machine 0x800205A8 (u
 - `tools/boxlog.py` turns those logs into `docs/rooms.tsv`; `tools/widths.py --shots RUNS...` picks the proof shots.
   Both need a marker build whose `work/marker.json` belongs to the same build as the logs.
 
+## QA flows and the string viewer (phase 8)
+
+- `tools/tour.py en|jp [flow ...]` plays `tools/debug/tour.lua` flows from the scene states and makes the contact
+  sheets. Regenerate the states after every build: a state keeps the old code in RAM.
+- `tools/viewer.py en|jp|sheets [--ids PREFIX,...|@FILE]` shows every string in the dojo's box
+  (`tools/debug/textview.lua`). A choice's shot also shows the question above it: when a question changes, show its
+  answers' ids again too.
+- `tools/textcov.py RUNS...`: every string of `script/` was drawn in some run (`docs/text_unshown.tsv` = waived).
+- The `award_N` flows start from `work/states/scenes/award.sstate`: run `emu.py` with flow `arena_win` from
+  `arena_apply`, `--state-every 1500 --frames 31000`, and copy the last state before the ceremony (about frame 27000).
+  The `versus_...` flows load the card that flow `card_1` saves.
+- PCSX-Redux has one pad and one card here: two-player flows write pad 2 into RAM, `tools/debug/onecard.lua` sends card
+  slot 2 to slot 1.
+
+| Address | What |
+|---|---|
+| 0x800B4278 | file request: a0 = list of 24-byte entries, u16 at +4 = `SBAT_CHR.DAT` entry. Change the number to see any picture |
+| 566 + n | effect file of skill n (skills: 28 bytes each at 0x8012EA7C) |
+| 535-538 / 967-980 / 981 | arena sign by season / the 14 cups / round titles |
+| 1099 + id / 1332-1396 | monster sprites / big fighters (their monster ids: 0x801258F0) |
+| 0x8016A750, +1, +2 | memory card screen: type (0 load, 1 save, 2 battle load, 3 trade save, 5 PocketStation), 0, 0; then mode 1 |
+| 0x8016A848, 0x8016A86A | pads 1 and 2: `00 41 lo hi`, FF = unplugged |
+| monster +0x1E..21, +0x22 | skills, how many of them are learned |
+| monster +0x2E, +0x2F, +0x30 | EXP (100 = level up); hunger and sickness (high and low nibble); rebellion (high nibble) |
+| 0x8014EE94, 0x80126D3E | tournament (0 = C rank, 1 = B, 2 = the month's A rank cup), month 0-11 |
+| 0x8010E0B0 | movie records, 24 bytes: path, 0, 1, 320, 240, frames. `tools/debug/movie.lua` plays any movie at the title |
+
+Not our bugs (the original does the same): item 98 (Tofu Sculpture) prints garbage as its description; monsters poked
+into the party by some ids (21, 28, 35 ...) fight as garbled sprites.
+
 ## Not reached yet (add when a phase needs them)
 
 Game over, ending scenes (movies are files: check by extracting frames), later dungeons and their events.

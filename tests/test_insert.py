@@ -185,7 +185,8 @@ def test_engine_measures_like_the_tools(built, table):
     uc.mem_write(0x10000, bytes(exe.data[0x800:0x800 + 0x1E0000 - 0x10000]))
     g, long_name = fonts.glyphs(), next(iter(exe.refs))
     for raw in (b"", b"Hi", TORTURE.encode(), "名 ab　c".encode("cp932"), b"ab" + exe.ref(long_name) + b"cd",
-                insert.encode("{c1}Win{c0} it", table)):
+                insert.encode("{c1}Win{c0} it", table), "　　７５０Ｇ".encode("cp932"), "a　＋１０".encode("cp932"),
+                "　".encode("cp932") + b"\x81\xad" + "５　９".encode("cp932")):
         uc.mem_write(0x1F0000, raw + b"\0")
         for reg, v in ((mc.UC_MIPS_REG_4, 0x1F0000), (mc.UC_MIPS_REG_29, 0x1FF000), (mc.UC_MIPS_REG_31, 0x1000)):
             uc.reg_write(reg, v | 0x80000000 if v != 0x1000 else 0x80001000)
@@ -193,6 +194,12 @@ def test_engine_measures_like_the_tools(built, table):
         full = boxlog.expand(raw, list(exe.refs))
         want = 2 * -(-boxlog.width(full, g) // boxlog.CELL) + 4 * len(boxlog.COLOUR.findall(full))
         assert uc.reg_read(mc.UC_MIPS_REG_2) == want, raw
+        if raw:
+            uc.reg_write(mc.UC_MIPS_REG_4, 0x801F0000)
+            uc.reg_write(mc.UC_MIPS_REG_31, 0x80001000)
+            uc.emu_start(exe.sym["half_px"], 0x80001000, count=200000)
+            assert uc.reg_read(mc.UC_MIPS_REG_2) == boxlog.width(full, g) // 2, raw
+        assert uc.reg_read(mc.UC_MIPS_REG_29) == 0x801FF000
 
 
 def test_only_the_expected_code_changes(built):
@@ -200,7 +207,7 @@ def test_only_the_expected_code_changes(built):
     exe, out, _ = built
     (out / "bare").write_bytes(exe.original)
     bare = insert.Exe(exe.original, out / "bare")
-    assert bare.layout_strlen() == 113  # of 118; the others are string and memory code
+    assert bare.layout_strlen() == 112  # of 118; one is half_px's (battle banner), the others are string and memory code
     allowed = set()
     for name in ("exe_rodata.json", "exe_sdata.json"):
         for e in json.loads((ROOT / "script" / name).read_text(encoding="utf-8")):
@@ -211,7 +218,7 @@ def test_only_the_expected_code_changes(built):
     code = range(0x8001E800 - insert.EXE_BASE, copies.CODE[1], 4)
     assert not [hex(i) for i in code if exe.data[i:i + 4] != bare.data[i:i + 4] and i not in allowed]
     hooks = [i for i in code if bare.data[i:i + 4] != exe.original[i:i + 4]]
-    assert len(hooks) < 200, len(hooks)
+    assert len(hooks) < 320, len(hooks)  # 22 hand-written strlens account for 100 of them
 
 
 def test_measure():

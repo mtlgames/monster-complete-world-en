@@ -13,7 +13,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | [disc.md](disc.md) | disc files, `*.DAT` archive, free space | archive and repack verified |
-| [text.md](text.md) | encoding, control codes, font, text ranges, pointers | encoding and font verified; event opcodes guessed |
+| [text.md](text.md) | encoding, control codes, font, text ranges, pointers | verified: encoding, font, event opcodes, pointers, text ranges |
 | [graphics.md](graphics.md) | every Japanese element drawn as graphics | survey of TIMs and movies |
 | [debug.md](debug.md) | warps, RAM flags, event viewer | verified |
 

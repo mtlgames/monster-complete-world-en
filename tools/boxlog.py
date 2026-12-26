@@ -22,6 +22,7 @@ CELL, LINE = 13, 15
 TAG = re.compile(rb"\[(\d+)\]")
 COLOUR = re.compile(rb"\x81\x97..", re.S)
 NEWLINE = re.compile(rb"\x0a|\x81\x8f\x82\x8e")
+NUMBER = re.compile(rb"(?:\x81\x7b)?((?:\x82[\x4f-\x58]|\x81\xad)*)")  # maybe a plus; digits and their padding
 
 
 def expand(raw, refs):
@@ -45,7 +46,7 @@ def width(raw, g):
             i += 1
             ch = pair.decode("cp932", "replace")
             if pair == b"\x81\x40":
-                x = ((x + CELL - 1) // CELL + 1) * CELL
+                x = ((x + CELL - 1) // CELL + 1) * CELL + len(NUMBER.match(raw, i + 1)[1]) // 2 * (CELL - 6)
             elif pair == b"\x81\xad":
                 x += 6
             elif "\uff10" <= ch <= "\uff19" or "\uff21" <= ch <= "\uff3a" or "\uff41" <= ch <= "\uff5a":

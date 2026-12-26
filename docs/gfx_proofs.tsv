@@ -1,0 +1,43 @@
+# Where each redrawn lettering was seen in the game: block, shots under work/qa (';' between them), crop x,y,w,h.
+# `python -X utf8 tools/qa_check.py proofs` makes work/qa/shots/gfx/<block>.png from it. Look at them after a re-tour.
+# 1211_sneeze and 1251_stat_up are never drawn by the game (docs/re/graphics.md), so their proof is the texture.
+30_dungeon	runs/en/dgn_out/0008_cross.png;runs/en/dgn_hero/0003_cross.png	0,0,320,240
+1158_logo	runs/en/title_menu/0001_start.png	0,20,320,120
+1178_arena_sign	runs/en/cup_967/0002_open.png	100,60,140,80
+1561_dojo_sign	runs/en/dojo_heal/0007_circle.png	100,0,120,60
+1250_mute	runs/en/fx_29/0210_fx118.png	0,0,320,240
+1251_stat_up	../gfx/out/1251_stat_up.png	0,0,1200,318
+1211_sneeze	../gfx/out/1211_sneeze.png	0,0,1200,498
+1221_death	runs/en/fx_13/0164_mash.png	0,60,320,120
+1583_fool	runs/en/fx_10/0012_fx40.png;runs/en/fx_10/0014_fx40.png	0,60,160,80
+1592_danger	runs/en/fx_13/0207_fx54.png	160,20,160,80
+1595_farewell	runs/en/fx_72/0101_mash.png;runs/en/fx_72/0093_mash.png;runs/en/fx_72/0095_mash.png	0,60,320,90
+1598_bleed	runs/en/fx_17/0154_fx69.png	0,0,320,180
+1699_ball	shots/1699_ball.png	0,0,1284,482
+1759_hero	hero/0300_m.png	160,30,160,130
+1761_legend	runs/en/raise_play/0013_mash.png	200,30,120,100
+1560_status	runs/en/home_party/0003_circle.png	0,200,320,40
+1559_menu	runs/en/home_calendar/0001_start.png;runs/en/dgn_formation/0001_start.png	0,20,320,200
+1567_plate	runs/en/battle_run/0001_ring.png	120,130,80,60
+1568_commands	runs/en/battle_run/0001_ring.png;runs/en/battle_items/0001_ring.png;runs/en/battle_force1/0001_ring.png	200,30,120,120
+1633_round	runs/en/cup_969/0019_cup.png;runs/en/arena_lose/0172_mash.png	0,30,320,160
+1260_cups	runs/en/cup_969/0014_cup.png	80,80,160,90
+1272_cup_b	runs/en/cup_979/0009_open.png	80,80,160,90
+1273_cup_c	runs/en/cup_980/0009_open.png	80,80,160,90
+1260_places	runs/en/award_969/0006_award.png;runs/en/award_969/0011_award.png	40,80,240,80
+1260_name	runs/en/cup_967/0009_open.png	40,0,240,60
+1261_name	runs/en/cup_968/0009_open.png	40,0,240,60
+1262_name	runs/en/cup_969/0014_cup.png	40,0,240,60
+1263_name	runs/en/cup_970/0009_open.png	40,0,240,60
+1264_name	runs/en/cup_971/0009_open.png	40,0,240,60
+1265_name	runs/en/cup_972/0009_open.png	40,0,240,60
+1266_name	runs/en/cup_973/0009_open.png	40,0,240,60
+1267_name	runs/en/cup_974/0009_open.png	40,0,240,60
+1268_name	runs/en/cup_975/0009_open.png	40,0,240,60
+1269_name	runs/en/cup_976/0009_open.png	40,0,240,60
+1270_name	runs/en/cup_977/0009_open.png	40,0,240,60
+1271_name	runs/en/cup_978/0009_open.png	40,0,240,60
+OP1	tour/movies/OP1_02.png	0,0,1452,1456
+OP2	tour/movies/OP2_03.png	0,0,1452,1456
+OP3	tour/movies/OP3_02.png	0,0,1452,1456
+ED	tour/movies/ED_03.png	0,0,1452,1456

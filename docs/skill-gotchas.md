@@ -19,3 +19,8 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/graphics.md`: after repainting movie subtitles, look at the original's text box just outside each cue's span: fades over bright pictures end the tracking early and leave Japanese on screen.
 - `references/graphics.md`: the same tracking also runs on after the text is gone when the picture behind has edges of its own (a ghost title). Correlating each frame's box with the letters' average, 160 frames either way, finds both faults in every movie in under a minute.
 - `references/graphics.md`: run `rectcover.py` on colours, not palette indices (several indices can be the same black), and move a glow rect and its letter rect by the same amount or they no longer line up.
+- `references/emulator-qa.md`: `qa_gate.py init` takes only `*sheet*.png` by default; sheets named 01.png need `--glob "*.png"`, else they are silently left out.
+- `references/emulator-qa.md`: a string viewer shot of a choice (Yes/No) also holds the question above it, so after changing a question its answer ids must be shown again, or reviewers judge a stale picture.
+- `references/platform-ps1.md`: PCSX-Redux scripts have one pad and one card. Second pad: write its buffer in RAM (`00 41 lo hi`). Second card: rewrite the slot argument of the BIOS card calls.
+- `references/emulator-qa.md`: savestates keep the old code: regenerate the scene states after every build with an asm change, or the tour shows the bug you just fixed.
+- `references/platform-ps1.md`: before redrawing a title made of picture cells, look for a cell two titles share (決勝戦 and １回戦 share 戦): the sheet looks right, the game shows FINAL with the end of ROUND 1.

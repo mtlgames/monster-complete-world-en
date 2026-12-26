@@ -172,7 +172,7 @@
   "ram": "0x800102d0",
   "group": "exe_rodata",
   "jp": "　　１　　２　　３　　４　　５　　６{nl}　　７　　８　　９　１０　１１　１２",
-  "en": "　　１　　２　　３　　４　　５　　６{nl}　　７　　８　　９　　１０　　１１　　１２",
+  "en": "　　１　　２　　３　　４　　５　　６{nl}　　７　　８　　９　１０　１１　１２",
   "max": 79,
   "ptrs": [],
   "lui_refs": [
@@ -229,7 +229,7 @@
   "ram": "0x80010364",
   "group": "exe_rodata",
   "jp": "　　８　　９　１０　１１　１２　１３　１４",
-  "en": "　　８　　９　　１０　　１１　　１２　　１３　　１４",
+  "en": "　　８　　９　１０　１１　１２　１３　１４",
   "max": 43,
   "ptrs": [],
   "lui_refs": [
@@ -248,7 +248,7 @@
   "ram": "0x80010390",
   "group": "exe_rodata",
   "jp": "　１５　１６　１７　１８　１９　２０　２１",
-  "en": "　　１５　　１６　　１７　　１８　　１９　　２０　　２１",
+  "en": "　１５　１６　１７　１８　１９　２０　２１",
   "max": 43,
   "ptrs": [],
   "lui_refs": [
@@ -267,7 +267,7 @@
   "ram": "0x800103bc",
   "group": "exe_rodata",
   "jp": "　２２　２３　２４　２５　２６　２７　２８",
-  "en": "　　２２　　２３　　２４　　２５　　２６　　２７　　２８",
+  "en": "　２２　２３　２４　２５　２６　２７　２８",
   "max": 43,
   "ptrs": [],
   "lui_refs": [
@@ -286,7 +286,7 @@
   "ram": "0x800103e8",
   "group": "exe_rodata",
   "jp": "　２９　３０",
-  "en": "　　２９　　３０",
+  "en": "　２９　３０",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -305,7 +305,7 @@
   "ram": "0x800103f8",
   "group": "exe_rodata",
   "jp": "　２９　３０　３１",
-  "en": "　　２９　　３０　　３１",
+  "en": "　２９　３０　３１",
   "max": 19,
   "ptrs": [],
   "lui_refs": [
@@ -1747,7 +1747,7 @@
   "ram": "0x80012700",
   "group": "exe_rodata",
   "jp": "　{c1}属性：{c0}",
-  "en": "　{c1}Element: {c0}",
+  "en": "{c1}Element: {c0}",
   "max": 19,
   "ptrs": [],
   "lui_refs": [
@@ -1766,7 +1766,7 @@
   "ram": "0x80012714",
   "group": "exe_rodata",
   "jp": "　{c1}威力：{c0}",
-  "en": "　{c1}Power: {c0}",
+  "en": "{c1}Power:{c0}",
   "max": 19,
   "ptrs": [],
   "lui_refs": [
@@ -1785,7 +1785,7 @@
   "ram": "0x80012728",
   "group": "exe_rodata",
   "jp": "{c1}命中率：{c0}",
-  "en": "{c1}Accuracy: {c0}",
+  "en": "{c1}Accuracy:{c0}",
   "max": 19,
   "ptrs": [],
   "lui_refs": [
@@ -1823,7 +1823,7 @@
   "ram": "0x80012750",
   "group": "exe_rodata",
   "jp": "　{c1}属性：{c0}－－{nl}　{c1}威力：{c0}－－{nl}{c1}命中率：{c0}－－{nl}{c1}技種類：{c0}－－",
-  "en": "　{c1}Element: {c0}--{nl}　{c1}Power: {c0}--{nl}{c1}Accuracy: {c0}--{nl}{c1}Skill Type: {c0}--",
+  "en": "{c1}Element: {c0}--{nl}{c1}Power: {c0}--{nl}{c1}Accuracy: {c0}--{nl}{c1}Skill Type: {c0}--",
   "max": 95,
   "ptrs": [],
   "lui_refs": [
@@ -2060,7 +2060,7 @@
   "ram": "0x80012990",
   "group": "exe_rodata",
   "jp": "を探している",
-  "en": " wanted",
+  "en": ", where...?",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -4220,7 +4220,7 @@
   "ram": "0x80013ff8",
   "group": "exe_rodata",
   "jp": "{c0}日に",
-  "en": "{c0}",
+  "en": "{c0}: a new day",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -6538,7 +6538,7 @@
   "ram": "0x80014fa8",
   "group": "exe_rodata",
   "jp": "{c0}ＨＰ最大　",
-  "en": "{c0}Max HP　",
+  "en": "{c0}Max HP　　",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -6557,7 +6557,7 @@
   "ram": "0x80014fb8",
   "group": "exe_rodata",
   "jp": "{c0}コウゲキ　",
-  "en": "{c0}Attack　",
+  "en": "{c0}Attack　　",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -6595,7 +6595,7 @@
   "ram": "0x80014fd8",
   "group": "exe_rodata",
   "jp": "{c0}スバヤサ　",
-  "en": "{c0}Speed　",
+  "en": "{c0}Speed　　",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -6614,7 +6614,7 @@
   "ram": "0x80014fe8",
   "group": "exe_rodata",
   "jp": "{c0}マリョク　",
-  "en": "{c0}Magic　",
+  "en": "{c0}Magic　　",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -6633,7 +6633,7 @@
   "ram": "0x80014ff8",
   "group": "exe_rodata",
   "jp": "{c0}　ＥＸＰ　",
-  "en": "{c0}EXP　",
+  "en": "{c0}EXP　　　",
   "max": 15,
   "ptrs": [],
   "lui_refs": [
@@ -7919,7 +7919,7 @@
   "ram": "0x80015678",
   "group": "exe_rodata",
   "jp": "読み込み中",
-  "en": "Loading",
+  "en": "Now loading",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -8427,7 +8427,7 @@
   "ram": "0x80015958",
   "group": "exe_rodata",
   "jp": "ＨＰ　　　",
-  "en": "",
+  "en": "HP　　　　",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -8437,7 +8437,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8446,7 +8446,7 @@
   "ram": "0x80015964",
   "group": "exe_rodata",
   "jp": "コウゲキ　",
-  "en": "Attack　",
+  "en": "Attack　　",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -8484,7 +8484,7 @@
   "ram": "0x8001597c",
   "group": "exe_rodata",
   "jp": "スバヤサ　",
-  "en": "Speed　",
+  "en": "Speed　　",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -8503,7 +8503,7 @@
   "ram": "0x80015988",
   "group": "exe_rodata",
   "jp": "マリョク　",
-  "en": "Magic　",
+  "en": "Magic　　",
   "max": 11,
   "ptrs": [],
   "lui_refs": [
@@ -10058,7 +10058,7 @@
   "ram": "0x80018104",
   "group": "exe_rodata",
   "jp": "　空腹{nl}　病気{nl}　反抗",
-  "en": "　Hungry{nl}　Sick{nl}　Rebellious",
+  "en": "  Hungry{nl}  Sick{nl}  Rebel",
   "max": 27,
   "ptrs": [],
   "lui_refs": [

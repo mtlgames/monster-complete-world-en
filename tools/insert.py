@@ -30,6 +30,12 @@ OTHER_USE = {
     "exe_13e284": {0x121D0: b""},  # "1/1 (M/D)"; the box that asks for the month alone
     "exe_13e288": {0x126A8: b""},  # and for the day
     "exe_13e988": {0xBD7B4: b""},  # the slash of a date; "Best month: 5" in the album
+    # level-up table: bytes below 0x20 move the pen that many px; every number starts at px 48
+    "exe_13e4a4": {0x54254: b"HP\x1f\x05"},
+    "exe_13e4b0": {0x543D0: b"Attack\x10"},
+    "exe_13e4b8": {0x5455C: b"Defense\x08"},
+    "exe_13e4c0": {0x546E8: b"Speed\x12"},
+    "exe_13e4c8": {0x54874: b"Magic\x15"},
     # The shop builds アイテム + 買う, 売っている + アイテム + を + 買えます and so on: the whole line in one piece, the others empty
     "exe_005ac8": {0x116A24: b""},
     "exe_13e67c": {0x116A28: b"Buy Items"},

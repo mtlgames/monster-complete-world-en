@@ -13,6 +13,7 @@ RASTER      equ 0x8002421C  ; (22-byte glyph, 4bpp cell, style)
 SJIS_GLYPH  equ 0x80028ED0  ; (2-byte text, 0) -> glyph, or a small number for a control character
 DRAWSYNC    equ 0x800ED4F8
 LOADIMAGE   equ 0x800ED7A4  ; (rect, pixels)
+SPRITE      equ 0x8006E7AC  ; (x, y, w, h, u, v, clut x, clut y, ...)
 SORTSPRITE  equ 0x800F210C
 OTAG        equ 0x8016A344
 OT_INDEX    equ 0x8014ED44  ; s16, which of the two ordering tables is being built
@@ -72,6 +73,61 @@ LINE_MAX    equ 272         ; last pen position that still draws
     b    0x800C1D90
     move t0,v0
 
+.org 0x80070438             ; strlen of TEXT_BUFFER, 38 callers that centre a text or size its box
+    j    buf_len
+    nop
+; ... and the same loop written out in 22 more places (names in the middle of a box), in two shapes
+.macro inline_len,head,reg,exit
+.org head
+    jal  buf_len
+    nop
+    b    exit
+    move reg,v0
+.endmacro
+.macro inline_len_shifted,head
+.org head
+    jal  buf_len
+    nop
+    move s0,v0
+    b    head + 15 * 4
+    sll  v0,s0,16
+.endmacro
+    inline_len 0x8007A09C,s0,0x8007A0D0
+    inline_len 0x8007A288,s0,0x8007A2BC
+    inline_len 0x800826D8,s0,0x8008270C
+    inline_len 0x80086B44,s0,0x80086B78
+    inline_len 0x8009C038,s1,0x8009C06C
+    inline_len 0x8009C1C4,s1,0x8009C1F8
+    inline_len 0x8009E488,s1,0x8009E4BC
+    inline_len 0x8009E3A0,s1,0x8009E4BC
+    inline_len 0x8009FD80,s1,0x8009FDB4
+    inline_len 0x8009FEF8,s1,0x8009FF2C
+    inline_len 0x800A4FC4,s1,0x800A4FF8
+    inline_len 0x800A515C,s1,0x800A5190
+    inline_len 0x800A5FBC,s1,0x800A5FF0
+    inline_len 0x800A5ED8,s1,0x800A5FF0
+    inline_len_shifted 0x8008258C
+    inline_len_shifted 0x80086D40
+    inline_len_shifted 0x8008F998
+    inline_len_shifted 0x8008FAD0
+    inline_len_shifted 0x800A67FC
+    inline_len_shifted 0x800A6984
+    inline_len_shifted 0x800A7B04
+    inline_len_shifted 0x800A7FD8
+
+.org 0x8007D77C             ; calendar, "Advance to 3/5?": the box started at the text and was always 246 px wide
+    negu a3,a1
+.org 0x8007D7AC
+    sll  a3,a3,1
+.org 0x8007D7B8
+    nop
+.org 0x80097F5C             ; a cup's date: numbers without padding, text in the middle of its box
+    jal  date_num
+.org 0x80097F78
+    jal  date_num
+.org 0x80097FC4
+    addiu a3,zero,-33
+
 .org 0x800213EC             ; naming the hero: "Karasumaru" is longer than the editor's 8 letters, so it opens empty
     jal  hero_field         ; was: strcpy. An empty entry still gets the default name
 
@@ -91,6 +147,70 @@ LINE_MAX    equ 272         ; last pen position that still draws
 .org 0x80085620
     jal  join_name
 
+.org 0x80069E88             ; battle: a skill's name in its banner, centred to the pixel (it was to the cell)
+    jal  half_px
+    nop
+    b    0x80069EB4
+    move a3,v0
+.org 0x80093B30             ; the arena's round titles, in three copies: last picture 0xA0 after 0x80, 0x60 after 0x40
+    addiu v0,v0,0x20
+.org 0x800992E8
+    addiu v0,v0,0x20
+.org 0x8009A30C
+    addiu v0,v0,0x20
+.org 0x80093BE4
+    jal  round_title
+.org 0x80093C78
+    jal  round_title
+.org 0x80093D08
+    jal  round_title
+.org 0x80093D94
+    jal  round_title
+.org 0x80093E24
+    jal  round_title
+.org 0x80093EB0
+    jal  round_title
+.org 0x8009939C
+    jal  round_title
+.org 0x80099430
+    jal  round_title
+.org 0x800994BC
+    jal  round_title
+.org 0x8009954C
+    jal  round_title
+.org 0x800995D8
+    jal  round_title
+.org 0x80099668
+    jal  round_title
+.org 0x8009A3BC
+    jal  round_title
+.org 0x8009A454
+    jal  round_title
+.org 0x8009A4E4
+    jal  round_title
+.org 0x8009A574
+    jal  round_title
+.org 0x8009A604
+    jal  round_title
+.org 0x8009A694
+    jal  round_title
+.org 0x800216A0             ; a new game's questions, centred: "Enter your team's name", 121 px
+    addiu a3,zero,-61
+.org 0x80021938             ; "Enter your birth month", 118 px
+    addiu a3,zero,-59
+.org 0x80021CA4             ; "Enter your birth day", 105 px
+    addiu a3,zero,-53
+.org 0x80022130             ; "Enter your blood type", 113 px
+    addiu a3,zero,-57
+.org 0x8002E2AC             ; the two teams' names in the bar under a battle
+    jal  team_name
+.org 0x8002E3B4
+    jal  team_name
+.org 0x800700B0             ; the stat bar under the party lists
+    jal  stat_row_1
+.org 0x80070170
+    jal  stat_row_2
+
 .org 0x80072AC8             ; calendar: its month was one or two digit pictures and 月; now the month's name
     nop
 .org 0x80072BDC
@@ -108,6 +228,15 @@ LINE_MAX    equ 272         ; last pen position that still draws
     lbu  a0,0(a2)
     b    0x800B5C00
     nop
+
+.org 0x800CC838             ; album: the zeros before a number under 100 (the digits are 6 px apart now) ...
+    addiu a1,a1,0x21
+.org 0x800CC89C             ; ... or under 10
+    addiu a1,a1,0x21
+.org 0x800CCD88             ; album: the facts start 10 px further right, to clear "Element: Water" ...
+    addiu a3,a3,0x56
+.org 0x800CCE88             ; ... which starts 3 px further left
+    addiu a3,a3,3
 
 ; ---------------------------------------------------------------- code and data in the freed kanji font
 .org FREE
@@ -204,7 +333,8 @@ join_name:
 .endmacro
 
 ; decode(s1 = text) -> v0 = kind, v1 = value; s1 moves on. Kinds: 0 end, 1 English glyph (v1 = width byte + 11 rows),
-; 2 Japanese glyph (v1 = 22 bytes), 3 newline, 4 colour (v1), 5 advance (v1 px), 6 full-width space.
+; 2 Japanese glyph (v1 = 22 bytes), 3 newline, 4 colour (v1), 5 advance (v1 px), 6 full-width space (v1 px
+; more in front of a number).
 ; 0x0E lo hi stands for text (lo - 0x80) + (hi - 0x80) * 127 of ref_table: what is longer than its field lives there.
 ; Always read a text to its end: ref_ret holds the way back out of such a name.
 decode:
@@ -251,7 +381,35 @@ decode:
 @@newline:
     jr   ra
     ori  v0,zero,3
-@@space:
+@@space:                    ; v1 = px that the digits of a number right behind it are narrower than their cells
+    move v1,zero
+    move t3,s1
+    lbu  t1,0(t3)
+    lbu  t2,1(t3)
+    sll  t1,t1,8
+    or   t1,t1,t2
+    ori  t2,zero,0x817B     ; a full-width plus may come first
+    bne  t1,t2,@@digit
+    nop
+    addiu t3,t3,2
+@@digits:
+    lbu  t1,0(t3)
+    lbu  t2,1(t3)
+    sll  t1,t1,8
+    or   t1,t1,t2
+@@digit:
+    ori  t2,zero,0x81AD     ; the padding inside a number
+    beq  t1,t2,@@narrow
+    ori  t2,zero,0x824F
+    subu t1,t1,t2
+    sltiu t1,t1,10
+    beqz t1,@@spaced
+    nop
+@@narrow:
+    addiu t3,t3,2
+    b    @@digits
+    addiu v1,v1,CELL - 6
+@@spaced:
     jr   ra
     ori  v0,zero,6
 @@figure:
@@ -458,7 +616,8 @@ vwf_open:
     j    0x80024158
     nop
 
-; snap(a1 = pen) -> a1: a full-width space ends on the 13 px grid, so names padded with them still line up
+; snap(a1 = pen, v1) -> a1: a full-width space ends on the 13 px grid, so names padded with them still line up; v1 px
+; more before a number, so columns of numbers end where the Japanese ones do
 snap:
     addiu a1,a1,CELL - 1
     ori  t0,zero,CELL
@@ -468,8 +627,9 @@ snap:
     sll  a1,t0,1
     addu a1,a1,t0
     sll  a1,a1,2
-    jr   ra
     addu a1,a1,t0
+    jr   ra
+    addu a1,a1,v1
 
 clear_line:
     la   t0,line
@@ -720,6 +880,59 @@ vlen:
     nop
     jr   ra
     addiu sp,sp,0x28
+; buf_len() -> v0 = vlen(TEXT_BUFFER); stands in for loops in the middle of a routine, so every other register stays
+buf_len:
+    addiu sp,sp,-0x58
+    sw   ra,0x54(sp)
+    sw   v1,0x10(sp)
+    sw   a0,0x14(sp)
+    sw   a1,0x18(sp)
+    sw   a2,0x1C(sp)
+    sw   a3,0x20(sp)
+    sw   t0,0x24(sp)
+    sw   t1,0x28(sp)
+    sw   t2,0x2C(sp)
+    sw   t3,0x30(sp)
+    sw   t4,0x34(sp)
+    sw   t5,0x38(sp)
+    sw   t6,0x3C(sp)
+    sw   t7,0x40(sp)
+    sw   t8,0x44(sp)
+    sw   t9,0x48(sp)
+    lui  a0,hi(TEXT_BUFFER)
+    jal  vlen
+    addiu a0,a0,lo(TEXT_BUFFER)
+    lw   t9,0x48(sp)
+    lw   t8,0x44(sp)
+    lw   t7,0x40(sp)
+    lw   t6,0x3C(sp)
+    lw   t5,0x38(sp)
+    lw   t4,0x34(sp)
+    lw   t3,0x30(sp)
+    lw   t2,0x2C(sp)
+    lw   t1,0x28(sp)
+    lw   t0,0x24(sp)
+    lw   a3,0x20(sp)
+    lw   a2,0x1C(sp)
+    lw   a1,0x18(sp)
+    lw   a0,0x14(sp)
+    lw   v1,0x10(sp)
+    lw   ra,0x54(sp)
+    nop
+    jr   ra
+    addiu sp,sp,0x58
+
+; half_px(a0 = text of one line) -> v0 = half its width in px
+half_px:
+    addiu sp,sp,-0x18
+    sw   ra,0x10(sp)
+    jal  vlen
+    nop
+    lw   ra,0x10(sp)
+    addiu t0,t0,1 - CELL    ; cells2 left the width + 12 there
+    srl  v0,t0,1
+    jr   ra
+    addiu sp,sp,0x18
 cells2:                     ; v0 = 2 * ceil(s2 / 13)
     addiu t0,s2,CELL - 1
     ori  t1,zero,CELL
@@ -778,7 +991,8 @@ box_measure:
     jr   ra
     addiu sp,sp,0x38
 
-; small_text(a0 = text, a1 = x, a2 = y, a3 = sprite): the 8x8 font of the menu atlas (letters redrawn 5 px wide)
+; small_text(a0 = text, a1 = x, a2 = y, a3 = sprite, 0 = only measure) -> v0 = x behind the text: the 8x8 font of the
+; menu atlas (letters redrawn 5 px wide)
 small_text:
     addiu sp,sp,-0x28
     sw   ra,0x24(sp)
@@ -822,7 +1036,7 @@ small_text:
     beq  t0,t1,@@move       ; number padding: a digit's width
     ori  t3,zero,6
     ori  t1,zero,0x8140
-    beq  t0,t1,@@move
+    beq  t0,t1,@@space
     ori  t3,zero,9
     la   t2,SMALL_SYMS      ; the symbols, still at their old tiles
     ori  t4,zero,0x48
@@ -846,6 +1060,8 @@ small_text:
     beqz t5,@@move
     nop
 @@tile:
+    beqz s1,@@move
+    nop
     sb   t4,0xE(s1)
     sb   t5,0xF(s1)
     sh   s2,4(s1)
@@ -875,6 +1091,29 @@ small_text:
     enter_ref s0
     b    @@next
     nop
+@@space:                    ; on the stat bar the next number starts at its Japanese column, 9 px per 2 bytes
+    la   t4,stat_bar
+    lw   t5,0(t4)           ; the row's text, 0 = not the bar
+    nop
+    beqz t5,@@move
+    subu t5,s0,t5           ; bytes so far, one more after a name of odd length
+    srl  t5,t5,1
+    sll  t5,t5,1
+    sll  t1,t5,3
+    addu t1,t1,t5
+    srl  t1,t1,1
+    lw   s2,4(t4)
+    lw   t4,8(t4)           ; the row's entry in stat_rows
+    addu s2,s2,t1
+    lw   t2,0(t4)
+    nop
+    sltu t2,t5,t2
+    bnez t2,@@bar_shift
+    lw   t3,4(t4)           ; the first number's shift
+    lw   t3,8(t4)           ; the later ones'
+@@bar_shift:
+    b    @@next
+    addu s2,s2,t3
 @@move:
     b    @@next
     addu s2,s2,t3
@@ -887,6 +1126,7 @@ small_text:
     b    @@next
     move s0,t1
 @@return:
+    move v0,s2
     lw   s3,0x1C(sp)
     lw   s2,0x18(sp)
     lw   s1,0x14(sp)
@@ -895,6 +1135,79 @@ small_text:
     nop
     jr   ra
     addiu sp,sp,0x28
+
+; a team's name (arguments of small_text): the original starts 8 letters of 8 px left of the bar's middle; centre it
+team_name:
+    addiu sp,sp,-0x28
+    sw   ra,0x20(sp)
+    sw   a0,0x10(sp)
+    sw   a1,0x14(sp)
+    sw   a2,0x18(sp)
+    sw   a3,0x1C(sp)
+    move a1,zero
+    jal  small_text
+    move a3,zero
+    lw   a1,0x14(sp)
+    srl  v0,v0,1
+    addiu a1,a1,32
+    subu a1,a1,v0
+    lw   a0,0x10(sp)
+    lw   a2,0x18(sp)
+    lw   a3,0x1C(sp)
+    lw   ra,0x20(sp)
+    j    small_text
+    addiu sp,sp,0x28
+
+; date_num(a0 = number): appends it to TEXT_BUFFER; the original's version pads it to two cells
+date_num:
+    move a1,a0
+    lui  a0,hi(TEXT_BUFFER)
+    addiu a0,a0,lo(TEXT_BUFFER)
+    j    0x800E9370
+    move a2,zero
+
+; the bar under the party lists: its labels are one picture, its numbers two strings padded for 9 px letters
+stat_row_1:
+    la   t0,stat_rows
+    b    stat_row
+    nop
+stat_row_2:
+    la   t0,stat_rows + 12
+stat_row:
+    la   t1,stat_bar
+    sw   a0,0(t1)
+    sw   a1,4(t1)
+    sw   t0,8(t1)
+    addiu sp,sp,-0x18
+    sw   ra,0x10(sp)
+    jal  small_text
+    nop
+    la   t1,stat_bar
+    sw   zero,0(t1)
+    lw   ra,0x10(sp)
+    nop
+    jr   ra
+    addiu sp,sp,0x18
+
+; one of a round title's three pictures (arguments of SPRITE). The final's last one was the 戦 it shared with 1回戦:
+; FINAL needs two, so 0x60 as the last texture column means "skip it and centre the others"
+ROUND_U     equ 0x8015D27E  ; the pictures' texture columns
+round_title:
+    lui  t0,hi(ROUND_U + 4)
+    lh   t0,lo(ROUND_U + 4)(t0)
+    ori  t1,zero,0x60
+    bne  t0,t1,@@draw
+    lw   t0,0x10(sp)
+    nop
+    beq  t0,t1,@@skip
+    nop
+    addiu a0,a0,16
+@@draw:
+    j    SPRITE
+    nop
+@@skip:
+    jr   ra
+    nop
 
 ; copy_text(at = dest, t8 = text, t8's and t9's old values at 0 and 4(sp)): the inline literal copies call it through
 ; one stub each (tools/insert.py), so it must leave every register but at and ra alone
@@ -917,6 +1230,11 @@ font_en:
 small_font:
     .incbin SMALL_BIN
 .align 4
+stat_bar:                   ; text of the row being drawn (0 = none), its x, its entry below
+    .word 0, 0, 0
+stat_rows:                  ; numbers starting before this many bytes, px to move those by, px for the others
+    .word 22, 19, -3        ; level (after names of up to 91 px) and HP
+    .word 10, 0, 9          ; attack, then defense, speed, magic: at the right of their three cells
 ref_table:                  ; address of the pointer list, written by tools/insert.py
     .word 0
 ref_ret:

@@ -3858,7 +3858,7 @@
   "off": "0x85",
   "group": "eve_dialogue",
   "jp": "ね？{nl}{hero}さん？",
-  "en": "Okay?{nl}{hero}-san?",
+  "en": "Right?{nl}{hero}-san?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -8016,7 +8016,7 @@
   "off": "0xc",
   "group": "eve_dialogue",
   "jp": "ここで会うなんて奇遇ですわね",
-  "en": "Fancy meeting you here!",
+  "en": "What a surprise, meeting you here!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -10746,7 +10746,7 @@
   "off": "0x77",
   "group": "eve_dialogue",
   "jp": "{c1}Ａランクの大会を優勝{c0}すれば{nl}なんと{c1}７個もの星石{c0}が手に入るぞい",
-  "en": "{c1}Win an A-Rank Tournament{c0}, and you get{nl}no fewer than {c1}7 star stones{c0}!",
+  "en": "{c1}Win an A-Rank tournament{c0}, and you get{nl}no fewer than {c1}7 star stones{c0}!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -11684,7 +11684,7 @@
   "off": "0xf9",
   "group": "eve_dialogue",
   "jp": "イロイロと進化するみたい・・",
-  "en": "it evolves into all sorts of things,{nl}apparently...",
+  "en": "it evolves into{nl}all sorts of things, apparently...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -14470,7 +14470,7 @@
   "off": "0x75",
   "group": "eve_dialogue",
   "jp": "・・ってなカンジみたいね",
-  "en": "...That's about how it goes,{nl}apparently.",
+  "en": "...That's about{nl}how it goes, apparently.",
   "max": null,
   "status": "done",
   "notes": ""

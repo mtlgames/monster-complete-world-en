@@ -22,11 +22,11 @@ SBAT only = the image is in `SBAT.DAT`, which the EXE never names, and has no tw
 | 1183 | repeated も ん ど (wall pattern) | decoration | kept: a texture of loose kana, not a word |
 | 1184, 1186, 1187 | ×キャンセル (with OK, HELP), モンコン技, 入れ替え, 交渉, アイテム, 逃げる | button help, field battle menu | unused: SBAT only |
 | 1204 | ダミー | placeholder effect | kept: "dummy" on a texture no effect names |
-| 1211 | ハクション | effect lettering | English: 1211_sneeze |
+| 1211 | ハクション | effect lettering | English: 1211_sneeze (loaded by Pollen, but the game never draws the lettering) |
 | 1213, 1220, 1258 | アホー, 危険 | effect lettering | unused: SBAT only (twins 1583, 1592) |
 | 1221 | 死 天 滅 殺 | effect lettering | English: 1221_death |
 | 1250 | 黙 | effect lettering | English: 1250_mute |
-| 1251 | 攻撃力上昇, 守備力上昇, 素早さ上昇, 魔力上昇 | banners | English: 1251_stat_up |
+| 1251 | 攻撃力上昇, 守備力上昇, 素早さ上昇, 魔力上昇 | banners | English: 1251_stat_up (loaded by Charge Peerless, but the game never draws the lettering) |
 | 1260-1273 | 表彰式, 優勝, 準優勝, ３位, 惨敗, ランクＡ/Ｂ/Ｃ, one cup name each | tournament result | English: 1260_cups 1260_places 1260_name 1261_name 1262_name 1263_name 1264_name 1265_name 1266_name 1267_name 1268_name 1269_name 1270_name 1271_name 1272_cup_b 1273_cup_c |
 | 1274 | 準決勝 | tournament round | unused: SBAT only (twin 1633) |
 | 1559 | 日 月 火 水 木 金 土, ようび, 前 後 待 | menu atlas | English: 1559_menu |
@@ -41,7 +41,7 @@ SBAT only = the image is in `SBAT.DAT`, which the EXE never names, and has no tw
 | 1633 | １回戦 to 決勝 | tournament round | English: 1633_round |
 | 1699 | 一匹狼 | effect lettering | English: 1699_ball |
 | 1759 | オレにまかせろ, 超 | cut-in captions | English: 1759_hero (超, one brush kanji behind the art, stays) |
-| 1761 | ダイセイコウ, セイコウ, ヘンカ ナシ, ダイシッパイ | result legend | English: 1761_legend |
+| 1761 | ダイセイコウ, セイコウ, ヘンカ ナシ, ダイシッパイ, ヨソウ (under the pointer) | result legend | English: 1761_legend |
 
 ## Movies (`MOV/*.STR`, burned in)
 
@@ -50,7 +50,7 @@ SBAT only = the image is in `SBAT.DAT`, which the EXE never names, and has no tw
 | OP1 | staff names (roles are already English) | opening | English: OP1 (the logo card at the end stays, D5) |
 | OP2 | voiced story intro with Japanese subtitles | story | English: OP2 |
 | OP3 | theme song: title card and karaoke lyrics, logo card | song | English: OP3 (the logo and tiny labels inside game footage stay) |
-| ED | staff roll, contest winners, 制作 アイディアファクトリー | staff roll | English: ED |
+| ED | staff roll, contest winners, 制作 アイディアファクトリー | staff roll | English: ED (the arena's sign, filmed with a moving camera, stays: D10) |
 | AL | - | - | unused: no text seen |
 
 `tools/movie.py` repaints the lines of `gfx/movies.tsv`: it finds the old letters by contrast, follows their fade frame
@@ -67,5 +67,10 @@ tools/movie.py ED` paints one movie into `work/mov/en/` (cached by a hash of mov
 
 ## Not covered
 
-Images that are not standard TIMs would be missed by `tim.py`. Which effect shows which lettering was not traced; the
-battle effects have not all been seen in game.
+Images that are not standard TIMs would be missed by `tim.py`; none showed in the phase 8 tours. The effect of skill n
+is file 566 + n (`docs/re/debug.md`); the lettered effects have all been watched, the other skills' only in part.
+`tools/qa_check.py` wants an in-game proof shot per redrawn group in `work/qa/shots/`.
+
+The round titles are three 32 px pictures each: 準決勝, 決勝戦 and １回戦, so the last two shared 戦. `round_title` in
+`asm/text.asm` drops the final's third picture and centres the other two. The stat bar's labels (1560) are one picture
+too, so the numbers move to them in code (`stat_row`).

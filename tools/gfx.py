@@ -47,6 +47,7 @@ STYLES = {
     "icon": dict(icon=True, fill=WHITE),
     "support4_icon": dict(icon=True, fill=(248, 240, 192), shadow=(112, 112, 88)),
     "plate": dict(icon=True, fill=(248, 200, 96), shadow=(48, 16, 0)),
+    "pointer": dict(icon=True, fill=WHITE, shadow=(48, 16, 40)),
     "caption": dict(font=ROUND, cap=8, fill=WHITE),
     "awards": dict(font=BLACK, cap=21, fill=((248, 224, 48), (248, 144, 32)), outline=(2, (112, 40, 0))),
     "winner": dict(font=BLACK, cap=16, fill=WHITE),
@@ -88,6 +89,8 @@ ICONS = {
              "/#..#.#..#..###.#...#..#/#..#.#..#.#..#.#...#..#/.###..###..###.#....###",
     "moncom": "#...#..##..#..#/##.##.#..#.##.#/#.#.#.#..#.#.##/#...#.#..#.#..#/#...#..##..#..#/..............."
               "/.##...##..#...#/#..#.#..#.##.##/#....#..#.#.#.#/#..#.#..#.#...#/.##...##..#...#",
+    "guess": ".###.#..#.####..###..###/#....#..#.#....#....#.../#.##.#..#.###...##...##./#..#.#..#.#.......#....#"
+             "/.###..##..####.###..###.",
     "forest": "....##..../...####.../..######../...####.../..######../.########./##########/....##..../....##..../....##....",
     "cave": "..######../.########./###....###/##......##/##......##/##......##/##......##/##......##/##......##/##......##",
     "ruins": ".########./.########./..#....#../..#....#../..#....#../..#....#../..#....#../..#....#../.########./##########",
@@ -146,9 +149,9 @@ def pixel_text(text, small, g):
 def typeface(name, cap):
     """The font at the size where its capitals are `cap` px high."""
     path = str(ROOT / f"fonts/{name}.ttf")
-    probe = ImageFont.truetype(path, 1000)
-    box = probe.getbbox("H")
-    return ImageFont.truetype(path, round(1000 * cap / (box[3] - box[1])))
+    basic = ImageFont.Layout.BASIC  # the same pixels on machines with and without raqm
+    box = ImageFont.truetype(path, 1000, layout_engine=basic).getbbox("H")
+    return ImageFont.truetype(path, round(1000 * cap / (box[3] - box[1])), layout_engine=basic)
 
 
 def ttf_mask(line, st, width):

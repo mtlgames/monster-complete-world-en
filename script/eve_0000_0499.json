@@ -3732,7 +3732,7 @@
   "off": "0x53",
   "group": "eve_dialogue",
   "jp": "めずらしいついでに{nl}いっちょここで戦わないダスか？",
-  "en": "And since it's such a rare thing,{nl}how about we have us a fight here?",
+  "en": "And since it's so rare, how about a fight{nl}right here?",
   "max": null,
   "status": "done",
   "notes": "speaker=5"
@@ -3956,7 +3956,7 @@
   "off": "0x8a",
   "group": "eve_dialogue",
   "jp": "それよりどう？{nl}ここで戦ってみない？",
-  "en": "Never mind that. How about it?{nl}Care to try a fight right here?",
+  "en": "Never mind that. Care to try a fight{nl}right here?",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -4516,7 +4516,7 @@
   "off": "0x11",
   "group": "eve_dialogue",
   "jp": "いい事を思い付いたんだ{nl}ちょっと野試合に付き合ってくれないか？",
-  "en": "I have just had a good idea. Would you{nl}join me for a match out here?",
+  "en": "I just had a good idea. Would you join me{nl}for a match here?",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -4628,7 +4628,7 @@
   "off": "0x6",
   "group": "eve_dialogue",
   "jp": "{hero}君、どう？{nl}調子は？",
-  "en": "How are you, {hero}-kun?{nl}Are you feeling well?",
+  "en": "How are you, {hero}-kun?{nl}Feeling well?",
   "max": null,
   "status": "done",
   "notes": "speaker=20"
@@ -4698,7 +4698,7 @@
   "off": "0xbf",
   "group": "eve_dialogue",
   "jp": "急だとは思うけど{nl}戦ってくれないかしら？",
-  "en": "I know this is sudden,{nl}but would you fight me?",
+  "en": "I know this is sudden, but would you{nl}fight me?",
   "max": null,
   "status": "done",
   "notes": "speaker=20"
@@ -8114,7 +8114,7 @@
   "off": "0x4c",
   "group": "eve_dialogue",
   "jp": "まあいいや、ちょうどいい{nl}ここでひとつ戦いといかないか？",
-  "en": "Ah, never mind. Perfect timing.{nl}How about a little battle, right here?",
+  "en": "Ah, never mind. Perfect timing. How about{nl}a battle here?",
   "max": null,
   "status": "done",
   "notes": "speaker=2"
@@ -8338,7 +8338,7 @@
   "off": "0x56",
   "group": "eve_dialogue",
   "jp": "試したいことがあるダス{nl}ここで戦わないダスか？",
-  "en": "There's something I'd like to try out.{nl}Would you care to fight me here?",
+  "en": "There's something I'd like to try. Would you{nl}fight me here?",
   "max": null,
   "status": "done",
   "notes": "speaker=5"
@@ -8492,7 +8492,7 @@
   "off": "0x38",
   "group": "eve_dialogue",
   "jp": "ワタシのモンスター達の{nl}元気がいいから戦わせてみない？",
-  "en": "My monsters are so lively today.{nl}Shall we let them have a fight, hm?",
+  "en": "My monsters are so lively today. Shall we{nl}let them fight?",
   "max": null,
   "status": "done",
   "notes": "speaker=7"
@@ -8996,7 +8996,7 @@
   "off": "0x11",
   "group": "eve_dialogue",
   "jp": "突然で悪いんだが{nl}俺と勝負をしよう",
-  "en": "Sorry to spring this on you,{nl}but let's have a match.",
+  "en": "Sorry to spring this on you,{nl}but let's battle.",
   "max": null,
   "status": "done",
   "notes": "speaker=17"
@@ -9080,7 +9080,7 @@
   "off": "0x11",
   "group": "eve_dialogue",
   "jp": "練習試合という形で勝負をしたい",
-  "en": "I would like to battle you,{nl}in the form of a practice match.",
+  "en": "I would like to battle you in{nl}a practice match.",
   "max": null,
   "status": "done",
   "notes": "speaker=18"
@@ -12510,7 +12510,7 @@
   "off": "0x6a",
   "group": "eve_dialogue",
   "jp": "・・このモンスターさん達と{nl}た、戦ってくれますか？",
-  "en": "...W-Would you battle{nl}these dear monsters of mine?",
+  "en": "...W-Would you battle these dear monsters{nl}of mine?",
   "max": null,
   "status": "done",
   "notes": "speaker=1"
@@ -12734,7 +12734,7 @@
   "off": "0x2b",
   "group": "eve_dialogue",
   "jp": "いま、こいつらが調子いいんでな{nl}ここで試合っていうのはどうだ？",
-  "en": "My boys here are in fine shape.{nl}What do ya say to a match right now?",
+  "en": "My boys here are in fine shape right now.{nl}Up for a match?",
   "max": null,
   "status": "done",
   "notes": "speaker=4"
@@ -17228,7 +17228,7 @@
   "off": "0x29",
   "group": "eve_dialogue",
   "jp": "こんな強引なのは好きじゃないけど・・",
-  "en": "I don't like being so forceful,{nl}but...",
+  "en": "I don't like being{nl}so forceful, but...",
   "max": null,
   "status": "done",
   "notes": "speaker=20"
@@ -19454,7 +19454,7 @@
   "off": "0x2b",
   "group": "eve_dialogue",
   "jp": "きょ、今日はおてやわらかに{nl}お、お願いします・・",
-  "en": "P-Please go easy on me{nl}today...",
+  "en": "P-Please go easy{nl}on me today...",
   "max": null,
   "status": "done",
   "notes": ""
@@ -22282,7 +22282,7 @@
   "off": "0x6c",
   "group": "eve_dialogue",
   "jp": "わたしが・・{nl}ビンボー？",
-  "en": "I'm...{nl}poor?",
+  "en": "I'm... poor?",
   "max": null,
   "status": "done",
   "notes": ""

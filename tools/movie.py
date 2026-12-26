@@ -77,7 +77,7 @@ def frame_bytes(data, sectors):
 def draw(text, style, anchor, box):
     """(ink, outline) masks 0-1 the size of the picture, for text hung on box."""
     st, k = STYLES[style], 4
-    font = ImageFont.truetype(str(FONT), int(st["size"] * k))
+    font = ImageFont.truetype(str(FONT), int(st["size"] * k), layout_engine=ImageFont.Layout.BASIC)
     lines, (x, y, w, h) = text.split("|"), box
     ink, edge = (Image.new("L", (W * k, H * k)) for _ in range(2))
     for i, line in enumerate(lines):
@@ -100,7 +100,7 @@ def grow(mask, r):
     return cv2.dilate(mask.astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1))) > 0
 
 
-def follow(gray, frame, box):
+def follow(gray, frame, box, quoted=False):
     """(letters' mask in the box, {frame: opacity}) for text that stands still around `frame`.
 
     "629:639-680:690" gives the times by hand, where the picture behind misleads it: comes in from 629, solid 639-680,
@@ -131,7 +131,14 @@ def follow(gray, frame, box):
         if len(times) > 1:
             alpha = {t: float(np.interp(t, times, (0, 1, 1, 0))) for t in range(times[0], times[3] + 1)}
         solid = [t for t, a in alpha.items() if a > 0.8]
-        m = mask_of(np.mean([strokes(gray[t])[cut].astype(np.float32) for t in solid], 0))
+        level = np.mean([strokes(gray[t])[cut].astype(np.float32) for t in solid], 0)
+        m = mask_of(level)
+    if quoted:  # the hero's 『 』 are hollow and faint: look closer just before the first letter and behind the last one
+        rows = np.flatnonzero(m.any(1))
+        first, last = np.s_[rows[0]:rows[0] + 14], np.s_[rows[-1] - 13:rows[-1] + 1]
+        left, right = np.flatnonzero(m[first].any(0))[0], np.flatnonzero(m[last].any(0))[-1]
+        for line, side in ((first, np.s_[max(0, left - 11):left]), (last, np.s_[right + 1:right + 12])):
+            m[line, side] |= level[line, side] > 12
     if len(times) == 1:  # the faintest traces, below what contrast() can follow
         first, last = min(alpha), max(alpha)
         alpha.update({t: 0.0 for i in (1, 2, 3) for t in (first - i, last + i) if 0 <= t < len(gray)})
@@ -159,7 +166,7 @@ def plan(gray, cues):
     for frame, box, style, anchor, text in cues:
         if frame != "roll":
             rolls_in = frame.endswith("r")
-            mask, alpha = follow(gray, frame.rstrip("r"), box)
+            mask, alpha = follow(gray, frame.rstrip("r"), box, style == "sub")
             ink, edge = draw(text, style, anchor, box)
             print(f"  {frame:>19} {min(alpha)}-{max(alpha)} {text}")
             for t, a in alpha.items():

@@ -1155,7 +1155,7 @@
   "ram": "0x8014dba8",
   "group": "exe_sdata",
   "jp": "小",
-  "en": "Low",
+  "en": " Low",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1174,7 +1174,7 @@
   "ram": "0x8014dbac",
   "group": "exe_sdata",
   "jp": "中",
-  "en": "Medium",
+  "en": " Medium",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1197,7 +1197,7 @@
   "ram": "0x8014dbb0",
   "group": "exe_sdata",
   "jp": "大",
-  "en": "High",
+  "en": " High",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1216,7 +1216,7 @@
   "ram": "0x8014dbb4",
   "group": "exe_sdata",
   "jp": "特殊",
-  "en": "Special",
+  "en": " Special",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -1235,7 +1235,7 @@
   "ram": "0x8014dbbc",
   "group": "exe_sdata",
   "jp": "無し",
-  "en": "None",
+  "en": " None",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -1254,7 +1254,7 @@
   "ram": "0x8014dbc4",
   "group": "exe_sdata",
   "jp": "低",
-  "en": "Low",
+  "en": " Low",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1273,7 +1273,7 @@
   "ram": "0x8014dbc8",
   "group": "exe_sdata",
   "jp": "高",
-  "en": "High",
+  "en": " High",
   "max": 3,
   "ptrs": [],
   "lui_refs": [
@@ -1704,7 +1704,7 @@
   "ram": "0x8014dca4",
   "group": "exe_sdata",
   "jp": "ＨＰ　",
-  "en": "",
+  "en": "HP　",
   "max": 7,
   "ptrs": [],
   "lui_refs": [
@@ -1714,7 +1714,7 @@
    ]
   ],
   "gp_refs": [],
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

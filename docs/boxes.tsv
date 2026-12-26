@@ -4,7 +4,7 @@ eve_choice	px	78	work/qa/shots/boxes/eve_choice.png	shows eve_1171_005_0 (marker
 eve_dialogue	px	272	work/qa/shots/boxes/eve_dialogue.png	shows eve_0932_000_0 (marker build)
 item_desc	px	208	work/qa/shots/boxes/item_desc.png	shows mid_item_021 (marker build)
 item_name	px	104	work/qa/shots/boxes/item_name.png	shows tbl_items_003_name (marker build)
-map_name	px	78	work/qa/shots/boxes/map_name.png	shows mid_map_357 (marker build)
+map_name	px	110	work/qa/shots/boxes/map_name.png	shows mid_map_357 (marker build)
 monster_desc	px	272	work/qa/shots/boxes/monster_desc.png	shows mmons_desc_003 (marker build)
 monster_name	px	104	work/qa/shots/boxes/monster_name.png	shows tbl_monsters_124_name (marker build)
 skill_name	px	104	work/qa/shots/boxes/skill_name.png	shows tbl_skills_138_name (marker build)
